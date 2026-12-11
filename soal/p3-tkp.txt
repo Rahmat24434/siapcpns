@@ -1,0 +1,407 @@
+# SiapCPNS — Paket 3, TKP (45 soal)
+@paket 3
+
+## tkp.pelayanan
+Seorang warga datang langsung ke meja Anda tanpa mengambil nomor antrean karena tidak tahu prosedurnya. Sikap Anda ….
+- Menjelaskan prosedur dengan ramah, membantunya mengambil nomor antrean, dan memberi tahu perkiraan waktu dilayani [5]
+- Menegurnya karena tidak mengikuti aturan [1]
+- Langsung melayaninya karena ia sudah terlanjur datang [2]
+- Menunjuk mesin antrean tanpa penjelasan [3]
+- Meminta petugas informasi membantunya [4]
+> Warga yang belum paham prosedur dibantu dengan ramah, tanpa mengorbankan keadilan antrean.
+
+## tkp.pelayanan
+Seorang warga berkali-kali menelepon untuk menanyakan hal yang sudah dijawab sebelumnya. Sikap Anda ….
+- Menjelaskan kembali dengan sabar, memastikan ia memahami, lalu mengirimkan jawaban tertulis agar mudah dibaca ulang [5]
+- Tidak mengangkat telepon dari nomor tersebut [1]
+- Memintanya membaca informasi di situs web [3]
+- Menjawab singkat agar telepon cepat selesai [2]
+- Menjelaskan kembali dengan sabar [4]
+> Kesabaran dan informasi tertulis membantu warga yang kesulitan memahami penjelasan lisan.
+
+## tkp.pelayanan
+Jaringan internet di kantor kecamatan terputus sehingga aplikasi layanan tidak dapat diakses, padahal warga sudah antre. Sikap Anda ….
+- Mencatat permohonan secara manual sesuai formulir cadangan, memberi tanda terima, dan menginput data begitu jaringan pulih [5]
+- Menutup layanan sampai jaringan pulih [1]
+- Meminta warga kembali lain hari [2]
+- Meminta warga menunggu tanpa kepastian [3]
+- Melaporkan gangguan dan mengabari warga secara berkala [4]
+> Alur cadangan menjaga layanan tetap berjalan dan hak warga tetap tercatat.
+
+## tkp.pelayanan
+Seorang warga meminta legalisasi fotokopi ijazah tanpa membawa ijazah asli untuk dicocokkan. Sikap Anda ….
+- Menjelaskan aturan legalisasi dengan ramah dan memberi tahu cara tercepat melengkapinya, misalnya jadwal layanan berikutnya [5]
+- Melegalisasi saja karena warga tampak jujur [1]
+- Menolak tanpa penjelasan [2]
+- Memintanya datang lagi dengan ijazah asli [4]
+- Menyarankannya mencari tempat lain yang bisa melegalisasi [3]
+> Prosedur tetap ditegakkan, tetapi warga dibantu memahami langkah yang harus ia tempuh.
+
+## tkp.pelayanan
+Kebijakan layanan yang baru berlaku membuat banyak warga bingung dan mengeluh. Sikap Anda ….
+- Menyusun penjelasan singkat dan tanya-jawab yang mudah dipahami, lalu menyebarkannya di loket dan media sosial instansi [5]
+- Menjelaskan kepada warga satu per satu saat mereka bertanya [4]
+- Meminta warga membaca peraturan lengkapnya [2]
+- Menyampaikan bahwa kebijakan itu bukan keputusan Anda [1]
+- Mengusulkan kepada atasan agar diadakan sosialisasi [3]
+> Informasi yang jelas dan mudah diakses mengurangi kebingungan secara luas, bukan hanya per individu.
+
+## tkp.pelayanan
+Seseorang meminta alamat dan nomor telepon warga lain yang tercatat di kantor Anda dengan alasan urusan keluarga. Sikap Anda ….
+- Menolak dengan sopan karena data pribadi dilindungi, lalu menjelaskan jalur resmi yang dapat ia tempuh [5]
+- Memberikan data karena alasannya terdengar wajar [1]
+- Memberikan nomor teleponnya saja [2]
+- Menolak tanpa penjelasan [3]
+- Menawarkan diri menyampaikan pesannya kepada warga tersebut bila diizinkan aturan [4]
+> Pelindungan data pribadi wajib dijaga; pelayanan tetap ramah dengan memberi jalur yang sah.
+
+## tkp.pelayanan
+Rekan di loket sebelah tiba-tiba sakit sehingga antrean di loketnya menumpuk. Sikap Anda ….
+- Berkoordinasi dengan koordinator layanan untuk membagi antrean dan ikut melayani pemohon dari loket tersebut [5]
+- Tetap melayani antrean Anda sendiri [2]
+- Meminta pemohon di loket itu datang lagi besok [1]
+- Melayani pemohon dari loket itu setelah antrean Anda habis [3]
+- Melaporkan kondisi itu kepada atasan [4]
+> Pelayanan adalah tanggung jawab bersama; antrean dibagi secara terkoordinasi.
+
+## tkp.pelayanan
+Setelah dilayani, seorang warga memberikan bingkisan sebagai tanda terima kasih. Sikap Anda ….
+- Menolak bingkisan dengan sopan sambil menjelaskan bahwa layanan tidak boleh disertai pemberian, lalu berterima kasih atas apresiasinya [5]
+- Menerimanya karena layanan sudah selesai [1]
+- Menerimanya lalu membagikan kepada rekan kerja [2]
+- Menolak dengan nada tinggi [3]
+- Menyarankan ia mengisi survei kepuasan sebagai bentuk apresiasi [4]
+> Pemberian terkait layanan berpotensi gratifikasi. Penolakan yang santun menjaga integritas dan hubungan baik.
+
+## tkp.jejaring
+Untuk menyusun profil daerah, Anda membutuhkan data dari kantor statistik setempat. Sikap Anda ….
+- Mengajukan permintaan resmi sekaligus berkomunikasi dengan petugas terkait agar data sesuai kebutuhan dan tepat waktu [5]
+- Mengambil data dari situs berita [2]
+- Memakai data lama yang tersedia di kantor [1]
+- Mengirim surat permintaan data dan menunggu balasannya [4]
+- Meminta atasan yang mengurus permintaan data [3]
+> Kombinasi jalur resmi dan komunikasi langsung mempercepat kerja sama antarinstansi.
+
+## tkp.jejaring
+Instansi Anda ingin meningkatkan aksesibilitas layanan bagi penyandang disabilitas. Sikap Anda ….
+- Mengajak komunitas penyandang disabilitas terlibat sejak perencanaan untuk memberi masukan dan menguji fasilitas [5]
+- Merancang fasilitas berdasarkan standar tanpa melibatkan pengguna [3]
+- Menunggu adanya keluhan dari penyandang disabilitas [1]
+- Meniru fasilitas dari instansi lain [2]
+- Mengundang komunitas penyandang disabilitas saat peresmian fasilitas [4]
+> Melibatkan pengguna sejak awal menghasilkan layanan yang benar-benar sesuai kebutuhan.
+
+## tkp.jejaring
+Dalam proyek bersama, Anda berselisih pendapat dengan rekan dari unit lain tentang metode kerja. Sikap Anda ….
+- Mendiskusikan kelebihan dan kekurangan tiap metode berdasarkan tujuan proyek, lalu menyepakati yang terbaik [5]
+- Memaksakan metode Anda karena lebih berpengalaman [1]
+- Mengikuti metode rekan agar tidak berselisih [3]
+- Meminta atasan memilih metode [4]
+- Bekerja dengan metode masing-masing [2]
+> Perbedaan diselesaikan dengan diskusi yang berorientasi pada tujuan bersama.
+
+## tkp.jejaring
+Sebuah perusahaan swasta menawarkan dana tanggung jawab sosial untuk program kesehatan masyarakat yang Anda kelola. Sikap Anda ….
+- Menyambut tawaran itu melalui mekanisme kerja sama yang sah dan transparan, dengan peran yang jelas bagi kedua pihak [5]
+- Menerima dana secara langsung ke rekening pribadi agar cepat [1]
+- Menolak karena khawatir merepotkan [2]
+- Meminta perusahaan menyalurkan langsung kepada masyarakat tanpa koordinasi [3]
+- Meneruskan tawaran itu kepada atasan untuk ditindaklanjuti [4]
+> Kemitraan dengan swasta bermanfaat bila dikelola secara resmi, transparan, dan akuntabel.
+
+## tkp.jejaring
+Grup koordinasi lintas instansi yang Anda kelola tidak lagi aktif sehingga informasi sering terlambat. Sikap Anda ….
+- Menghidupkan kembali grup dengan agenda rutin, pembagian peran, dan rangkuman informasi berkala [5]
+- Membubarkan grup tersebut [1]
+- Mengirim informasi lewat surat resmi saja [3]
+- Mengirim pengingat di grup sesekali [2]
+- Mengajak anggota bertemu untuk membahas cara koordinasi yang lebih efektif [4]
+> Jejaring perlu dirawat dengan mekanisme komunikasi yang terstruktur.
+
+## tkp.jejaring
+Pengelolaan sampah di kabupaten Anda terkendala lahan, sementara kabupaten tetangga memiliki fasilitas pengolahan. Sikap Anda ….
+- Mengusulkan kerja sama antardaerah dan menyiapkan kajian manfaat serta pembagian biaya untuk dibahas pimpinan kedua daerah [5]
+- Menunggu pemerintah provinsi mengambil keputusan [2]
+- Membuang sampah ke daerah tetangga tanpa kesepakatan [1]
+- Mencari lahan baru di daerah sendiri [3]
+- Menghubungi dinas terkait di kabupaten tetangga untuk menjajaki kemungkinan kerja sama [4]
+> Kerja sama antardaerah yang dirancang matang menyelesaikan masalah bersama secara efisien.
+
+## tkp.jejaring
+Rekan dari instansi lain meminta salinan dokumen internal yang bersifat terbatas untuk keperluan pekerjaannya. Sikap Anda ….
+- Menjelaskan sifat dokumen itu dan menyarankan permintaan resmi kepada pejabat berwenang, sambil membantu informasi yang boleh dibagikan [5]
+- Memberikan salinannya karena ia rekan dekat [1]
+- Menolak tanpa penjelasan [2]
+- Memberikan sebagian isi dokumen secara lisan [3]
+- Meminta izin atasan sebelum memberikannya [4]
+> Hubungan baik dijaga tanpa melanggar ketentuan keamanan informasi.
+
+## tkp.sosbud
+Kantor Anda rutin mengadakan makan bersama, padahal beberapa pegawai memiliki pantangan makanan karena keyakinannya. Sikap Anda ….
+- Mengusulkan menu beragam dengan keterangan bahan yang jelas agar semua pegawai dapat menikmati [5]
+- Tetap memesan menu yang disukai mayoritas [2]
+- Meminta pegawai yang berpantangan membawa makanan sendiri [3]
+- Meniadakan acara makan bersama [1]
+- Menanyakan pantangan makanan rekan sebelum memesan [4]
+> Kebersamaan yang inklusif memperhatikan keyakinan setiap anggota.
+
+## tkp.sosbud
+Unit Anda kedatangan pegawai baru penyandang disabilitas daksa yang menggunakan kursi roda. Sikap Anda ….
+- Membantu menata ruang kerja agar mudah diakses dan memperlakukannya setara dalam pembagian tugas [5]
+- Memberinya tugas yang lebih ringan tanpa bertanya kebutuhannya [3]
+- Membiarkan ia menyesuaikan diri sendiri [2]
+- Menanyakan kebutuhannya dan menyampaikannya kepada bagian umum [4]
+- Mengasihaninya di depan rekan lain [1]
+> Inklusi berarti akses yang setara dan penghargaan pada kemampuan, bukan belas kasihan.
+
+## tkp.sosbud
+Pedagang pendatang dan pedagang lokal di pasar berselisih soal tempat berjualan. Sikap Anda sebagai petugas pasar ….
+- Mempertemukan kedua pihak, menjelaskan aturan penempatan, dan menyusun pembagian lapak yang adil bersama mereka [5]
+- Mendahulukan pedagang lokal karena warga asli [1]
+- Meminta pedagang pendatang pindah pasar [2]
+- Menyerahkan penyelesaian kepada pengurus pasar [3]
+- Menegakkan aturan penempatan lapak yang berlaku [4]
+> Penyelesaian yang adil berdasarkan aturan dan musyawarah mencegah konflik berbasis asal-usul.
+
+## tkp.sosbud
+Saat survei lapangan, warga meminta Anda tidak memasuki kawasan tertentu yang dianggap keramat menurut adat. Sikap Anda ….
+- Menghormati permintaan itu, menanyakan cara lain memperoleh data yang dibutuhkan, dan mencatatnya dalam laporan [5]
+- Tetap masuk karena tugas harus diselesaikan [1]
+- Masuk diam-diam agar tidak diketahui warga [2]
+- Membatalkan survei di desa tersebut [3]
+- Meminta izin kepada tetua adat untuk mencari jalan tengah [4]
+> Menghormati kearifan lokal sambil mencari solusi menjaga hubungan baik dan kelancaran tugas.
+
+## tkp.sosbud
+Rekan senior di unit Anda terbiasa bekerja dengan cara konvensional, sedangkan rekan muda lebih suka cara digital, sehingga sering terjadi gesekan. Sikap Anda ….
+- Menjembatani kedua cara kerja: menggabungkan pengalaman senior dengan kecepatan cara digital dalam pembagian tugas yang jelas [5]
+- Mendukung rekan muda karena cara digital lebih modern [2]
+- Mendukung rekan senior karena lebih berpengalaman [3]
+- Menghindari keterlibatan dalam gesekan tersebut [1]
+- Mengusulkan pertemuan tim untuk membahas cara kerja bersama [4]
+> Keberagaman generasi menjadi kekuatan bila dijembatani, bukan dipertentangkan.
+
+## tkp.sosbud
+Akun media sosial instansi hanya mengucapkan selamat pada hari raya agama tertentu. Sikap Anda sebagai pengelola konten ….
+- Menyusun kalender konten yang mencakup ucapan hari raya semua agama yang diakui serta hari besar nasional [5]
+- Membiarkannya karena sudah kebiasaan [1]
+- Menghapus semua ucapan hari raya [2]
+- Menambahkan ucapan bila ada permintaan [3]
+- Mengusulkan perubahan kebijakan konten kepada atasan [4]
+> Lembaga publik melayani semua warga, sehingga komunikasinya perlu mencerminkan keberagaman.
+
+## tkp.sosbud
+Dalam rapat, seorang rekan berkomentar bahwa pegawai perempuan tidak cocok memimpin tim lapangan. Sikap Anda ….
+- Menyampaikan dengan tenang bahwa penilaian kepemimpinan didasarkan pada kompetensi, disertai contoh kinerja tim yang dipimpin pegawai perempuan [5]
+- Diam karena tidak ingin berdebat [2]
+- Ikut menyetujui agar rapat tidak memanas [1]
+- Menegurnya keras di depan peserta rapat [3]
+- Membicarakannya dengan rekan tersebut setelah rapat [4]
+> Kesetaraan dijaga dengan argumen berbasis kompetensi yang disampaikan secara santun.
+
+## tkp.tik
+Laptop dinas Anda menyimpan banyak dokumen penting tanpa cadangan. Sikap Anda ….
+- Mencadangkan dokumen secara berkala ke penyimpanan resmi instansi yang aman dan menata folder agar mudah ditemukan [5]
+- Membiarkannya karena laptop masih berfungsi baik [1]
+- Menyalinnya ke flashdisk pribadi [2]
+- Mengirim dokumen ke surel pribadi sebagai cadangan [3]
+- Mencadangkan dokumen bila sempat [4]
+> Cadangan di penyimpanan resmi melindungi data dari kerusakan perangkat tanpa membuka risiko kebocoran.
+
+## tkp.tik
+Beredar pesan berantai yang keliru tentang biaya layanan di instansi Anda. Sikap Anda ….
+- Menyusun klarifikasi resmi dalam bentuk konten digital yang mudah dibagikan dan menyebarkannya melalui kanal resmi instansi [5]
+- Mendiamkannya karena nanti hilang sendiri [1]
+- Membalas setiap pesan yang Anda terima [3]
+- Melaporkan hoaks itu kepada atasan [4]
+- Meminta warga tidak percaya pesan berantai [2]
+> Hoaks dilawan dengan informasi resmi yang cepat, jelas, dan mudah disebarkan.
+
+## tkp.tik
+Anda menjadi pembawa acara rapat daring dengan peserta dari desa yang belum terbiasa memakai aplikasi rapat. Sikap Anda ….
+- Mengirim panduan singkat sebelum rapat, membuka ruang rapat lebih awal untuk uji coba, dan menyiapkan saluran bantuan saat rapat [5]
+- Memulai rapat tepat waktu tanpa persiapan khusus [2]
+- Mengganti rapat daring dengan rapat tatap muka [3]
+- Meminta peserta belajar sendiri [1]
+- Menyiapkan rekan sebagai admin teknis selama rapat [4]
+> Adaptasi teknologi juga berarti membantu pihak lain agar dapat ikut memanfaatkannya.
+
+## tkp.tik
+Rekan menyarankan memasang perangkat lunak bajakan di komputer kantor karena lisensinya mahal. Sikap Anda ….
+- Menolak dan mengusulkan perangkat lunak berlisensi atau alternatif sumber terbuka yang sah [5]
+- Memasangnya karena semua kantor juga begitu [1]
+- Memasangnya hanya di komputer Anda [2]
+- Menolak tanpa memberi alternatif [3]
+- Menanyakan kepada tim TI perangkat lunak yang diizinkan [4]
+> Perangkat lunak bajakan melanggar hukum dan berisiko keamanan; selalu ada alternatif yang sah.
+
+## tkp.tik
+Data kegiatan unit Anda tersebar di banyak berkas lembar kerja yang sering tidak sinkron. Sikap Anda ….
+- Mengusulkan satu basis data bersama dengan format baku dan hak akses yang jelas, lalu membantu memindahkan data [5]
+- Membiarkan karena masing-masing pegawai sudah terbiasa [1]
+- Menyalin semua berkas ke satu folder [3]
+- Meminta setiap pegawai lebih teliti [2]
+- Membuat templat lembar kerja yang seragam [4]
+> Pengelolaan data terpadu sejalan dengan prinsip Satu Data dan mengurangi kesalahan.
+
+## tkp.tik
+Anda menemukan flashdisk tanpa nama di area parkir kantor. Sikap Anda ….
+- Tidak menghubungkannya ke komputer mana pun dan menyerahkannya kepada tim TI atau bagian keamanan [5]
+- Membukanya di komputer kantor untuk mencari pemiliknya [1]
+- Membukanya di komputer pribadi [2]
+- Membuangnya [3]
+- Menitipkannya ke bagian informasi sebagai barang temuan [4]
+> Media penyimpanan tak dikenal bisa membawa perangkat lunak berbahaya; serahkan kepada pihak yang berwenang.
+
+## tkp.tik
+Akun media sosial resmi instansi diretas dan mengunggah konten yang tidak pantas. Sikap Anda sebagai salah satu pengelola ….
+- Segera mengamankan akun bersama tim TI, menghapus konten, mengumumkan klarifikasi melalui kanal resmi lain, dan memperkuat keamanan akun [5]
+- Menunggu sampai platform memulihkan akun [2]
+- Membuat akun baru tanpa memberi tahu publik [1]
+- Melaporkan peretasan kepada atasan [3]
+- Mengganti kata sandi semua akun yang Anda kelola [4]
+> Respons insiden yang cepat memulihkan akun, menjaga kepercayaan publik, dan mencegah kejadian berulang.
+
+## tkp.profesionalisme
+Menjelang tenggat, Anda menemukan kesalahan pada bagian laporan yang dikerjakan rekan. Sikap Anda ….
+- Memberi tahu rekan itu, membantu memperbaikinya, dan memastikan laporan terkirim tepat waktu [5]
+- Membiarkannya karena itu bagian rekan [1]
+- Memperbaikinya diam-diam [3]
+- Melaporkan kesalahan itu kepada atasan [2]
+- Memberi tahu rekan itu agar segera memperbaikinya [4]
+> Profesional peduli pada hasil tim dan menyelesaikan masalah bersama.
+
+## tkp.profesionalisme
+Anda diminta menilai kinerja beberapa rekan, termasuk sahabat Anda sendiri. Sikap Anda ….
+- Menilai semua rekan secara objektif berdasarkan bukti kinerja yang sama [5]
+- Memberi nilai lebih tinggi kepada sahabat [1]
+- Memberi nilai rata-rata kepada semua agar aman [2]
+- Meminta atasan menilai sahabat Anda [4]
+- Menilai sahabat lebih ketat agar tidak dianggap pilih kasih [3]
+> Penilaian kinerja yang adil memakai ukuran yang sama untuk semua orang.
+
+## tkp.profesionalisme
+Anda ditawari pekerjaan sampingan yang jadwalnya bersamaan dengan jam kerja kantor. Sikap Anda ….
+- Menolak, atau mengambilnya hanya bila dapat dikerjakan di luar jam kerja dan tidak menimbulkan konflik kepentingan [5]
+- Menerimanya dan mengerjakannya diam-diam pada jam kerja [1]
+- Menerimanya dan sesekali izin kantor [2]
+- Menerimanya bila atasan tidak keberatan [3]
+- Menolak demi fokus pada pekerjaan kantor [4]
+> Waktu kerja adalah hak instansi. Pekerjaan lain tidak boleh mengganggu tugas atau menimbulkan konflik kepentingan.
+
+## tkp.profesionalisme
+Rapat di unit Anda hampir selalu dimulai terlambat karena menunggu peserta. Sikap Anda ….
+- Tetap hadir tepat waktu, menyiapkan bahan lebih awal, dan mengusulkan kesepakatan waktu mulai rapat [5]
+- Ikut datang terlambat karena rapat pasti mundur [1]
+- Datang tepat waktu sambil mengerjakan hal lain [3]
+- Mengeluhkan keterlambatan kepada rekan [2]
+- Mengingatkan peserta melalui pesan sebelum rapat [4]
+> Disiplin waktu dimulai dari diri sendiri, lalu diperbaiki melalui kesepakatan bersama.
+
+## tkp.profesionalisme
+Prosedur kerja di unit Anda sudah usang dan memperlambat layanan. Sikap Anda ….
+- Menganalisis titik lambat, menyusun usulan perbaikan prosedur beserta datanya, dan mengajukannya kepada atasan [5]
+- Mengabaikan prosedur agar layanan lebih cepat [1]
+- Tetap menjalankan prosedur tanpa usulan [2]
+- Mengeluhkan prosedur kepada rekan [3]
+- Menyampaikan keluhan tentang prosedur kepada atasan [4]
+> Profesional memperbaiki sistem melalui jalur resmi, bukan melanggar atau sekadar mengeluh.
+
+## tkp.profesionalisme
+Waktu sangat sempit dan Anda tergoda melewati tahap pemeriksaan mutu pekerjaan. Sikap Anda ….
+- Tetap melakukan pemeriksaan mutu dengan mempercepat bagian lain dan menyampaikan risiko keterlambatan bila ada [5]
+- Melewati pemeriksaan mutu agar tepat waktu [1]
+- Memeriksa sekilas saja [2]
+- Meminta rekan memeriksa tanpa memberi waktu cukup [3]
+- Meminta perpanjangan waktu kepada atasan [4]
+> Mutu tidak dikorbankan demi kecepatan; kendala dikomunikasikan dengan jujur.
+
+## tkp.profesionalisme
+Atasan memberi instruksi yang kurang jelas tentang hasil yang diharapkan. Sikap Anda ….
+- Menanyakan tujuan, bentuk hasil, dan tenggatnya, lalu merangkum kesepakatan itu secara tertulis [5]
+- Langsung mengerjakan sesuai tafsiran sendiri [2]
+- Menunggu atasan menjelaskan lebih lanjut [1]
+- Bertanya kepada rekan tentang maksud atasan [3]
+- Mengerjakan rancangan awal lalu meminta masukan atasan [4]
+> Klarifikasi di awal mencegah pekerjaan ulang dan memastikan hasil sesuai harapan.
+
+## tkp.profesionalisme
+Anda menemukan dokumen rahasia milik unit lain tertinggal di mesin cetak bersama. Sikap Anda ….
+- Mengamankan dokumen tanpa membacanya dan menyerahkannya langsung kepada pemilik atau atasannya [5]
+- Membacanya karena penasaran [1]
+- Membiarkannya di mesin cetak [2]
+- Meletakkannya di meja unit tersebut [3]
+- Memberi tahu unit tersebut agar mengambilnya [4]
+> Kerahasiaan dokumen dijaga bersama, termasuk saat dokumen ditemukan di tempat umum kantor.
+
+## tkp.antiradikalisme
+Rekan meneruskan video ceramah yang menyebut pemerintah dan aparat negara sebagai musuh yang wajib dilawan. Sikap Anda ….
+- Mengajaknya berdiskusi tentang bahaya narasi permusuhan terhadap negara dan memintanya tidak menyebarkan video itu, lalu melapor bila ia terus menyebarkannya [5]
+- Ikut menyebarkannya [1]
+- Diam saja [2]
+- Menghapus video dari ponsel Anda [3]
+- Melaporkan video itu melalui kanal aduan konten [4]
+> Narasi permusuhan terhadap negara dihadapi dengan dialog dan pelaporan bila perlu.
+
+## tkp.antiradikalisme
+Adik Anda diajak bergabung ke kelompok tertutup melalui obrolan gim daring yang mengajarkan kebencian dan kekerasan. Sikap Anda ….
+- Berbicara dengannya secara terbuka tentang bahaya kelompok itu, melibatkan orang tua, dan melaporkan akun perekrut kepada platform serta pihak berwenang [5]
+- Melarangnya bermain gim selamanya [2]
+- Membiarkannya karena hanya permainan [1]
+- Memblokir akun perekrut di perangkat adik Anda [3]
+- Memberi tahu orang tua agar mengawasi adik Anda [4]
+> Perekrutan daring menyasar remaja; pendampingan keluarga dan pelaporan resmi adalah kunci.
+
+## tkp.antiradikalisme
+Sekelompok warga ingin melarang tetangga yang berbeda agama beribadah di rumahnya sendiri. Sikap Anda ….
+- Menjelaskan bahwa kebebasan beribadah dijamin konstitusi dan mengajak tokoh masyarakat serta aparat setempat memfasilitasi dialog [5]
+- Ikut melarang agar lingkungan tetap kondusif [1]
+- Tidak ikut campur [2]
+- Menyarankan tetangga beribadah di tempat lain [3]
+- Melaporkan rencana pelarangan itu kepada aparat setempat [4]
+> Hak beribadah dilindungi UUD 1945. Dialog yang difasilitasi tokoh dan aparat mencegah tindakan intoleran.
+
+## tkp.antiradikalisme
+Anda melihat selebaran ajakan bergabung dengan kelompok yang menolak Pancasila ditempel di papan pengumuman kampus. Sikap Anda ….
+- Melaporkannya kepada pihak keamanan kampus dan mendorong pengecekan lebih lanjut kepada pihak berwenang [5]
+- Mengambil selebaran untuk dipelajari [2]
+- Membiarkannya [1]
+- Mencabut selebaran tanpa melapor [3]
+- Mendiskusikannya dengan teman-teman [4]
+> Penyebaran ajakan anti-Pancasila perlu dilaporkan agar ditelusuri oleh pihak berwenang.
+
+## tkp.antiradikalisme
+Seorang teman menyatakan simpati kepada pelaku bom bunuh diri yang dianggapnya pejuang. Sikap Anda ….
+- Mengajaknya berdiskusi tentang dampak kekerasan terhadap korban tak bersalah dan ajaran agama yang menolak kekerasan, serta mengajak berkonsultasi dengan tokoh agama moderat [5]
+- Menyetujui pendapatnya [1]
+- Menjauhinya tanpa penjelasan [2]
+- Menegurnya keras [3]
+- Mengajaknya mengikuti kajian tokoh agama yang moderat [4]
+> Simpati pada terorisme dicegah dengan dialog empatik dan rujukan yang moderat.
+
+## tkp.antiradikalisme
+Sebagian warga menolak lomba peringatan kemerdekaan karena menganggapnya bertentangan dengan ajaran agama. Sikap Anda sebagai panitia ….
+- Berdialog dengan tokoh agama dan warga untuk menyesuaikan kegiatan tanpa menghilangkan makna peringatan kemerdekaan [5]
+- Membatalkan seluruh kegiatan [2]
+- Tetap mengadakan lomba tanpa berdialog [3]
+- Menyindir warga yang menolak [1]
+- Mengundang tokoh agama untuk memberi penjelasan kepada warga [4]
+> Dialog membuat peringatan kebangsaan dapat diterima semua pihak tanpa kehilangan maknanya.
+
+## tkp.antiradikalisme
+Seorang pegawai menolak bekerja sama dalam tim dengan rekan yang berbeda agama. Sikap Anda sebagai ketua tim ….
+- Mengajaknya bicara tentang profesionalisme dan nilai kebinekaan, menegaskan pembagian tugas berdasarkan kompetensi, dan melapor kepada atasan bila ia tetap menolak [5]
+- Menuruti permintaannya agar tim tetap berjalan [1]
+- Memindahkan rekan yang berbeda agama ke tim lain [2]
+- Membiarkan keduanya bekerja terpisah [3]
+- Melaporkan sikapnya kepada atasan [4]
+> Sikap eksklusif di tempat kerja ditangani dengan pembinaan dan ketegasan pada aturan.
+
+## tkp.antiradikalisme
+Menjelang pemilu, beredar video rekayasa seorang tokoh yang menghina kelompok agama tertentu dan memicu kemarahan warga. Sikap Anda ….
+- Memeriksa keaslian video melalui sumber resmi dan cek fakta, tidak menyebarkannya, dan menyampaikan klarifikasi kepada warga di sekitar Anda [5]
+- Menyebarkannya agar warga waspada [1]
+- Mengomentari video dengan kemarahan [2]
+- Diam saja [3]
+- Melaporkan video itu kepada platform [4]
+> Konten rekayasa yang memecah belah harus diverifikasi, dihentikan penyebarannya, dan diluruskan.

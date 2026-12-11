@@ -1,0 +1,118 @@
+# SiapCPNS — Paket 1, TIU verbal (10 soal). Soal numerik dan figural dibuat otomatis oleh generator.
+@paket 1
+
+## tiu.silogisme
+Semua pegawai yang lulus uji kompetensi mendapat sertifikat.
+Sebagian pegawai bagian keuangan tidak mendapat sertifikat.
+Kesimpulan yang tepat adalah ….
+* Sebagian pegawai bagian keuangan tidak lulus uji kompetensi.
+- Semua pegawai bagian keuangan tidak lulus uji kompetensi.
+- Sebagian pegawai bagian keuangan lulus uji kompetensi.
+- Semua yang mendapat sertifikat adalah pegawai bagian keuangan.
+- Pegawai bagian keuangan tidak mengikuti uji kompetensi.
+> Setiap yang lulus pasti bersertifikat. Pegawai yang tidak bersertifikat pasti tidak lulus. Karena sebagian pegawai keuangan tidak bersertifikat, maka sebagian pegawai keuangan tidak lulus uji kompetensi.
+
+## tiu.silogisme
+Jika hujan turun deras, jalan di depan pasar tergenang.
+Jika jalan di depan pasar tergenang, angkutan umum dialihkan.
+Hari ini angkutan umum tidak dialihkan.
+Kesimpulan yang tepat adalah ….
+- Jalan di depan pasar tergenang.
+* Hari ini hujan tidak turun deras.
+- Hari ini hujan turun ringan.
+- Angkutan umum akan dialihkan besok.
+- Hujan turun deras, tetapi jalan tidak tergenang.
+> Gabungan dua premis pertama: jika hujan deras, angkutan dialihkan. Karena angkutan tidak dialihkan, dengan modus tollens hujan tidak turun deras. "Hujan ringan" tidak bisa dipastikan.
+
+## tiu.silogisme
+Rudi berangkat ke kantor naik kereta atau bus.
+Jika Rudi naik kereta, ia tiba sebelum pukul 08.00.
+Hari ini Rudi tiba setelah pukul 08.00.
+Kesimpulan yang tepat adalah ….
+* Hari ini Rudi naik bus.
+- Hari ini Rudi naik kereta.
+- Hari ini Rudi tidak berangkat ke kantor.
+- Bus selalu tiba setelah pukul 08.00.
+- Rudi naik kereta lalu berganti bus.
+> Rudi tiba setelah pukul 08.00, jadi ia tidak naik kereta (modus tollens). Karena pilihannya kereta atau bus, maka ia naik bus (silogisme disjungtif).
+
+## tiu.silogisme
+Tidak ada atlet yang merokok.
+Sebagian anggota klub voli adalah atlet.
+Kesimpulan yang tepat adalah ….
+* Sebagian anggota klub voli tidak merokok.
+- Semua anggota klub voli tidak merokok.
+- Sebagian anggota klub voli merokok.
+- Semua atlet adalah anggota klub voli.
+- Tidak ada anggota klub voli yang merokok.
+> Anggota klub voli yang merupakan atlet pasti tidak merokok. Anggota lainnya tidak diketahui, sehingga yang pasti hanya: sebagian anggota klub voli tidak merokok.
+
+## tiu.induktif
+Selama tiga tahun terakhir, desa-desa yang memiliki kelompok tani aktif mengalami kenaikan hasil panen padi, sedangkan desa tanpa kelompok tani aktif cenderung stagnan. Curah hujan dan luas sawah di desa-desa tersebut relatif sama.
+Kesimpulan yang paling didukung oleh data tersebut adalah ….
+* Keberadaan kelompok tani aktif berkaitan dengan kenaikan hasil panen.
+- Curah hujan tidak memengaruhi hasil panen di daerah mana pun.
+- Setiap desa pasti mengalami kenaikan panen bila membentuk kelompok tani.
+- Desa tanpa kelompok tani aktif mengalami gagal panen.
+- Kelompok tani hanya terbentuk di desa yang kaya.
+> Data menunjukkan hubungan antara kelompok tani aktif dan kenaikan panen ketika faktor lain relatif sama. Pilihan lain terlalu luas, terlalu pasti, atau tidak didukung data.
+
+## tiu.induktif
+Setiap kali kantor mengadakan pelatihan pada pekan pertama peluncuran aplikasi baru, jumlah keluhan pengguna bulan itu menurun. Pada dua peluncuran tanpa pelatihan, keluhan justru meningkat.
+Pernyataan yang paling tepat berdasarkan informasi tersebut adalah ….
+* Pelatihan di awal peluncuran cenderung menekan jumlah keluhan pengguna.
+- Aplikasi yang diluncurkan tanpa pelatihan pasti gagal digunakan.
+- Keluhan pengguna hanya disebabkan oleh kurangnya pelatihan.
+- Pelatihan membuat aplikasi bebas dari kesalahan.
+- Kantor sebaiknya tidak lagi meluncurkan aplikasi baru.
+> Pola yang konsisten mendukung kesimpulan "cenderung", bukan "pasti" atau "hanya". Penalaran induktif menghasilkan kesimpulan yang mungkin benar, sehingga pilihan yang terukur paling tepat.
+
+## tiu.induktif
+Survei terhadap 400 pengguna kereta komuter di Jakarta menunjukkan 70 persen responden lebih suka membayar dengan kartu elektronik daripada tunai.
+Kesimpulan yang paling tepat adalah ….
+* Mayoritas pengguna kereta komuter yang disurvei lebih menyukai pembayaran dengan kartu elektronik.
+- Tujuh puluh persen penduduk Indonesia menggunakan kartu elektronik.
+- Pembayaran tunai di kereta komuter akan segera dihapus.
+- Semua pengguna kereta komuter memiliki kartu elektronik.
+- Tiga puluh persen responden tidak pernah naik kereta komuter.
+> Kesimpulan hanya berlaku untuk kelompok yang disurvei. Menggeneralisasi ke seluruh penduduk Indonesia atau meramalkan kebijakan tidak didukung data.
+
+## tiu.analitis
+Lima pegawai (P, Q, R, S, dan T) mengantre di loket.
+• T berada di posisi paling depan.
+• Q tepat di belakang P.
+• R tidak berada di posisi pertama atau terakhir.
+• S tidak bersebelahan dengan T.
+Urutan dari depan yang mungkin adalah ….
+* T, R, P, Q, S
+- T, S, R, P, Q
+- T, P, Q, S, R
+- R, T, P, Q, S
+- T, Q, P, R, S
+> Periksa setiap urutan: T, S, R, P, Q salah karena S bersebelahan dengan T; T, P, Q, S, R salah karena R di posisi terakhir; R, T, P, Q, S salah karena T bukan yang terdepan; T, Q, P, R, S salah karena Q berada di depan P. Hanya T, R, P, Q, S yang memenuhi semua syarat.
+
+## tiu.analitis
+Ani, Budi, dan Citra masing-masing bertugas di bagian umum, keuangan, dan perencanaan, dan tidak ada yang bertugas di bagian yang sama.
+• Ani tidak bertugas di bagian keuangan.
+• Budi tidak bertugas di bagian perencanaan maupun keuangan.
+Pernyataan yang pasti benar adalah ….
+* Citra bertugas di bagian keuangan.
+- Ani bertugas di bagian umum.
+- Budi bertugas di bagian perencanaan.
+- Citra bertugas di bagian perencanaan.
+- Ani bertugas di bagian keuangan.
+> Budi pasti di bagian umum. Ani bukan di keuangan dan bagian umum sudah terisi, jadi Ani di perencanaan. Sisanya, Citra di bagian keuangan.
+
+## tiu.analitis
+Rapat koordinasi lima bidang (pertanian, kesehatan, pendidikan, perhubungan, dan pariwisata) dijadwalkan Senin sampai Jumat, satu bidang setiap hari.
+• Bidang pariwisata dijadwalkan pada hari Rabu.
+• Bidang kesehatan dijadwalkan tepat sehari sebelum bidang perhubungan.
+• Bidang pendidikan dijadwalkan setelah bidang perhubungan.
+• Bidang pertanian tidak dijadwalkan pada hari Senin maupun Jumat.
+Bidang yang dijadwalkan pada hari Kamis adalah ….
+* pertanian
+- kesehatan
+- pendidikan
+- perhubungan
+- pariwisata
+> Kesehatan dan perhubungan harus berurutan tanpa melewati Rabu: Senin–Selasa atau Kamis–Jumat. Jika perhubungan hari Jumat, pendidikan tidak mungkin setelahnya, jadi kesehatan Senin dan perhubungan Selasa. Pertanian bukan Senin atau Jumat, sehingga pertanian hari Kamis dan pendidikan hari Jumat.

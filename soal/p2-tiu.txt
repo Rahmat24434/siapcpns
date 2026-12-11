@@ -1,0 +1,114 @@
+# SiapCPNS — Paket 2, TIU verbal (10 soal)
+@paket 2
+
+## tiu.silogisme
+Semua peserta yang lolos seleksi administrasi mengikuti SKD.
+Sebagian peserta dari Kota Banjarbaru lolos seleksi administrasi.
+Kesimpulan yang tepat adalah ….
+* Sebagian peserta dari Kota Banjarbaru mengikuti SKD.
+- Semua peserta dari Kota Banjarbaru mengikuti SKD.
+- Sebagian peserta dari Kota Banjarbaru tidak mengikuti SKD.
+- Semua yang mengikuti SKD berasal dari Kota Banjarbaru.
+- Tidak ada peserta dari Kota Banjarbaru yang mengikuti SKD.
+> Peserta Banjarbaru yang lolos administrasi pasti mengikuti SKD. Yang tidak lolos tidak diketahui, jadi yang pasti hanya sebagian.
+
+## tiu.silogisme
+"Jika seorang pegawai disiplin, maka ia mendapat tunjangan kinerja penuh."
+Pernyataan yang setara (ekuivalen) dengan pernyataan tersebut adalah ….
+* Jika seorang pegawai tidak mendapat tunjangan kinerja penuh, maka ia tidak disiplin.
+- Jika seorang pegawai mendapat tunjangan kinerja penuh, maka ia disiplin.
+- Jika seorang pegawai tidak disiplin, maka ia tidak mendapat tunjangan kinerja penuh.
+- Seorang pegawai disiplin dan tidak mendapat tunjangan kinerja penuh.
+- Semua pegawai mendapat tunjangan kinerja penuh.
+> "Jika p maka q" setara dengan kontraposisinya, "jika tidak q maka tidak p". Konvers dan invers tidak setara.
+
+## tiu.silogisme
+Ingkaran dari pernyataan "Semua jalan di desa itu sudah diaspal" adalah ….
+* Ada jalan di desa itu yang belum diaspal.
+- Semua jalan di desa itu belum diaspal.
+- Tidak ada jalan di desa itu yang sudah diaspal.
+- Sebagian jalan di desa itu sudah diaspal.
+- Jalan di desa itu akan segera diaspal.
+> Ingkaran "semua … sudah" adalah "ada (sebagian) … yang belum". Cukup satu jalan belum diaspal untuk membuat pernyataan awal salah.
+
+## tiu.silogisme
+Jika anggaran disetujui, pembangunan jembatan dimulai.
+Jika pembangunan jembatan dimulai, akses warga ke pasar membaik.
+Anggaran disetujui.
+Kesimpulan yang tepat adalah ….
+* Akses warga ke pasar membaik.
+- Pembangunan jembatan tidak dimulai.
+- Akses warga ke pasar tidak berubah.
+- Anggaran tidak disetujui.
+- Jika akses ke pasar membaik, anggaran disetujui.
+> Dua premis pertama membentuk: jika anggaran disetujui, akses membaik. Karena anggaran disetujui, akses ke pasar membaik (modus ponens).
+
+## tiu.induktif
+Pengamatan di lima puskesmas menunjukkan antrean terpanjang selalu terjadi pada Senin pagi, sedangkan hari lain relatif lengang.
+Kesimpulan yang paling masuk akal adalah ….
+* Senin pagi cenderung menjadi waktu tersibuk di puskesmas-puskesmas yang diamati.
+- Semua puskesmas di Indonesia sepi kecuali hari Senin.
+- Puskesmas kekurangan dokter setiap hari Senin.
+- Warga hanya jatuh sakit pada akhir pekan.
+- Antrean hari Senin disebabkan sistem antrean daring.
+> Kesimpulan induktif yang baik tidak melampaui data: berlaku untuk puskesmas yang diamati dan tidak menebak penyebab yang tidak disebutkan.
+
+## tiu.induktif
+Pada empat kenaikan harga cabai segar terakhir, permintaan cabai kering olahan di toko daring selalu meningkat pada minggu berikutnya.
+Pernyataan yang paling didukung informasi tersebut adalah ….
+* Kenaikan harga cabai segar cenderung diikuti peningkatan permintaan cabai kering olahan.
+- Cabai kering olahan lebih sehat daripada cabai segar.
+- Harga cabai segar naik karena penjualan di toko daring.
+- Pedagang pasar beralih berjualan di toko daring.
+- Permintaan cabai segar selalu turun saat harganya naik.
+> Pola yang berulang mendukung kecenderungan hubungan antara dua peristiwa, tanpa menyimpulkan hal yang tidak diamati.
+
+## tiu.induktif
+Dari 20 desa yang memasang lampu jalan tenaga surya, 18 desa melaporkan penurunan kasus pencurian pada malam hari, sedangkan dua desa lainnya tidak mengalami perubahan.
+Kesimpulan yang paling tepat adalah ….
+* Pemasangan lampu jalan tenaga surya umumnya diikuti penurunan pencurian malam hari di desa-desa tersebut.
+- Lampu jalan tenaga surya pasti menghapus pencurian.
+- Dua desa itu salah memasang lampu jalan.
+- Pencurian hanya terjadi di desa tanpa lampu jalan.
+- Lampu jalan biasa tidak berpengaruh terhadap pencurian.
+> Data menunjukkan kecenderungan umum (18 dari 20), bukan kepastian. Kesimpulan lain mengandung klaim yang tidak didukung data.
+
+## tiu.analitis
+Nilai lima peserta tes diketahui sebagai berikut.
+• Dina lebih tinggi daripada Eko.
+• Fajar lebih rendah daripada Eko, tetapi lebih tinggi daripada Gina.
+• Hana lebih tinggi daripada Dina.
+Peserta dengan nilai tertinggi ketiga adalah ….
+* Eko
+- Hana
+- Dina
+- Fajar
+- Gina
+> Urutan dari tertinggi: Hana, Dina, Eko, Fajar, Gina. Peringkat ketiga adalah Eko.
+
+## tiu.analitis
+Lima kantor dinas berderet dari utara ke selatan di satu jalan: Kesehatan, Pendidikan, Sosial, Pertanian, dan Perhubungan.
+• Kantor Kesehatan paling utara.
+• Kantor Perhubungan berada di posisi tengah.
+• Kantor Sosial tepat di sebelah selatan Kantor Pendidikan.
+• Kantor Pertanian bersebelahan dengan Kantor Kesehatan.
+Kantor yang berada paling selatan adalah ….
+* Sosial
+- Kesehatan
+- Pendidikan
+- Pertanian
+- Perhubungan
+> Kesehatan di posisi 1 dan Perhubungan di posisi 3. Pertanian harus di posisi 2. Pasangan Pendidikan–Sosial hanya muat di posisi 4–5, sehingga Sosial paling selatan.
+
+## tiu.analitis
+Panitia memilih tiga dari lima orang (Ika, Joni, Kiki, Lala, dan Miko) untuk sebuah tim.
+• Jika Ika dipilih, Joni juga dipilih.
+• Kiki dan Lala tidak boleh dipilih bersamaan.
+• Miko pasti dipilih.
+Susunan tim yang memenuhi semua syarat adalah ….
+* Ika, Joni, Miko
+- Ika, Kiki, Miko
+- Kiki, Lala, Miko
+- Joni, Kiki, Lala
+- Ika, Joni, Kiki
+> Susunan Ika–Kiki–Miko melanggar syarat Ika harus bersama Joni. Kiki–Lala–Miko dan Joni–Kiki–Lala memilih Kiki dan Lala bersamaan. Ika–Joni–Kiki tidak memuat Miko. Hanya Ika–Joni–Miko yang memenuhi semua syarat.

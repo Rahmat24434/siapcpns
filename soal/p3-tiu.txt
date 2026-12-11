@@ -1,0 +1,113 @@
+# SiapCPNS — Paket 3, TIU verbal (10 soal)
+@paket 3
+
+## tiu.silogisme
+Semua pegawai yang mengikuti diklat mendapatkan sertifikat.
+Rina tidak mendapatkan sertifikat.
+Kesimpulan yang tepat adalah ….
+* Rina tidak mengikuti diklat.
+- Rina mengikuti diklat.
+- Rina bukan pegawai.
+- Semua yang tidak mengikuti diklat tidak bersertifikat.
+- Rina akan mengikuti diklat berikutnya.
+> Jika Rina mengikuti diklat, ia pasti bersertifikat. Karena ia tidak bersertifikat, ia tidak mengikuti diklat (modus tollens).
+
+## tiu.silogisme
+Rapat koordinasi diadakan di aula atau di ruang kepala dinas.
+Aula sedang direnovasi sehingga tidak dapat dipakai.
+Kesimpulan yang tepat adalah ….
+* Rapat koordinasi diadakan di ruang kepala dinas.
+- Rapat koordinasi diadakan di aula.
+- Rapat koordinasi ditunda.
+- Ruang kepala dinas sedang direnovasi.
+- Rapat koordinasi diadakan di luar kantor.
+> Dari dua kemungkinan, aula tidak bisa dipakai, sehingga yang tersisa adalah ruang kepala dinas (silogisme disjungtif).
+
+## tiu.silogisme
+Tidak ada kendaraan dinas yang boleh dipakai untuk mudik.
+Semua mobil di garasi belakang adalah kendaraan dinas.
+Kesimpulan yang tepat adalah ….
+* Semua mobil di garasi belakang tidak boleh dipakai untuk mudik.
+- Sebagian mobil di garasi belakang boleh dipakai untuk mudik.
+- Semua kendaraan dinas berada di garasi belakang.
+- Mobil pribadi tidak boleh dipakai untuk mudik.
+- Sebagian kendaraan dinas boleh dipakai untuk mudik.
+> Semua mobil di garasi belakang termasuk kendaraan dinas, dan tidak ada kendaraan dinas yang boleh dipakai mudik.
+
+## tiu.silogisme
+Ingkaran dari pernyataan "Harga beras naik dan pasokan beras berkurang" adalah ….
+* Harga beras tidak naik atau pasokan beras tidak berkurang.
+- Harga beras tidak naik dan pasokan beras tidak berkurang.
+- Harga beras naik atau pasokan beras berkurang.
+- Jika harga beras naik, maka pasokan beras berkurang.
+- Harga beras turun dan pasokan beras bertambah.
+> Ingkaran "p dan q" adalah "tidak p atau tidak q". Cukup salah satu bagian tidak terjadi agar pernyataan awal salah.
+
+## tiu.induktif
+Lima kelurahan yang menerapkan pemilahan sampah dari rumah tangga mengalami penurunan biaya angkut sampah, sedangkan kelurahan yang belum menerapkannya tidak mengalami penurunan.
+Kesimpulan yang paling tepat adalah ….
+* Pemilahan sampah dari rumah tangga cenderung menurunkan biaya angkut sampah kelurahan.
+- Semua kelurahan pasti menghemat anggaran bila memilah sampah.
+- Sampah kelurahan hanya berasal dari rumah tangga.
+- Kelurahan yang belum memilah sampah boros anggaran.
+- Biaya angkut tidak dipengaruhi jumlah sampah.
+> Perbandingan dua kelompok kelurahan mendukung kecenderungan, bukan kepastian atau klaim lain yang tidak diamati.
+
+## tiu.induktif
+Dalam tiga tahun terakhir, jumlah pendaftar beasiswa daerah selalu meningkat pada tahun ketika pengumuman disebarkan melalui media sosial selain melalui surat ke sekolah.
+Kesimpulan yang paling didukung informasi tersebut adalah ….
+* Pengumuman melalui media sosial cenderung menjangkau lebih banyak calon pendaftar.
+- Surat ke sekolah tidak pernah dibaca siswa.
+- Semua siswa menggunakan media sosial.
+- Beasiswa daerah makin mudah diperoleh.
+- Jumlah penerima beasiswa juga ikut meningkat.
+> Data hanya berbicara tentang jumlah pendaftar dan saluran pengumuman, sehingga kesimpulan yang tepat terbatas pada hubungan keduanya.
+
+## tiu.induktif
+Data puskesmas menunjukkan kasus diare pada anak meningkat setiap musim hujan selama empat tahun terakhir, terutama di desa yang belum memiliki akses air bersih.
+Kesimpulan yang paling tepat adalah ….
+* Musim hujan dan keterbatasan akses air bersih berkaitan dengan meningkatnya kasus diare pada anak.
+- Air hujan adalah penyebab utama diare.
+- Desa yang memiliki akses air bersih bebas dari diare.
+- Diare hanya menyerang anak-anak.
+- Puskesmas kekurangan obat setiap musim hujan.
+> Pola berulang menunjukkan keterkaitan dua faktor dengan kenaikan kasus, tanpa menetapkan satu penyebab tunggal atau klaim mutlak.
+
+## tiu.analitis
+Enam peserta, yaitu Ani, Bayu, Cici, Doni, Euis, dan Feri, duduk di dua baris (depan dan belakang) yang masing-masing berisi tiga kursi.
+• Ani dan Bayu duduk di baris depan.
+• Cici duduk tepat di belakang Ani.
+• Doni tidak duduk di baris yang sama dengan Bayu.
+Pernyataan yang pasti benar adalah ….
+* Doni duduk di baris belakang.
+- Euis duduk di baris depan.
+- Feri duduk di baris belakang.
+- Cici duduk di baris depan.
+- Bayu duduk tepat di belakang Doni.
+> Bayu di depan, jadi Doni di belakang. Cici juga di belakang. Kursi terakhir di depan dan di belakang bisa diisi Euis atau Feri, sehingga posisi mereka tidak pasti.
+
+## tiu.analitis
+Andi, Budi, dan Caca masing-masing mendapat satu jadwal piket pada hari Senin, Rabu, dan Jumat.
+• Andi tidak piket pada hari Senin.
+• Caca piket tepat pada jadwal sebelum Andi.
+• Budi tidak piket pada hari Jumat.
+Yang piket pada hari Rabu adalah ….
+* Caca
+- Andi
+- Budi
+- Budi dan Caca bergantian
+- Tidak dapat dipastikan
+> Bila Andi Rabu, Caca Senin dan Budi Jumat, padahal Budi tidak boleh Jumat. Jadi Andi Jumat, Caca Rabu, dan Budi Senin.
+
+## tiu.analitis
+Lima paket barang ditimbang.
+• Paket P lebih berat daripada paket Q.
+• Paket R lebih ringan daripada Q, tetapi lebih berat daripada S.
+• Paket T lebih berat daripada P.
+Paket yang beratnya berada di urutan kedua terberat adalah ….
+* P
+- Q
+- R
+- S
+- T
+> Urutan dari terberat: T, P, Q, R, S. Urutan kedua adalah paket P.

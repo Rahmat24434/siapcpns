@@ -1,0 +1,117 @@
+# SiapCPNS — Paket 4, TIU verbal (10 soal)
+@paket 4
+
+## tiu.silogisme
+Semua kepala sekolah di kabupaten itu bergelar sarjana pendidikan.
+Pak Rahman tidak bergelar sarjana pendidikan.
+Kesimpulan yang tepat adalah ….
+* Pak Rahman bukan kepala sekolah di kabupaten itu.
+- Pak Rahman adalah kepala sekolah di kabupaten itu.
+- Pak Rahman bukan seorang guru.
+- Semua sarjana pendidikan adalah kepala sekolah.
+- Pak Rahman akan menjadi kepala sekolah.
+> Jika Pak Rahman kepala sekolah di kabupaten itu, ia pasti sarjana pendidikan. Karena tidak, ia bukan kepala sekolah di kabupaten itu.
+
+## tiu.silogisme
+Jika stok vaksin tiba, puskesmas membuka layanan imunisasi.
+Hari ini puskesmas tidak membuka layanan imunisasi.
+Kesimpulan yang tepat adalah ….
+* Stok vaksin belum tiba hari ini.
+- Stok vaksin sudah tiba hari ini.
+- Puskesmas tutup hari ini.
+- Layanan imunisasi dibuka minggu depan.
+- Tidak dapat ditarik kesimpulan apa pun.
+> Modus tollens: jika p maka q; q tidak terjadi; maka p tidak terjadi.
+
+## tiu.silogisme
+Jika lampu taman menyala, ada petugas yang berjaga.
+Malam ini lampu taman tidak menyala.
+Kesimpulan yang tepat adalah ….
+* Tidak dapat dipastikan apakah ada petugas yang berjaga.
+- Malam ini tidak ada petugas yang berjaga.
+- Malam ini ada petugas yang berjaga.
+- Lampu taman sedang rusak.
+- Petugas mematikan lampu taman.
+> Mengingkari sebab tidak memastikan akibatnya. Petugas bisa saja tetap berjaga walau lampu padam, sehingga tidak ada kesimpulan pasti.
+
+## tiu.silogisme
+Sebagian pegawai yang hadir rapat adalah anggota tim anggaran.
+Semua anggota tim anggaran wajib menyusun laporan.
+Kesimpulan yang tepat adalah ….
+* Sebagian pegawai yang hadir rapat wajib menyusun laporan.
+- Semua pegawai yang hadir rapat wajib menyusun laporan.
+- Semua yang wajib menyusun laporan hadir rapat.
+- Sebagian pegawai yang hadir rapat tidak wajib menyusun laporan.
+- Tidak ada pegawai yang hadir rapat yang wajib menyusun laporan.
+> Pegawai rapat yang merupakan anggota tim anggaran pasti wajib menyusun laporan. Pegawai rapat lainnya tidak diketahui.
+
+## tiu.induktif
+Tiga kantor kecamatan yang memasang layar antrean digital mencatat penurunan keluhan tentang antrean, sedangkan kecamatan lain yang belum memasangnya tidak mengalami perubahan.
+Kesimpulan yang paling tepat adalah ….
+* Layar antrean digital cenderung mengurangi keluhan antrean di kantor kecamatan.
+- Semua keluhan warga disebabkan antrean.
+- Kecamatan yang belum memasang layar pelayanannya buruk.
+- Layar antrean digital pasti menghapus keluhan di mana pun.
+- Warga lebih menyukai kantor kecamatan yang modern.
+> Data mendukung kecenderungan yang terbatas pada keluhan antrean, bukan klaim mutlak atau kesimpulan di luar data.
+
+## tiu.induktif
+Survei kepuasan layanan diisi oleh 50 warga yang datang pada Sabtu pagi, dan 90 persen menyatakan puas.
+Pernyataan yang paling tepat tentang hasil survei tersebut adalah ….
+* Hasil survei menggambarkan kepuasan warga yang datang Sabtu pagi, belum tentu seluruh pengguna layanan.
+- Sembilan puluh persen seluruh warga puas terhadap layanan.
+- Layanan tidak memerlukan perbaikan apa pun.
+- Hari Sabtu adalah hari dengan layanan terbaik.
+- Warga yang datang di hari lain tidak puas.
+> Sampel hanya mewakili kelompok yang disurvei. Generalisasi ke semua pengguna memerlukan sampel yang lebih beragam.
+
+## tiu.induktif
+Kabupaten A dan Kabupaten B memiliki jumlah penduduk, luas lahan pertanian, dan curah hujan yang mirip. Kabupaten A berhasil menaikkan produksi jagung setelah membangun embung di desa-desa.
+Kesimpulan yang paling masuk akal adalah ….
+* Kabupaten B kemungkinan dapat menaikkan produksi jagung bila membangun embung desa.
+- Kabupaten B pasti berhasil menaikkan produksi jagung tahun ini.
+- Kabupaten A lebih maju daripada Kabupaten B dalam segala hal.
+- Embung adalah satu-satunya cara menaikkan produksi jagung.
+- Kabupaten B tidak memerlukan embung.
+> Analogi induktif: karena kondisi kedua kabupaten mirip, hasil di A mungkin terjadi di B. Kata "kemungkinan" menjaga kesimpulan tetap terukur.
+
+## tiu.analitis
+Lima instansi menempati gedung lima lantai, satu instansi di setiap lantai.
+• Dinas Kominfo berada di lantai 3.
+• Bappeda berada tepat di atas Dinas Kominfo.
+• Inspektorat tidak berada di lantai 1.
+• BPKAD berada tepat di bawah Inspektorat.
+Instansi yang berada di lantai 5 adalah ….
+* Dinas Sosial
+- Bappeda
+- Inspektorat
+- BPKAD
+- Dinas Kominfo
+> Kominfo lantai 3 dan Bappeda lantai 4. Jika Inspektorat lantai 5, BPKAD harus lantai 4 yang sudah terisi. Jadi Inspektorat lantai 2, BPKAD lantai 1, dan Dinas Sosial lantai 5.
+
+## tiu.analitis
+Dalam lomba lari:
+• Arga finis sebelum Bima.
+• Candra finis setelah Bima.
+• Dedi finis sebelum Arga.
+• Eka finis tepat setelah Candra.
+Pelari yang finis di urutan ketiga adalah ….
+* Bima
+- Arga
+- Candra
+- Dedi
+- Eka
+> Urutan finis: Dedi, Arga, Bima, Candra, Eka. Urutan ketiga adalah Bima.
+
+## tiu.analitis
+Tim survei beranggotakan tiga orang yang dipilih dari Fani, Gilang, Hesti, Iwan, dan Joko.
+• Fani dan Gilang tidak boleh berada dalam satu tim.
+• Jika Hesti ikut, Iwan juga ikut.
+• Joko tidak ikut.
+Susunan tim yang mungkin adalah ….
+* Fani, Hesti, Iwan
+- Fani, Gilang, Iwan
+- Gilang, Hesti, Joko
+- Fani, Hesti, Gilang
+- Hesti, Iwan, Joko
+> Susunan yang memuat Joko gugur, begitu pula yang memuat Fani dan Gilang bersamaan. Fani–Hesti–Iwan memenuhi semua syarat karena Hesti ikut bersama Iwan.
