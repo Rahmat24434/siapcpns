@@ -285,7 +285,7 @@ self.addEventListener('activate', function (e) {
 });
 self.addEventListener('fetch', function (e) {
   var req = e.request; if (req.method !== 'GET') return;
-  var url = new URL(req.url); if (url.origin !== self.location.origin) return;
+  var url = new URL(req.url); if (url.origin !== self.location.origin || url.pathname.indexOf(new URL(self.registration.scope).pathname) !== 0) return;
   var fresh = req.mode === 'navigate' || /\\.(txt|json|xml)$/.test(url.pathname);
   if (fresh) {
     e.respondWith(fetch(req).then(function (res) { if (res.ok) { var cp = res.clone(); caches.open(CACHE).then(function (c) { c.put(req, cp); }); } return res; })
