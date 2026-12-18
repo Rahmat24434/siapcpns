@@ -263,16 +263,121 @@
         (ev.lulus ? '<p class="verdict ok">Nilaimu memenuhi semua ambang batas. Pertahankan, lalu kejar nilai total setinggi mungkin karena kelulusan SKD juga ditentukan peringkat.</p>' : '<p class="verdict no">Belum memenuhi: ' + ev.kurang.join(', ') + '. Fokuskan latihan pada materi dengan bar terpendek di bawah.</p>') + '</div></div>'
         : '<div class="lat-sum"><div><b>' + (att.subtes && att.subtes[0] === 'tkp' ? sk.tkp + '</b><span>poin TKP dari ' + nSoal * 5 : att.benar + '</b><span>benar dari ' + nSoal) + '</span></div><div><b>' + att.kosong + '</b><span>tidak dijawab</span></div></div>') +
       '<h2>Rincian per materi</h2><div class="tbl-wrap"><table class="per-materi"><thead><tr><th>Subtes</th><th>Materi</th><th>Hasil</th><th><span class="sr">Grafik</span></th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
-      '<div class="hasil-act"><a class="btn btn-ink" href="#/bahas/' + att.id + '">Lihat pembahasan</a><button type="button" class="btn btn-line ulang">Ulangi</button><button type="button" class="btn btn-line bagikan">Bagikan hasil</button><a class="btn btn-line" href="' + SC.BASE + 'riwayat/">Riwayat nilai</a></div>' +
+      '<div class="hasil-act"><a class="btn btn-ink" href="#/bahas/' + att.id + '">Lihat pembahasan</a><button type="button" class="btn btn-line ulang">Ulangi</button><button type="button" class="btn btn-line bagikan" data-bagikan>Bagikan hasil</button><a class="btn btn-line" href="' + SC.BASE + 'riwayat/">Riwayat nilai</a></div>' +
       '<aside class="dukung-card"><p>SiapCPNS gratis, tanpa iklan, dan tanpa login. Kalau latihan ini membantu, dukung pengembangannya lewat Saweria agar bank soal terus bertambah.</p><a class="btn btn-ink" href="' + SC.LINK.saweria + '" target="_blank" rel="noopener">Dukung di Saweria</a></aside></section>';
     $('.ulang', root).onclick = function () { w.dispatchEvent(new CustomEvent('sc-ulang', { detail: att })); };
-    $('.bagikan', root).onclick = function () {
-      var txt = sim ? 'Nilai simulasi CAT SKD saya di SiapCPNS: TWK ' + sk.twk + ', TIU ' + sk.tiu + ', TKP ' + sk.tkp + ', total ' + sk.total + (ev.lulus ? ' (memenuhi ambang batas)' : '') + '. Coba juga:' : 'Saya baru latihan ' + att.title + ' di SiapCPNS. Coba juga:';
-      var url = 'https://rahmat24434.github.io/siapcpns/';
-      if (navigator.share) navigator.share({ title: 'SiapCPNS', text: txt, url: url }).catch(function () { });
-      else if (navigator.clipboard) navigator.clipboard.writeText(txt + ' ' + url).then(function () { SC.toast('Teks hasil disalin.'); });
-    };
+    var tkpSaja = att.subtes && att.subtes[0] === 'tkp';
+    var txt = sim ? 'Nilai simulasi CAT SKD saya di SiapCPNS: TWK ' + sk.twk + ', TIU ' + sk.tiu + ', TKP ' + sk.tkp + ', total ' + sk.total + (ev.lulus ? ' (memenuhi ambang batas)' : '') + '. Coba juga:'
+      : 'Hasil ' + att.title + ' saya di SiapCPNS: ' + (tkpSaja ? sk.tkp + ' poin TKP dari ' + nSoal * 5 : att.benar + ' dari ' + nSoal + ' soal benar') + '. Coba juga:';
+    var url = location.origin + location.pathname;
+    SC.pasangBagikan($('.bagikan', root), $('.hasil-act', root), {
+      teks: txt, url: url, judul: att.title, namaBerkas: 'hasil-' + (sim ? 'simulasi-skd' : 'latihan') + '-siapcpns.png',
+      gambar: function () {
+        return SC.kartuHasil(sim ? { sim: true, judul: 'Hasil ' + att.title, sesi: 'Kategori ' + K.label.toLowerCase(), skor: sk, kategori: att.kategori, lulus: ev.lulus }
+          : { judul: att.title, sesi: 'Dijawab ' + dijawab + ' dari ' + nSoal + ' soal dalam ' + SC.durasi(att.used),
+            utama: tkpSaja ? String(sk.tkp) : att.benar + '/' + nSoal, label: tkpSaja ? 'poin TKP dari ' + nSoal * 5 : 'jawaban benar' });
+      }
+    });
     w.scrollTo(0, 0);
+  };
+
+  /* ================= kartu hasil untuk dibagikan ================= */
+  // Gambar 1080x1080 dibuat di perangkat (kanvas), tidak ada data yang dikirim ke server.
+  var KW = { kertas: '#F3F5F8', putih: '#FFFFFF', grafit: '#22262C', pudar: '#5A6472', garis: '#DFE3EA', tinta: '#C0265A', ok: '#157A4A', okLembut: '#E2F3EA' };
+  var HURUF = '"Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
+  var TAMPIL = '"Big Shoulders Display", "Arial Narrow", "Roboto Condensed", sans-serif';
+  function pasHuruf(x, teks, lebar, ukuran, berat, keluarga, min) {
+    var u = ukuran; min = min || 26;
+    x.font = berat + ' ' + u + 'px ' + keluarga;
+    while (u > min && x.measureText(teks).width > lebar) { u -= 2; x.font = berat + ' ' + u + 'px ' + keluarga; }
+    return u;
+  }
+  function muatGambar(src) {
+    return new Promise(function (ok, gagal) { var i = new Image(); i.onload = function () { ok(i); }; i.onerror = gagal; i.src = src; });
+  }
+  SC.kartuHasil = function (o) {
+    var SISI = 1080, TEPI = 80, lebar = SISI - 2 * TEPI;
+    var huruf = d.fonts ? Promise.all([d.fonts.load('800 120px ' + TAMPIL), d.fonts.load('700 40px ' + TAMPIL), d.fonts.load('700 40px ' + HURUF), d.fonts.load('400 40px ' + HURUF)]).catch(function () { }) : Promise.resolve();
+    return huruf.then(function () { return muatGambar(SC.BASE + 'assets/img/favicon.svg').catch(function () { return null; }); }).then(function (logo) {
+      var c = d.createElement('canvas'); c.width = c.height = SISI;
+      var x = c.getContext('2d');
+      x.fillStyle = KW.putih; x.fillRect(0, 0, SISI, SISI);
+      x.textBaseline = 'middle';
+      if (logo) x.drawImage(logo, TEPI, 82, 64, 64);
+      x.fillStyle = KW.grafit; x.font = '700 46px ' + HURUF; x.fillText('SiapCPNS', TEPI + (logo ? 82 : 0), 115);
+      var tgl = ''; try { tgl = new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { }
+      x.fillStyle = KW.pudar; x.font = '400 32px ' + HURUF; x.textAlign = 'right'; x.fillText(tgl, SISI - TEPI, 115); x.textAlign = 'left';
+      x.fillStyle = KW.garis; x.fillRect(TEPI, 190, lebar, 3);
+      x.textBaseline = 'alphabetic';
+      x.fillStyle = KW.grafit; pasHuruf(x, o.judul, lebar, 96, 800, TAMPIL); x.fillText(o.judul, TEPI, 300);
+      x.fillStyle = KW.pudar; pasHuruf(x, o.sesi, lebar, 38, 400, HURUF); x.fillText(o.sesi, TEPI, 358);
+      if (o.sim) {
+        var R = SC.RULES, K = R.kategori[o.kategori || 'umum'] || R.kategori.umum;
+        var kiri = TEPI + 130, kanan = SISI - TEPI - 190, y = 440;
+        ['twk', 'tiu', 'tkp'].forEach(function (s, i) {
+          var v = o.skor[s] || 0, mx = R.maks[s], pg = K[s], yy = y + i * 108;
+          x.fillStyle = KW.grafit; x.font = '800 60px ' + TAMPIL; x.textBaseline = 'middle'; x.fillText(s.toUpperCase(), TEPI, yy);
+          x.fillStyle = KW.kertas; x.fillRect(kiri, yy - 14, kanan - kiri, 28);
+          x.fillStyle = KW.garis; for (var t = 1; t < 10; t++) x.fillRect(kiri + (kanan - kiri) * t / 10, yy - 14, 2, 28);
+          x.fillStyle = pg == null ? KW.grafit : v >= pg ? KW.ok : KW.tinta;
+          x.fillRect(kiri, yy - 14, (kanan - kiri) * Math.min(1, v / mx), 28);
+          if (pg != null) { var px = kiri + (kanan - kiri) * pg / mx; x.fillStyle = KW.grafit; x.fillRect(px - 2, yy - 26, 4, 52); }
+          x.fillStyle = KW.grafit; x.font = '800 56px ' + TAMPIL; x.textAlign = 'right'; x.fillText(String(v), SISI - TEPI - 66, yy + 2);
+          x.fillStyle = KW.pudar; x.font = '700 32px ' + TAMPIL; x.fillText('/' + mx, SISI - TEPI, yy + 8); x.textAlign = 'left';
+        });
+        x.textBaseline = 'alphabetic';
+        x.fillStyle = KW.garis; x.fillRect(TEPI, 736, lebar, 3);
+        x.fillStyle = KW.pudar; x.font = '700 40px ' + TAMPIL; x.fillText('TOTAL', TEPI, 790);
+        x.fillStyle = KW.grafit; x.font = '800 150px ' + TAMPIL; x.fillText(String(o.skor.total), TEPI, 950);
+        var lt = x.measureText(String(o.skor.total)).width;
+        x.fillStyle = KW.pudar; x.font = '700 48px ' + TAMPIL; x.fillText('/550', TEPI + lt + 12, 950);
+        if (o.lulus) {
+          var label = 'Memenuhi ambang batas';
+          x.font = '700 34px ' + HURUF; var lw = x.measureText(label).width + 56;
+          x.fillStyle = KW.okLembut; x.fillRect(SISI - TEPI - lw, 882, lw, 68);
+          x.fillStyle = KW.ok; x.textBaseline = 'middle'; x.fillText(label, SISI - TEPI - lw + 28, 917); x.textBaseline = 'alphabetic';
+        }
+      } else {
+        x.fillStyle = KW.grafit; var u = pasHuruf(x, o.utama, lebar, 250, 800, TAMPIL, 120); x.fillText(o.utama, TEPI, 690);
+        x.fillStyle = KW.tinta; x.fillRect(TEPI, 770, 120, 10);
+        x.fillStyle = KW.grafit; pasHuruf(x, o.label, lebar, 46, 400, HURUF); x.fillText(o.label, TEPI, 846);
+      }
+      x.fillStyle = KW.kertas; x.fillRect(0, 984, SISI, 96);
+      x.fillStyle = KW.grafit; x.textBaseline = 'middle';
+      pasHuruf(x, 'Latihan CAT CPNS gratis di rahmat24434.github.io/siapcpns', lebar, 34, 400, HURUF);
+      x.fillText('Latihan CAT CPNS gratis di rahmat24434.github.io/siapcpns', TEPI, 1032);
+      return new Promise(function (ok) { c.toBlob(ok, 'image/png'); });
+    });
+  };
+  // Tombol "Bagikan hasil": kirim gambar lewat menu bagikan HP; bila tidak bisa, tampilkan unduh gambar dan WhatsApp.
+  SC.pasangBagikan = function (tombol, baris, o) {
+    if (!tombol) return;
+    var pesan = o.teks + ' ' + o.url, berkas = null, alamat = null;
+    var janji = o.gambar().then(function (blob) { if (blob) berkas = new File([blob], o.namaBerkas, { type: 'image/png' }); return berkas; }).catch(function () { return null; });
+    var panel = d.createElement('div'); panel.className = 'panel-bagikan'; panel.hidden = true;
+    if (baris) baris.parentNode.insertBefore(panel, baris.nextSibling);
+    function tampilPanel(f) {
+      if (f && !alamat) alamat = URL.createObjectURL(f);
+      panel.innerHTML = (f ? '<img src="' + alamat + '" alt="Gambar hasil" width="120" height="120">' : '') +
+        '<div><p>' + (f ? 'Gambar hasil siap. Unduh gambarnya, lalu kirim lewat WhatsApp atau media sosial.' : 'Kirim hasilmu lewat WhatsApp atau salin teksnya.') + '</p><div class="panel-aksi">' +
+        (f ? '<a class="btn btn-ink" href="' + alamat + '" download="' + esc(o.namaBerkas) + '">Unduh gambar</a>' : '') +
+        '<a class="btn btn-line" href="https://wa.me/?text=' + encodeURIComponent(pesan) + '" target="_blank" rel="noopener">Kirim ke WhatsApp</a>' +
+        '<button type="button" class="btn btn-line salin">Salin teks</button></div></div>';
+      $('.salin', panel).onclick = function () { if (navigator.clipboard) navigator.clipboard.writeText(pesan).then(function () { SC.toast('Teks hasil disalin.'); }); };
+      panel.hidden = false;
+      if (panel.scrollIntoView) panel.scrollIntoView({ block: 'nearest' });
+    }
+    tombol.onclick = function () {
+      (berkas ? Promise.resolve(berkas) : janji).then(function (f) {
+        var isi = null;
+        if (navigator.share) {
+          if (f && navigator.canShare && navigator.canShare({ files: [f] })) isi = { files: [f], title: o.judul, text: pesan };
+          else if (!f) isi = { title: o.judul, text: o.teks, url: o.url };
+        }
+        if (!isi) { tampilPanel(f); return; }
+        navigator.share(isi).catch(function (e) { if (!e || e.name !== 'AbortError') tampilPanel(f); });
+      });
+    };
   };
 
   /* ================= pembahasan ================= */
