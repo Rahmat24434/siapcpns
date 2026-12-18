@@ -1,0 +1,115 @@
+# SiapCPNS — Paket 5, TIU verbal (10 soal)
+@paket 5
+
+## tiu.silogisme
+Semua pegawai yang terlambat lebih dari 30 menit dipotong tunjangannya.
+Tunjangan Dina tidak dipotong.
+Kesimpulan yang tepat adalah ….
+* Dina tidak terlambat lebih dari 30 menit.
+- Dina tidak pernah terlambat.
+- Dina terlambat kurang dari 30 menit.
+- Dina terlambat lebih dari 30 menit.
+- Tidak dapat ditarik kesimpulan.
+> Pola modus tollens: jika terlambat lebih dari 30 menit, tunjangan dipotong; tunjangan Dina tidak dipotong, jadi Dina tidak terlambat lebih dari 30 menit. Tidak bisa disimpulkan apakah ia pernah terlambat sebentar.
+
+## tiu.silogisme
+Jika anggaran cair, kegiatan dilaksanakan.
+Jika kegiatan dilaksanakan, laporan pertanggungjawaban disusun.
+Kesimpulan yang tepat adalah ….
+* Jika anggaran cair, laporan pertanggungjawaban disusun.
+- Jika laporan pertanggungjawaban disusun, anggaran cair.
+- Jika anggaran tidak cair, laporan tidak disusun.
+- Jika kegiatan tidak dilaksanakan, anggaran cair.
+- Laporan pertanggungjawaban selalu disusun.
+> Pola silogisme hipotetis: p → q dan q → r menghasilkan p → r. Membalik arah atau mengingkari bagian depan tidak sah.
+
+## tiu.silogisme
+Rapat evaluasi dipimpin oleh kepala dinas atau sekretaris dinas.
+Kepala dinas sedang bertugas ke luar kota sehingga tidak memimpin rapat.
+Kesimpulan yang tepat adalah ….
+* Sekretaris dinas memimpin rapat evaluasi.
+- Rapat evaluasi dibatalkan.
+- Kepala dinas memimpin rapat lewat daring.
+- Sekretaris dinas juga bertugas ke luar kota.
+- Rapat dipimpin oleh kepala bidang.
+> Pola silogisme disjungtif: p atau q; bukan p; jadi q. Karena kepala dinas tidak memimpin, rapat dipimpin sekretaris dinas.
+
+## tiu.silogisme
+Semua peserta pelatihan adalah ASN.
+Sebagian peserta pelatihan berasal dari luar daerah.
+Kesimpulan yang tepat adalah ….
+* Sebagian ASN berasal dari luar daerah.
+- Semua ASN berasal dari luar daerah.
+- Semua ASN adalah peserta pelatihan.
+- Sebagian peserta pelatihan bukan ASN.
+- Tidak ada ASN yang berasal dari luar daerah.
+> Peserta yang berasal dari luar daerah pasti ASN karena semua peserta adalah ASN. Jadi ada ASN yang berasal dari luar daerah, tetapi tidak bisa disimpulkan untuk semua ASN.
+
+## tiu.induktif
+Selama empat musim tanam, petani di sebuah desa yang memakai benih bersertifikat rata-rata memanen lebih banyak daripada petani yang memakai benih sendiri. Jenis tanah, pupuk, dan cara tanam kedua kelompok petani itu sama.
+Kesimpulan yang paling tepat adalah ….
+* Benih bersertifikat kemungkinan meningkatkan hasil panen di desa itu.
+- Benih sendiri selalu menyebabkan gagal panen.
+- Pupuk tidak berpengaruh terhadap hasil panen.
+- Semua petani di Indonesia pasti panen lebih banyak dengan benih bersertifikat.
+- Hasil panen hanya ditentukan oleh benih.
+> Faktor lain sudah sama, jadi perbedaan panen paling mungkin berasal dari benih. Kesimpulan tetap terbatas pada desa itu dan tidak boleh digeneralisasi berlebihan.
+
+## tiu.induktif
+Petugas memeriksa 10 karung beras bantuan yang dipilih secara acak dari 500 karung, dan semuanya sesuai berat yang tertera.
+Kesimpulan yang paling tepat adalah ….
+* Kemungkinan besar sebagian besar karung beras bantuan itu sesuai berat, walaupun belum pasti semuanya.
+- Semua 500 karung pasti sesuai berat.
+- Pemeriksaan berikutnya tidak perlu dilakukan.
+- Karung yang tidak diperiksa pasti kurang berat.
+- Pemasok beras selalu jujur dalam setiap pengiriman.
+> Sampel acak memberi petunjuk yang kuat, tetapi tidak menjamin seluruh karung. Kesimpulan yang tepat bersifat kemungkinan, bukan kepastian.
+
+## tiu.induktif
+Sebuah kota memundurkan jam masuk sekolah dari pukul 06.30 menjadi 07.15. Pada semester berikutnya, jumlah siswa yang terlambat turun tajam, sementara jarak rumah siswa dan jadwal angkutan umum tidak berubah.
+Kesimpulan yang paling tepat adalah ….
+* Pemunduran jam masuk kemungkinan berperan menurunkan keterlambatan siswa.
+- Siswa di kota itu menjadi lebih disiplin karena guru lebih tegas.
+- Jadwal angkutan umum menjadi lebih baik.
+- Keterlambatan siswa tidak akan pernah terjadi lagi.
+- Jam masuk sekolah tidak berhubungan dengan keterlambatan.
+> Perubahan utama yang terjadi adalah jam masuk, sedangkan faktor lain tetap. Karena itu jam masuk paling mungkin berperan, tanpa menjamin keterlambatan hilang sama sekali.
+
+## tiu.analitis
+Empat pegawai, yaitu Ari, Bima, Cahya, dan Dewi, menyerahkan laporan pada hari Senin sampai Kamis, satu orang setiap hari.
+• Bima menyerahkan laporan tepat sehari setelah Dewi.
+• Ari tidak menyerahkan laporan pada hari Senin atau Kamis.
+• Cahya menyerahkan laporan sebelum Ari.
+Pegawai yang menyerahkan laporan pada hari Kamis adalah ….
+* Bima
+- Ari
+- Cahya
+- Dewi
+- Tidak dapat ditentukan
+> Ari hanya bisa Selasa atau Rabu. Jika Ari Rabu, pasangan Dewi–Bima tidak mendapat dua hari berurutan yang tersisa setelah Cahya ditempatkan sebelum Ari. Jadi Ari Selasa, Cahya Senin, Dewi Rabu, dan Bima Kamis.
+
+## tiu.analitis
+Lima materi pelatihan, yaitu Arsip, Keuangan, Pelayanan, Komputer, dan Etika, diberikan pada hari Senin sampai Jumat, satu materi setiap hari.
+• Etika diberikan pada hari Rabu.
+• Keuangan diberikan tepat sehari setelah Arsip.
+• Komputer diberikan setelah Keuangan, tetapi tidak pada hari Jumat.
+Materi yang diberikan pada hari Kamis adalah ….
+* Komputer
+- Pelayanan
+- Keuangan
+- Arsip
+- Etika
+> Arsip dan Keuangan harus berurutan dan diikuti Komputer, sementara Rabu sudah terisi Etika. Satu-satunya susunan: Arsip Senin, Keuangan Selasa, Etika Rabu, Komputer Kamis, dan Pelayanan Jumat.
+
+## tiu.analitis
+Nilai tes lima peserta, yaitu P, Q, R, S, dan T, berbeda satu sama lain.
+• P lebih tinggi daripada Q.
+• R lebih rendah daripada S, tetapi lebih tinggi daripada P.
+• T lebih tinggi daripada S.
+Peserta dengan nilai tertinggi kedua adalah ….
+* S
+- T
+- R
+- P
+- Q
+> Dari keterangan diperoleh urutan T, S, R, P, Q dari tertinggi ke terendah. Nilai tertinggi kedua adalah S.

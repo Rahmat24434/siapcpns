@@ -1,0 +1,274 @@
+# SiapCPNS — Paket 5, TWK (30 soal). Format: lihat soal/README.md
+@paket 5
+
+## twk.pancasila
+Pada lambang Garuda Pancasila, sila keempat "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan" dilambangkan dengan ….
+* kepala banteng
+- pohon beringin
+- rantai emas
+- padi dan kapas
+- bintang tunggal
+> Lambang sila pada perisai Garuda: bintang (sila pertama), rantai (sila kedua), pohon beringin (sila ketiga), kepala banteng (sila keempat), serta padi dan kapas (sila kelima).
+
+## twk.pancasila
+Sikap "mengembangkan tenggang rasa dan tidak semena-mena terhadap orang lain" merupakan pengamalan sila ….
+* Kemanusiaan yang adil dan beradab
+- Ketuhanan Yang Maha Esa
+- Persatuan Indonesia
+- Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan
+- Keadilan sosial bagi seluruh rakyat Indonesia
+> Tenggang rasa dan tidak semena-mena terhadap orang lain berkaitan dengan penghormatan terhadap harkat dan martabat manusia, yaitu inti sila kedua.
+
+## twk.pancasila
+Kata "Pancasila" berasal dari bahasa Sanskerta. Kata "sila" di dalamnya berarti ….
+* dasar atau asas
+- tujuan
+- bangsa
+- perjuangan
+- cita-cita
+> "Panca" berarti lima dan "sila" berarti dasar, sendi, atau asas. Jadi Pancasila berarti lima dasar.
+
+## twk.pancasila
+Pemerintah desa memberikan bantuan bibit lebih dulu kepada petani yang lahannya paling sempit dan penghasilannya paling rendah. Kebijakan ini paling sejalan dengan sila ….
+* Keadilan sosial bagi seluruh rakyat Indonesia
+- Ketuhanan Yang Maha Esa
+- Kemanusiaan yang adil dan beradab
+- Persatuan Indonesia
+- Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan
+> Mendahulukan warga yang paling membutuhkan agar kesejahteraan lebih merata adalah wujud keadilan sosial.
+
+## twk.uud
+Menurut UUD 1945, lembaga yang berwenang menguji undang-undang terhadap Undang-Undang Dasar adalah ….
+* Mahkamah Konstitusi
+- Mahkamah Agung
+- Komisi Yudisial
+- Majelis Permusyawaratan Rakyat
+- Dewan Perwakilan Rakyat
+> Pasal 24C ayat (1) UUD 1945 memberi Mahkamah Konstitusi wewenang menguji undang-undang terhadap UUD. Mahkamah Agung menguji peraturan di bawah undang-undang terhadap undang-undang.
+
+## twk.uud
+Menurut Pasal 31 ayat (2) UUD 1945, setiap warga negara wajib mengikuti pendidikan dasar dan pemerintah wajib ….
+* membiayainya
+- menyediakan sekolah swasta
+- menentukan sekolahnya
+- memberi beasiswa ke luar negeri
+- menyelenggarakan ujian nasional
+> Pasal 31 ayat (2): "Setiap warga negara wajib mengikuti pendidikan dasar dan pemerintah wajib membiayainya."
+
+## twk.uud
+Lembaga yang bersifat mandiri dan berwenang mengusulkan pengangkatan hakim agung menurut UUD 1945 adalah ….
+* Komisi Yudisial
+- Mahkamah Konstitusi
+- Dewan Perwakilan Daerah
+- Badan Pemeriksa Keuangan
+- Kejaksaan Agung
+> Pasal 24B ayat (1) UUD 1945: Komisi Yudisial bersifat mandiri, berwenang mengusulkan pengangkatan hakim agung, dan menjaga kehormatan serta perilaku hakim.
+
+## twk.uud
+Untuk memeriksa pengelolaan dan tanggung jawab keuangan negara, UUD 1945 menetapkan satu lembaga yang bebas dan mandiri, yaitu ….
+* Badan Pemeriksa Keuangan
+- Badan Pengawasan Keuangan dan Pembangunan
+- Komisi Pemberantasan Korupsi
+- Inspektorat Jenderal
+- Kementerian Keuangan
+> Pasal 23E ayat (1) UUD 1945 menyebut badan pemeriksa keuangan yang bebas dan mandiri, yaitu BPK. BPKP dan inspektorat adalah pengawas internal pemerintah.
+
+## twk.nkri
+Zona Ekonomi Eksklusif Indonesia diukur sejauh … dari garis pangkal laut wilayah.
+* 200 mil laut
+- 12 mil laut
+- 24 mil laut
+- 100 mil laut
+- 350 mil laut
+> Sesuai UNCLOS 1982 dan Undang-Undang Nomor 5 Tahun 1983, lebar ZEE adalah 200 mil laut dari garis pangkal. Laut teritorial selebar 12 mil laut.
+
+## twk.nkri
+Pulau Sipadan dan Ligitan lepas dari Indonesia setelah putusan Mahkamah Internasional tahun 2002. Pelajaran terpenting dari peristiwa ini adalah ….
+* kedaulatan atas pulau terluar perlu diperkuat dengan pengelolaan dan kehadiran negara yang nyata di pulau tersebut
+- pulau kecil tidak penting bagi wilayah negara
+- sengketa wilayah sebaiknya diselesaikan dengan kekuatan militer
+- Indonesia perlu melepas pulau yang jauh dari ibu kota
+- peta wilayah cukup dibuat sekali dan tidak perlu diperbarui
+> Mahkamah Internasional menilai pihak yang lebih nyata mengelola kedua pulau itu. Karena itu, kehadiran dan pengelolaan efektif di pulau terluar menjadi kunci menjaga keutuhan wilayah.
+
+## twk.nkri
+Sebuah pesawat asing melintas di atas wilayah Indonesia tanpa izin. Tindakan itu melanggar kedaulatan negara karena ….
+* wilayah negara mencakup ruang udara di atas wilayah darat dan perairannya
+- wilayah negara hanya mencakup daratan
+- ruang udara adalah wilayah bebas bagi semua negara
+- pesawat sipil selalu boleh melintas tanpa izin
+- kedaulatan hanya berlaku di laut teritorial
+> Menurut Undang-Undang Nomor 43 Tahun 2008 tentang Wilayah Negara, wilayah Indonesia meliputi darat, perairan, dasar laut dan tanah di bawahnya, serta ruang udara di atasnya.
+
+## twk.bhinneka
+Kakawin Sutasoma memuat kalimat "Bhinneka tunggal ika tan hana dharma mangrwa". Bagian "tan hana dharma mangrwa" bermakna ….
+* tidak ada kebenaran yang mendua
+- berbeda-beda tetapi tetap satu
+- bersatu kita teguh
+- kebenaran ada di setiap golongan yang berbeda
+- persatuan lebih penting daripada kebenaran
+> "Bhinneka tunggal ika" berarti berbeda-beda tetapi tetap satu, sedangkan "tan hana dharma mangrwa" berarti tidak ada kebenaran (dharma) yang mendua.
+
+## twk.bhinneka
+Warga pendatang di lingkungan Anda belum lancar berbahasa daerah setempat sehingga sering salah paham dalam rapat warga. Sikap yang paling mencerminkan semangat Bhinneka Tunggal Ika adalah ….
+* mengusulkan rapat memakai bahasa Indonesia dan membantu menjelaskan hal yang belum dipahami
+- meminta warga pendatang belajar bahasa daerah dulu sebelum ikut rapat
+- tidak mengundang warga pendatang agar rapat berjalan cepat
+- membiarkan saja karena salah paham akan hilang sendiri
+- membentuk rapat terpisah khusus warga pendatang
+> Bahasa Indonesia sebagai bahasa persatuan memudahkan semua warga terlibat, dan membantu menjelaskan menunjukkan sikap saling menghargai.
+
+## twk.bhinneka
+Sikap mengutamakan ikatan kesukuan, kedaerahan, atau kekerabatan secara berlebihan, misalnya hanya mau memilih pemimpin dari suku sendiri, disebut ….
+* primordialisme
+- pluralisme
+- akulturasi
+- asimilasi
+- multikulturalisme
+> Primordialisme adalah keterikatan berlebihan pada hal-hal yang dibawa sejak lahir seperti suku dan daerah asal, sehingga dapat mengabaikan kepentingan bersama.
+
+## twk.nasionalisme
+Sarekat Dagang Islam, cikal bakal Sarekat Islam, didirikan di Surakarta oleh ….
+* Haji Samanhudi
+- H.O.S. Tjokroaminoto
+- Ki Hajar Dewantara
+- Dr. Soetomo
+- K.H. Ahmad Dahlan
+> Sarekat Dagang Islam didirikan Haji Samanhudi untuk memperkuat pedagang pribumi. Organisasi ini kemudian berkembang menjadi Sarekat Islam yang dipimpin H.O.S. Tjokroaminoto.
+
+## twk.nasionalisme
+Palagan Ambarawa yang berakhir dengan kemenangan pasukan Indonesia pada 15 Desember 1945 dipimpin oleh ….
+* Kolonel Soedirman
+- Bung Tomo
+- I Gusti Ngurah Rai
+- Letkol Soeharto
+- Jenderal A.H. Nasution
+> Pertempuran Ambarawa dipimpin Kolonel Soedirman. Kemenangan pada 15 Desember 1945 diperingati sebagai Hari Juang Kartika (Hari Juang TNI Angkatan Darat).
+
+## twk.nasionalisme
+Menurut Undang-Undang Nomor 24 Tahun 2009, ketika lagu kebangsaan Indonesia Raya diperdengarkan atau dinyanyikan, setiap orang yang hadir wajib ….
+* berdiri tegak dengan sikap hormat
+- duduk dengan tenang
+- bertepuk tangan
+- mengangkat tangan kanan
+- melanjutkan kegiatan masing-masing
+> Undang-undang tentang bendera, bahasa, dan lambang negara serta lagu kebangsaan mewajibkan orang yang hadir berdiri tegak dengan sikap hormat saat Indonesia Raya diperdengarkan.
+
+## twk.nasionalisme
+Menurut Undang-Undang Nomor 24 Tahun 2009, bendera negara Sang Merah Putih berbentuk empat persegi panjang dengan perbandingan lebar dan panjang ….
+* 2 : 3
+- 1 : 2
+- 3 : 4
+- 2 : 5
+- 1 : 1
+> Bendera negara memiliki lebar dua pertiga dari panjangnya, sehingga perbandingan lebar dan panjangnya 2 : 3.
+
+## twk.integritas
+Menurut undang-undang tindak pidana korupsi, penerima gratifikasi wajib melaporkannya kepada KPK paling lambat … sejak gratifikasi diterima.
+* 30 hari kerja
+- 7 hari kerja
+- 14 hari kalender
+- 60 hari kerja
+- 1 tahun
+> Pasal 12C Undang-Undang Nomor 20 Tahun 2001 mengatur pelaporan gratifikasi paling lambat 30 hari kerja sejak diterima. Gratifikasi yang dilaporkan tepat waktu tidak dianggap suap.
+
+## twk.integritas
+Anda menyelesaikan pekerjaan lebih cepat dan masih ada dua jam sebelum jam kerja berakhir. Sikap yang paling mencerminkan integritas adalah ….
+* melapor kepada atasan dan memakai sisa waktu untuk tugas lain yang bermanfaat bagi unit kerja
+- pulang lebih awal karena pekerjaan sudah selesai
+- mengurus keperluan pribadi di luar kantor lalu kembali sebelum absen pulang
+- berpura-pura sibuk agar tidak diberi tugas tambahan
+- meminta rekan mengisi absen pulang untuk Anda
+> Jam kerja adalah amanah. Sisa waktu dipakai untuk pekerjaan yang bermanfaat, bukan untuk urusan pribadi atau dimanipulasi.
+
+## twk.integritas
+Setelah izin usahanya terbit, seorang pemohon menyodorkan amplop berisi uang sebagai tanda terima kasih kepada Anda. Sikap Anda ….
+* menolak dengan sopan dan menjelaskan bahwa layanan tidak boleh disertai imbalan
+- menerima karena izin sudah selesai sehingga tidak memengaruhi keputusan
+- menerima lalu membagikannya kepada rekan satu loket
+- menerima dan menyimpannya untuk kegiatan kantor
+- meminta pemohon memberikannya lewat transfer agar tidak terlihat
+> Pemberian yang berkaitan dengan jabatan termasuk gratifikasi, walaupun diberikan setelah layanan selesai. Sikap yang tepat adalah menolaknya. Bila terpaksa diterima, wajib dilaporkan.
+
+## twk.integritas
+Saluran yang memungkinkan pegawai melaporkan dugaan pelanggaran di instansinya secara rahasia, dengan identitas pelapor dilindungi, disebut ….
+* whistleblowing system
+- laporan harta kekayaan penyelenggara negara (LHKPN)
+- sistem pengendalian intern pemerintah (SPIP)
+- predikat zona integritas
+- sasaran kinerja pegawai (SKP)
+> Whistleblowing system adalah saluran pelaporan pelanggaran yang menjaga kerahasiaan pelapor. LHKPN, SPIP, zona integritas, dan SKP memiliki fungsi lain.
+
+## twk.belanegara
+Menurut Undang-Undang Nomor 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, komponen utama pertahanan negara adalah ….
+* Tentara Nasional Indonesia
+- Kepolisian Negara Republik Indonesia
+- komponen cadangan
+- komponen pendukung
+- seluruh warga negara
+> Undang-undang ini menetapkan TNI sebagai komponen utama, didukung komponen cadangan dan komponen pendukung.
+
+## twk.belanegara
+Membayar pajak tepat waktu dapat dipandang sebagai wujud bela negara karena ….
+* pajak membiayai pembangunan dan penyelenggaraan negara, termasuk pertahanannya
+- pembayar pajak dibebaskan dari kewajiban lain
+- pajak hanya dipakai untuk membiayai TNI
+- membayar pajak membuat seseorang menjadi anggota komponen cadangan
+- pajak menggantikan kewajiban menaati hukum
+> Bela negara tidak selalu berbentuk militer. Pajak menjadi sumber utama pembiayaan negara, termasuk pertahanan dan pelayanan publik.
+
+## twk.belanegara
+Seorang dokter muda memilih bertugas di puskesmas sebuah pulau terpencil yang kekurangan tenaga kesehatan. Tindakannya merupakan wujud bela negara melalui ….
+* pengabdian sesuai dengan profesi
+- pelatihan dasar kemiliteran
+- pengabdian sebagai prajurit TNI
+- pendidikan kewarganegaraan
+- keanggotaan komponen cadangan
+> Undang-Undang Nomor 3 Tahun 2002 menyebut pengabdian sesuai profesi sebagai salah satu cara warga negara ikut serta dalam bela negara.
+
+## twk.belanegara
+Menurut Undang-Undang Nomor 23 Tahun 2019, warga negara yang telah lulus seleksi calon komponen cadangan wajib mengikuti ….
+* pelatihan dasar kemiliteran
+- pendidikan akademi militer
+- ujian kompetensi profesi
+- wajib militer seumur hidup
+- seleksi CPNS
+> Calon komponen cadangan yang lulus seleksi wajib mengikuti pelatihan dasar kemiliteran sebelum ditetapkan sebagai anggota komponen cadangan.
+
+## twk.bahasa
+Kata tidak baku dalam kalimat "Pegawai itu menyerahkan fotokopi ijasah dan sertifikat ke bagian kepegawaian" adalah ….
+* ijasah
+- fotokopi
+- sertifikat
+- pegawai
+- kepegawaian
+> Bentuk baku yang benar adalah "ijazah". Kata "fotokopi" dan "sertifikat" sudah baku.
+
+## twk.bahasa
+Penulisan gabungan kata yang sesuai kaidah ejaan terdapat pada kalimat ….
+* Laporan pertanggungjawaban kegiatan sudah diserahkan.
+- Dinas itu menjalin kerjasama dengan perguruan tinggi.
+- Ia ditunjuk sebagai penanggungjawab acara.
+- Rapat itu membahas tata-cara pengadaan barang.
+- Sekolah menambah kegiatan ekstra kurikuler.
+> Gabungan kata yang mendapat awalan dan akhiran sekaligus ditulis serangkai, seperti "pertanggungjawaban". Bentuk yang benar untuk pilihan lain: "kerja sama", "penanggung jawab", "tata cara", dan "ekstrakurikuler".
+
+## twk.bahasa
+Penulisan nama dan gelar yang sesuai kaidah ejaan terdapat pada kalimat ….
+* Rapat dipimpin oleh Drs. Ahmad Yani, M.Si.
+- Rapat dipimpin oleh Drs Ahmad Yani M.Si
+- Rapat dipimpin oleh Drs. Ahmad Yani, MSi.
+- Rapat dipimpin oleh DRS. Ahmad Yani, M.SI.
+- Rapat dipimpin oleh Drs.Ahmad Yani,M.Si.
+> Singkatan gelar ditulis dengan tanda titik, gelar di belakang nama dipisahkan dengan koma, dan setelah tanda baca diberi spasi.
+
+## twk.bahasa
+Banyak warga lanjut usia kesulitan memakai aplikasi antrean daring. Mereka tidak terbiasa mengisi formulir di ponsel dan sering salah memilih jadwal. Karena itu, puskesmas menempatkan petugas pendamping di pintu masuk. Petugas tersebut membantu mendaftarkan warga lanjut usia tanpa harus antre di loket.
+
+Gagasan utama paragraf tersebut adalah ….
+* puskesmas menyediakan pendamping bagi warga lanjut usia yang kesulitan memakai aplikasi antrean
+- aplikasi antrean daring tidak bermanfaat bagi warga
+- warga lanjut usia tidak boleh memakai ponsel
+- loket puskesmas sebaiknya ditutup
+- formulir di ponsel terlalu panjang
+> Paragraf menjelaskan masalah warga lanjut usia dengan aplikasi antrean lalu solusi puskesmas berupa petugas pendamping. Pilihan lain hanya bagian kecil atau tidak didukung isi paragraf.
