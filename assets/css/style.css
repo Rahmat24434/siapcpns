@@ -456,3 +456,11 @@ dialog.dlg::backdrop { background: rgba(10, 14, 20, .55); }
 .cat-actions .sm { display: none; }
 @media (max-width: 900px) { .cat-actions .lg { display: none; } .cat-actions .sm { display: inline; } .cat-actions .btn { font-size: .92rem; } }
 @media (max-width: 520px) { .figrow { gap: .3rem; } .figrow .fig { width: 3.5rem; height: 3.5rem; } .figop { padding: 0; font-size: 1.2rem; } }
+
+/* Panel bagikan hasil (bila menu bagikan HP tidak tersedia) */
+.panel-bagikan { display: flex; gap: 16px; align-items: flex-start; margin: 14px 0 0; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--sheet); }
+.panel-bagikan[hidden] { display: none; }
+.panel-bagikan img { flex: none; width: 120px; height: 120px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.panel-bagikan p { margin: 0 0 10px; }
+.panel-aksi { display: flex; flex-wrap: wrap; gap: 8px; }
+@media (max-width: 520px) { .panel-bagikan { flex-direction: column; } }
