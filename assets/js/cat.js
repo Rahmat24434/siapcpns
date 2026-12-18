@@ -20,14 +20,14 @@
     }
     return out;
   }
-  /* paket: nomor paket (fixed) atau null (acak) */
-  SC.susunSimulasi = function (bank, paket, seed) {
+  /* paket: nomor paket (fixed) atau null (acak/harian). genBase: dasar seed soal hitungan agar tryout harian sama untuk semua orang */
+  SC.susunSimulasi = function (bank, paket, seed, genBase) {
     var rng = SC.Rng(seed >>> 0), out = [], used = {};
     ['twk', 'tiu', 'tkp'].forEach(function (s) {
       var part = [], bp = SC.BLUEPRINT[s], keys = Object.keys(bp);
       keys.forEach(function (m, mi) {
         var n = bp[m];
-        if (s === 'tiu' && SC.GEN_MATERI.indexOf(m) >= 0) { part = part.concat(genN(m, n, paket ? paket * 100000 + mi * 1000 + 17 : null, used)); return; }
+        if (s === 'tiu' && SC.GEN_MATERI.indexOf(m) >= 0) { part = part.concat(genN(m, n, paket ? paket * 100000 + mi * 1000 + 17 : genBase != null ? (genBase + mi * 1000 + 17) >>> 0 : null, used)); return; }
         var P = paket && bank.paket[paket] ? bank.paket[paket][s].filter(function (it) { return it.m === m; }) : [];
         var chosen = paket ? P.slice(0, n) : [];
         if (chosen.length < n) {
@@ -36,7 +36,7 @@
           chosen = chosen.concat(shuffle(rng, pool).slice(0, n - chosen.length));
         }
         chosen.forEach(function (it) { used[it.id] = 1; part.push(refOf(rng, it)); });
-        if (chosen.length < n && s === 'tiu' && m === 'silogisme') part = part.concat(genN('silogisme', n - chosen.length, paket ? paket * 100000 + 999 : null, used));
+        if (chosen.length < n && s === 'tiu' && m === 'silogisme') part = part.concat(genN('silogisme', n - chosen.length, paket ? paket * 100000 + 999 : genBase != null ? (genBase + 999) >>> 0 : null, used));
       });
       var need = SC.RULES.jumlah[s] - part.length;
       if (need > 0) {
@@ -219,7 +219,7 @@
     this.destroy();
     var res = SC.hitung(this.bank, ex), now = Date.now();
     var att = {
-      id: ex.id, mode: ex.mode, title: ex.title, paket: ex.paket || null, kategori: ex.kategori || 'umum', nama: ex.nama || '',
+      id: ex.id, mode: ex.mode, title: ex.title, paket: ex.paket || null, tanggal: ex.tanggal || null, kategori: ex.kategori || 'umum', nama: ex.nama || '',
       date: now, used: now - ex.start, dur: ex.ends ? ex.ends - ex.start : 0,
       items: ex.items.map(function (x) { return [x.ref, x.s, x.m, x.perm.join('')]; }), ans: ex.ans, ragu: ex.ragu,
       skor: res.skor, per: res.per, kosong: res.kosong, benar: res.benar, salah: res.salah, subtes: ex.subtes
@@ -427,6 +427,24 @@
 
   /* ================= halaman simulasi ================= */
   function noPeserta() { var s = ''; for (var i = 0; i < 12; i++) s += Math.floor(Math.random() * 10); return s; }
+  // Tanggal hari ini menurut WIB (YYYY-MM-DD), dipakai agar tryout harian berganti serentak untuk semua orang.
+  SC.hariIni = function (geser) { return new Date(Date.now() + 7 * 3600000 + (geser || 0) * 86400000).toISOString().slice(0, 10); };
+  SC.labelTanggal = function (iso) { var p = iso.split('-'); return SC.tanggal(new Date(+p[0], +p[1] - 1, +p[2]).getTime()); };
+  function hashStr(t) { var h = 2166136261; for (var i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+  // Jumlah hari berturut-turut (sampai hari ini atau kemarin) yang diisi tryout harian.
+  function runtunan() {
+    var hari = {}; SC.history.all().forEach(function (a) { if (a.paket === 'harian' && a.tanggal) hari[a.tanggal] = 1; });
+    var k = hari[SC.hariIni()] ? 0 : -1, n = 0;
+    while (hari[SC.hariIni(k - n)]) n++;
+    return n;
+  }
+  function hitungMundurSkd() {
+    var n = SC.hariMenuju('2027-02-02'), akhir = SC.hariMenuju('2027-02-21');
+    if (akhir < 0) return '';
+    var isi = n > 0 ? 'SKD CPNS 2026 dimulai 2 Februari 2027, <b>' + n + ' hari lagi</b>. Satu tryout setiap hari sampai hari H membangun kecepatan dan ketahanan.'
+      : 'SKD CPNS 2026 sedang berlangsung sampai 21 Februari 2027. Tetap jaga ritme dengan satu tryout per hari.';
+    return '<p class="hitung-skd">' + isi + '</p>';
+  }
   SC.simulasiPage = function () {
     var root = d.getElementById('app'), intro = d.querySelector('.page-intro'), ujian = null;
     root.innerHTML = '<p class="loading wrap">Memuat bank soal…</p>';
@@ -449,7 +467,7 @@
         setIntro(true); setup();
       }
       function best(p) {
-        var hs = SC.history.all().filter(function (a) { return a.mode === 'simulasi' && (a.paket || 0) === p; });
+        var hs = SC.history.all().filter(function (a) { return a.mode === 'simulasi' && (p === 'harian' ? a.paket === 'harian' && a.tanggal === SC.hariIni() : (a.paket || 0) === p); });
         if (!hs.length) return null;
         return hs.reduce(function (b, a) { return a.skor.total > b.skor.total ? a : b; });
       }
@@ -458,7 +476,15 @@
         var set = SC.store.get('simset', { nama: '', kategori: 'umum', durasi: 100 });
         root.innerHTML = '<section class="wrap sim-setup">' +
           (act && act.mode === 'simulasi' && !act.selesai ? '<div class="resume"><p>Ada ujian yang belum selesai: <b>' + esc(act.title) + '</b>' + (act.ends ? ', sisa waktu ' + SC.jam(act.ends - Date.now()) : '') + '.</p><div><a class="btn btn-ink" href="#/ujian">Lanjutkan ujian</a><button type="button" class="btn btn-line buang">Batalkan ujian itu</button></div></div>' : '') +
-          '<h2 id="pilih-paket">Pilih paket tryout</h2><ul class="paket-list">' + pk.map(function (p) {
+          hitungMundurSkd() +
+          '<h2 id="pilih-paket">Pilih paket tryout</h2><ul class="paket-list">' +
+          (function () {
+            var b = best('harian'), r = runtunan();
+            return '<li class="pk-harian"><div class="pk-name"><b>Tryout hari ini</b><span>' + SC.labelTanggal(SC.hariIni()) + '. Soal berganti setiap hari dan sama untuk semua orang, jadi nilaimu bisa dibandingkan dengan teman.</span></div>' +
+              '<div class="pk-best">' + (b ? 'Nilaimu hari ini <b>' + b.skor.total + '</b>' : 'Belum dicoba hari ini') + (r > 1 ? '<span class="runtun">' + r + ' hari berturut-turut</span>' : '') + '</div>' +
+              '<button type="button" class="btn btn-ink mulai" data-p="harian">Mulai</button></li>';
+          })() +
+          pk.map(function (p) {
             var b = best(p);
             return '<li><div class="pk-name"><b>Paket ' + p + '</b><span>110 soal, ' + set.durasi + ' menit</span></div><div class="pk-best">' + (b ? 'Terbaik <b>' + b.skor.total + '</b>' + (b.lulus ? ' <span class="ok">memenuhi PG</span>' : ' <span class="no">belum PG</span>') : 'Belum dicoba') + '</div><button type="button" class="btn btn-ink mulai" data-p="' + p + '">Mulai</button></li>';
           }).join('') +
@@ -469,7 +495,7 @@
           '<label>Durasi<select id="f-dur"><option value="100"' + (set.durasi == 100 ? ' selected' : '') + '>100 menit (umum)</option><option value="130"' + (set.durasi == 130 ? ' selected' : '') + '>130 menit (pelamar tunanetra)</option></select></label></div></details></section>';
         var simpan = function () { set = { nama: $('#f-nama').value.trim(), kategori: $('#f-kat').value, durasi: +$('#f-dur').value }; SC.store.set('simset', set); };
         $$('#f-nama,#f-kat,#f-dur', root).forEach(function (el) { el.onchange = simpan; });
-        $$('.mulai', root).forEach(function (b) { b.onclick = function () { simpan(); konfirmasi(+b.getAttribute('data-p')); }; });
+        $$('.mulai', root).forEach(function (b) { b.onclick = function () { simpan(); var v = b.getAttribute('data-p'); konfirmasi(v === 'harian' ? 'harian' : +v); }; });
         var bb = $('.buang', root); if (bb) bb.onclick = function () { if (w.confirm('Ujian yang belum selesai akan dihapus. Lanjutkan?')) { SC.store.del('active'); setup(); } };
       }
       function konfirmasi(p) {
@@ -477,14 +503,16 @@
         if (act && !act.selesai && !w.confirm('Masih ada ujian yang belum selesai. Mulai ujian baru dan buang ujian itu?')) return;
         setIntro(false); w.scrollTo(0, 0);
         root.innerHTML = '<section class="wrap konfirm"><h1>Konfirmasi data peserta</h1><table class="data-peserta"><tbody>' +
-          '<tr><th>Nama</th><td>' + esc(set.nama || 'Peserta') + '</td></tr><tr><th>Jenis tes</th><td>Seleksi Kompetensi Dasar (SKD), ' + (p ? 'Paket ' + p : 'tryout acak') + '</td></tr>' +
+          '<tr><th>Nama</th><td>' + esc(set.nama || 'Peserta') + '</td></tr><tr><th>Jenis tes</th><td>Seleksi Kompetensi Dasar (SKD), ' + (p === 'harian' ? 'tryout harian ' + SC.labelTanggal(SC.hariIni()) : p ? 'Paket ' + p : 'tryout acak') + '</td></tr>' +
           '<tr><th>Jumlah soal</th><td>110 (TWK 30, TIU 35, TKP 45)</td></tr><tr><th>Waktu</th><td>' + set.durasi + ' menit</td></tr><tr><th>Ambang batas</th><td>' + esc(SC.RULES.kategori[set.kategori].label) + '</td></tr></tbody></table>' +
           '<h2>Petunjuk</h2><ul class="petunjuk"><li>Pilih satu jawaban. Jawaban bisa diubah selama waktu masih berjalan.</li><li>Tandai <b>Ragu-ragu</b> untuk soal yang ingin dicek ulang. Nomor soal berwarna kuning.</li><li>TWK dan TIU: benar 5, salah atau kosong 0. TKP: setiap pilihan bernilai 1 sampai 5, kosong 0.</li><li>Ujian berakhir saat waktu habis atau kamu menekan <b>Selesai ujian</b>. Pintasan papan ketik: A–E memilih, panah kiri/kanan pindah soal, R ragu-ragu.</li></ul>' +
           '<label class="cek"><input type="checkbox" id="siap"> Saya sudah membaca petunjuk dan siap mengerjakan.</label><div class="konfirm-act"><a class="btn btn-line" href="#/">Kembali</a><button type="button" class="btn btn-ink" id="go" disabled>Mulai ujian</button></div></section>';
         $('#siap').onchange = function () { $('#go').disabled = !this.checked; };
         $('#go').onclick = function () {
-          var seed = p ? 0x5C0000 + p : SC.GEN.seed(), items = SC.susunSimulasi(bank, p || null, seed), now = Date.now();
-          var ex = { v: 1, id: 's' + now.toString(36), mode: 'simulasi', title: p ? 'Tryout SKD Paket ' + p : 'Tryout SKD acak', paket: p || 0, kategori: set.kategori, nama: set.nama, noPeserta: noPeserta(),
+          var harian = p === 'harian', tgl = SC.hariIni(), h = hashStr('siapcpns-harian-' + tgl);
+          var seed = harian ? h : p ? 0x5C0000 + p : SC.GEN.seed();
+          var items = SC.susunSimulasi(bank, harian ? null : p || null, seed, harian ? (h ^ 0x9E3779B9) >>> 0 : null), now = Date.now();
+          var ex = { v: 1, id: 's' + now.toString(36), mode: 'simulasi', title: harian ? 'Tryout SKD harian ' + SC.labelTanggal(tgl) : p ? 'Tryout SKD Paket ' + p : 'Tryout SKD acak', paket: harian ? 'harian' : p || 0, tanggal: harian ? tgl : null, kategori: set.kategori, nama: set.nama, noPeserta: noPeserta(),
             items: items, ans: items.map(function () { return null; }), ragu: items.map(function () { return false; }), cur: 0, start: now, ends: now + set.durasi * 60000, subtes: ['twk', 'tiu', 'tkp'] };
           SC.store.set('active', ex);
           if (location.hash === '#/ujian') route(); else location.hash = '#/ujian';
