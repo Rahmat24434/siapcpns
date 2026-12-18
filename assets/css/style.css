@@ -123,6 +123,7 @@ small { font-size: .85em; }
 .strip-item { display: flex; gap: .5rem; align-items: baseline; }
 .strip-item b { font: 800 1.35rem/1 var(--display); }
 .strip a { margin-left: auto; font-weight: 700; }
+.strip-item a { margin-left: 0; }
 
 .section { padding: 2.5rem 0 1rem; }
 .section > .wrap > h2:first-child { margin-top: 0; }
@@ -207,6 +208,10 @@ textarea { min-height: 6rem; resize: vertical; }
 .pk-name span { color: var(--muted); font-size: .92rem; }
 .pk-best { font-size: .93rem; color: var(--muted); text-align: right; }
 .pk-best b { color: var(--text); font: 800 1.3rem/1 var(--display); }
+.pk-harian { background: var(--ink-soft); border-radius: 14px 14px 0 0; }
+.pk-harian .pk-name b { color: var(--ink-strong); }
+.runtun { display: block; margin-top: .3rem; color: var(--ink-strong); font-weight: 700; }
+.hitung-skd { margin: 0 0 1.2rem; padding: .8rem 1rem; border-left: 4px solid var(--ink); background: var(--sheet); border-radius: 0 10px 10px 0; }
 .ok { color: var(--ok); font-weight: 700; }
 .no { color: var(--bad); font-weight: 700; }
 @media (max-width: 600px) { .paket-list li { grid-template-columns: 1fr auto; } .pk-best { grid-column: 1; grid-row: 2; text-align: left; } .paket-list .btn { grid-column: 2; grid-row: 1 / span 2; } }
