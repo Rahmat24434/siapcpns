@@ -11,6 +11,7 @@ import html
 import json
 import os
 import re
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://rahmat24434.github.io/siapcpns/'
@@ -232,6 +233,14 @@ def layout(p, body, v):
 '''
 
 
+# Bila hanya beberapa halaman yang akan diunggah: python3 _src/build.py beranda simulasi/ info/jadwal-cpns-2026/
+HANYA = sys.argv[1:]
+
+
+def tanpa_versi(t):
+    return re.sub(r'\?v=[0-9a-f]+', '', t)
+
+
 def build():
     v = {'style.css': ver('assets/css/style.css')}
     for js in ('core.js', 'gen.js', 'cat.js', 'riwayat.js', 'surat.js'):
@@ -258,8 +267,12 @@ def build():
         out = layout(p, body, v)
         dest = os.path.join(ROOT, p['file'] if p.get('file') else os.path.join(p['path'], 'index.html'))
         os.makedirs(os.path.dirname(dest), exist_ok=True)
-        open(dest, 'w', encoding='utf-8').write(out)
         written.append(p)
+        # Halaman yang hanya berbeda ?v= dibiarkan: GitHub Pages mengabaikan ?v=, jadi tidak perlu diunggah ulang.
+        if os.path.exists(dest) and ((HANYA and (p.get('file') or p['path'] or 'beranda') not in HANYA) or tanpa_versi(open(dest, encoding='utf-8').read()) == tanpa_versi(out)):
+            continue
+        open(dest, 'w', encoding='utf-8').write(out)
+        print('isi berubah:', p.get('file') or p['path'] or 'beranda')
     # sitemap
     urls = ''.join(f'<url><loc>{SITE}{p["path"]}</loc><lastmod>{p.get("updated", UPDATED)}</lastmod></url>' for p in written if not p.get('file') and not p.get('noindex'))
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
