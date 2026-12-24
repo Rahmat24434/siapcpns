@@ -197,6 +197,29 @@
     var target = new Date(iso + 'T00:00:00+07:00').getTime();
     return Math.ceil((target - Date.now()) / 86400000);
   };
+  SC.kapan = function (mulai, selesai) {
+    var n = SC.hariMenuju(mulai);
+    if (n > 1) return n + ' hari lagi';
+    if (n === 1) return 'besok';
+    if (n > -1) return selesai && selesai !== mulai ? 'mulai hari ini' : 'hari ini';
+    return selesai && SC.hariMenuju(selesai) > -1 ? 'sedang berlangsung' : 'sudah lewat';
+  };
+  // Tahap CPNS 2026 menurut Surat Kepala BKN 7758/2026, dengan pendaftaran yang diperpanjang lewat Surat 9002/2026.
+  // SKD tidak ditulis di sini karena sudah punya hitung mundur sendiri di beranda.
+  SC.TAHAP = [
+    ['2026-12-27', '2026-12-27', 'Pendaftaran CPNS 2026 ditutup', '27 Des 2026'],
+    ['2027-01-05', '2027-01-08', 'Hasil seleksi administrasi', '5–8 Jan 2027'],
+    ['2027-01-09', '2027-01-11', 'Masa sanggah administrasi', '9–11 Jan 2027'],
+    ['2027-01-14', '2027-01-16', 'Pengumuman pascasanggah', '14–16 Jan 2027'],
+    ['2027-01-27', '2027-02-01', 'Jadwal dan lokasi SKD diumumkan', '27 Jan–1 Feb 2027'],
+    ['2027-03-01', '2027-03-07', 'Hasil SKD diumumkan', '1–7 Mar 2027'],
+    ['2027-03-18', '2027-03-20', 'Pemilihan lokasi SKB', '18–20 Mar 2027'],
+    ['2027-03-24', '2027-03-29', 'Jadwal dan lokasi SKB diumumkan', '24–29 Mar 2027'],
+    ['2027-03-30', '2027-04-06', 'SKB dengan CAT', '30 Mar–6 Apr 2027'],
+    ['2027-04-15', '2027-04-20', 'Hasil akhir seleksi', '15–20 Apr 2027'],
+    ['2027-04-21', '2027-04-23', 'Masa sanggah hasil akhir', '21–23 Apr 2027'],
+    ['2027-05-03', '2027-05-17', 'Pengisian DRH', '3–17 Mei 2027']
+  ];
 
   function init() {
     var tb = d.getElementById('btn-tema');
@@ -206,8 +229,12 @@
       var next = dark ? 'light' : 'dark'; SC.store.set('theme', next); SC.applyTheme(next);
     });
     Array.prototype.forEach.call(d.querySelectorAll('[data-countdown]'), function (el) {
-      var n = SC.hariMenuju(el.getAttribute('data-countdown'));
-      el.textContent = n > 1 ? n + ' hari lagi' : n === 1 ? 'besok' : n === 0 ? 'hari ini' : 'sudah lewat';
+      el.textContent = SC.kapan(el.getAttribute('data-countdown'), el.getAttribute('data-sampai'));
+    });
+    var tahap = SC.TAHAP.filter(function (t) { return SC.hariMenuju(t[1]) > -1; })[0];
+    Array.prototype.forEach.call(d.querySelectorAll('[data-tahap]'), function (el) {
+      if (!tahap) { (el.closest('[data-tahap-baris]') || el).hidden = true; return; }
+      [tahap[2], tahap[3], SC.kapan(tahap[0], tahap[1])].forEach(function (t, i) { if (el.children[i]) el.children[i].textContent = t; });
     });
     var last = SC.history.all()[0];
     Array.prototype.forEach.call(d.querySelectorAll('[data-papan-terakhir]'), function (el) {
