@@ -120,7 +120,8 @@ small { font-size: .85em; }
 
 .strip { border-block: 1px solid var(--line); background: var(--sheet); }
 .strip .wrap { display: flex; flex-wrap: wrap; gap: .4rem 2rem; align-items: center; padding-block: .9rem; }
-.strip-item { display: flex; gap: .5rem; align-items: baseline; }
+.strip-item { display: flex; flex-wrap: wrap; gap: 0 .5rem; align-items: baseline; }
+.strip-item b, .strip-item .muted { white-space: nowrap; }
 .strip-item b { font: 800 1.35rem/1 var(--display); }
 .strip a { margin-left: auto; font-weight: 700; }
 .strip-item a { margin-left: 0; }
