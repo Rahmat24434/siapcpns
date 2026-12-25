@@ -62,6 +62,27 @@
     return shuffle(rng, out);
   };
 
+  /* Soal yang jawaban terakhirnya masih salah (TWK, TIU) atau bernilai 1-3 (TKP), dibaca dari riwayat di perangkat. */
+  SC.soalSalah = function (bank) {
+    var lihat = {}, out = [];
+    SC.history.all().forEach(function (a) {
+      (a.items || []).forEach(function (x, i) {
+        var ref = x[0], pick = a.ans && a.ans[i]; if (pick == null || lihat[ref]) return;
+        lihat[ref] = 1;
+        var it = SC.resolve(bank, ref); if (!it) return;
+        var asli = +String(x[3])[pick], ok = x[1] === 'tkp' ? it.sc[asli] >= 4 : asli === it.a;
+        if (!ok) out.push({ ref: ref, s: x[1], m: x[2], fix: !!it.fix });
+      });
+    });
+    return out;
+  };
+  SC.susunUlang = function (daftar, n) { var rng = SC.Rng(SC.GEN.seed()); return shuffle(rng, daftar.slice()).slice(0, n).map(function (x) { return { ref: x.ref, s: x.s, m: x.m, perm: x.fix ? ID5.slice() : shuffle(rng, ID5.slice()) }; }); };
+  SC.susunKilat = function (bank) {
+    var out = [], semua = function (s) { return Object.keys(SC.MATERI[s]); }, rng = SC.Rng(SC.GEN.seed());
+    [['twk', 4], ['tiu', 4], ['tkp', 4]].forEach(function (x) { out = out.concat(SC.susunLatihan(bank, x[0], shuffle(rng, semua(x[0])).slice(0, x[1]), x[1])); });
+    return out;
+  };
+
   /* ================= penilaian ================= */
   SC.hitung = function (bank, att) {
     var skor = { twk: 0, tiu: 0, tkp: 0, total: 0 }, per = {}, kosong = 0, benar = 0, salah = 0;
@@ -254,28 +275,28 @@
     var tabel = sim ? '<table class="cat-score"><thead><tr><th>Subtes</th><th>Nilai</th><th>Ambang batas</th><th>Keterangan</th></tr></thead><tbody>' +
       ['twk', 'tiu', 'tkp'].map(function (s) { var pg = K[s]; return '<tr><td>' + s.toUpperCase() + '</td><td><b>' + sk[s] + '</b></td><td>' + (pg != null ? pg : '–') + '</td><td>' + (pg == null ? '–' : sk[s] >= pg ? '<span class="ok">Memenuhi</span>' : '<span class="no">Tidak memenuhi</span>') + '</td></tr>'; }).join('') +
       '<tr class="tot"><td>Total</td><td><b>' + sk.total + '</b></td><td>' + (K.total != null ? K.total : '–') + '</td><td>' + (ev.lulus ? '<span class="ok">Memenuhi ambang batas</span>' : '<span class="no">Belum memenuhi</span>') + '</td></tr></tbody></table>' : '';
-    var nSoal = att.items.length, dijawab = nSoal - att.kosong;
+    var nSoal = att.items.length, dijawab = nSoal - att.kosong, nTkp = att.items.filter(function (x) { return x[1] === 'tkp'; }).length, nPg = nSoal - nTkp;
     root.innerHTML = '<section class="hasil wrap">' +
       '<p class="crumb-in"><a href="' + base + '">' + (sim ? 'Simulasi' : 'Latihan') + '</a></p>' +
       '<h1 class="h-hasil">' + (sim ? 'Hasil ' + esc(att.title) : 'Hasil ' + esc(att.title)) + '</h1>' +
       '<p class="hasil-meta">' + SC.tanggal(att.date, true) + '. Dijawab ' + dijawab + ' dari ' + nSoal + ' soal dalam ' + SC.durasi(att.used) + '.</p>' +
       (sim ? '<div class="hasil-grid"><div class="papan-wrap">' + SC.renderPapan(sk, att.kategori) + '<p class="papan-cap">Garis tegak menandai ambang batas ' + esc(K.label.toLowerCase()) + ' (' + esc(SC.RULES.ref) + ').</p></div><div>' + tabel +
         (ev.lulus ? '<p class="verdict ok">Nilaimu memenuhi semua ambang batas. Pertahankan, lalu kejar nilai total setinggi mungkin karena kelulusan SKD juga ditentukan peringkat.</p>' : '<p class="verdict no">Belum memenuhi: ' + ev.kurang.join(', ') + '. Fokuskan latihan pada materi dengan bar terpendek di bawah.</p>') + '</div></div>'
-        : '<div class="lat-sum"><div><b>' + (att.subtes && att.subtes[0] === 'tkp' ? sk.tkp + '</b><span>poin TKP dari ' + nSoal * 5 : att.benar + '</b><span>benar dari ' + nSoal) + '</span></div><div><b>' + att.kosong + '</b><span>tidak dijawab</span></div></div>') +
+        : '<div class="lat-sum">' + (nPg ? '<div><b>' + att.benar + '</b><span>benar dari ' + nPg + (nTkp ? ' soal TWK dan TIU' : '') + '</span></div>' : '') + (nTkp ? '<div><b>' + sk.tkp + '</b><span>poin TKP dari ' + nTkp * 5 + '</span></div>' : '') + '<div><b>' + att.kosong + '</b><span>tidak dijawab</span></div></div>') +
       '<h2>Rincian per materi</h2><div class="tbl-wrap"><table class="per-materi"><thead><tr><th>Subtes</th><th>Materi</th><th>Hasil</th><th><span class="sr">Grafik</span></th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
       '<div class="hasil-act"><a class="btn btn-ink" href="#/bahas/' + att.id + '">Lihat pembahasan</a><button type="button" class="btn btn-line ulang">Ulangi</button><button type="button" class="btn btn-line bagikan" data-bagikan>Bagikan hasil</button><a class="btn btn-line" href="' + SC.BASE + 'riwayat/">Riwayat nilai</a></div>' +
       '<aside class="dukung-card"><p>SiapCPNS gratis, tanpa iklan, dan tanpa login. Kalau latihan ini membantu, dukung pengembangannya lewat Saweria agar bank soal terus bertambah.</p><a class="btn btn-ink" href="' + SC.LINK.saweria + '" target="_blank" rel="noopener">Dukung di Saweria</a></aside></section>';
     $('.ulang', root).onclick = function () { w.dispatchEvent(new CustomEvent('sc-ulang', { detail: att })); };
-    var tkpSaja = att.subtes && att.subtes[0] === 'tkp';
+    var poinTkp = sk.tkp + ' poin TKP dari ' + nTkp * 5;
     var txt = sim ? 'Nilai simulasi CAT SKD saya di SiapCPNS: TWK ' + sk.twk + ', TIU ' + sk.tiu + ', TKP ' + sk.tkp + ', total ' + sk.total + (ev.lulus ? ' (memenuhi ambang batas)' : '') + '. Coba juga:'
-      : 'Hasil ' + att.title + ' saya di SiapCPNS: ' + (tkpSaja ? sk.tkp + ' poin TKP dari ' + nSoal * 5 : att.benar + ' dari ' + nSoal + ' soal benar') + '. Coba juga:';
+      : 'Hasil ' + att.title + ' saya di SiapCPNS: ' + (nPg ? att.benar + ' dari ' + nPg + ' soal benar' + (nTkp ? ' dan ' + poinTkp : '') : poinTkp) + '. Coba juga:';
     var url = location.origin + location.pathname;
     SC.pasangBagikan($('.bagikan', root), $('.hasil-act', root), {
       teks: txt, url: url, judul: att.title, namaBerkas: 'hasil-' + (sim ? 'simulasi-skd' : 'latihan') + '-siapcpns.png',
       gambar: function () {
         return SC.kartuHasil(sim ? { sim: true, judul: 'Hasil ' + att.title, sesi: 'Kategori ' + K.label.toLowerCase(), skor: sk, kategori: att.kategori, lulus: ev.lulus }
           : { judul: att.title, sesi: 'Dijawab ' + dijawab + ' dari ' + nSoal + ' soal dalam ' + SC.durasi(att.used),
-            utama: tkpSaja ? String(sk.tkp) : att.benar + '/' + nSoal, label: tkpSaja ? 'poin TKP dari ' + nSoal * 5 : 'jawaban benar' });
+            utama: nPg ? att.benar + '/' + nPg : String(sk.tkp), label: nPg ? 'jawaban benar' + (nTkp ? ' dan ' + poinTkp : '') : 'poin TKP dari ' + nTkp * 5 });
       }
     });
     w.scrollTo(0, 0);
@@ -563,6 +584,11 @@
         }).join('');
         root.innerHTML = '<section class="wrap lat-setup">' +
           (act && act.mode === 'latihan' && !act.selesai ? '<div class="resume"><p>Latihan belum selesai: <b>' + esc(act.title) + '</b>.</p><div><a class="btn btn-ink" href="#/ujian">Lanjutkan</a><button type="button" class="btn btn-line buang">Buang</button></div></div>' : '') +
+          (function () {
+            var sl = SC.soalSalah(bank), c = { twk: 0, tiu: 0, tkp: 0 }; sl.forEach(function (x) { c[x.s]++; });
+            return '<div class="lat-cepat"><div><h2>Latihan kilat</h2><p>12 soal campuran TWK, TIU, dan TKP dalam 10 menit. Pas untuk sela waktu.</p><button type="button" class="btn btn-line" id="go-kilat">Mulai latihan kilat</button></div>' +
+              '<div><h2>Ulangi yang salah</h2>' + (sl.length ? '<p>' + sl.length + ' soal yang terakhir kamu jawab masih salah, atau nilai TKP-nya di bawah 4: ' + ['twk', 'tiu', 'tkp'].filter(function (s) { return c[s]; }).map(function (s) { return s.toUpperCase() + ' ' + c[s]; }).join(', ') + '.</p><button type="button" class="btn btn-line" id="go-salah">Ulangi ' + Math.min(20, sl.length) + ' soal</button>' : '<p>Soal yang salah dari latihan dan simulasi akan terkumpul di sini supaya bisa diulang.</p>') + '</div></div>';
+          })() +
           '<h2>Atur latihan</h2><div class="tabs" role="tablist">' + tabs + '</div>' +
           '<fieldset class="fs-mat"><legend>Materi <button type="button" class="link-btn semua">Pilih semua</button></legend>' + mats + '</fieldset>' +
           '<div class="form-grid"><label>Jumlah soal<select id="f-n">' + [5, 10, 20, 30, 45].map(function (n) { return '<option' + (st.n === n ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select></label>' +
@@ -570,6 +596,14 @@
           '<label>Batas waktu<select id="f-w"><option value="0"' + (!st.waktu ? ' selected' : '') + '>Tanpa batas waktu</option><option value="1"' + (st.waktu ? ' selected' : '') + '>Seperti CAT (±54 detik per soal)</option></select></label></div>' +
           '<button type="button" class="btn btn-ink btn-big" id="go-lat">Mulai latihan</button></section>';
         $$('.tab', root).forEach(function (t) { t.onclick = function () { st.s = t.getAttribute('data-s'); SC.store.set('latset', st); setup(); }; });
+        function mulaiSet(judul, items, instant, menit) {
+          var cur = SC.store.get('active', null); if (cur && !cur.selesai && !w.confirm('Ada ujian/latihan yang belum selesai. Buang dan mulai latihan baru?')) return;
+          var now = Date.now(), sub = ['twk', 'tiu', 'tkp'].filter(function (s) { return items.some(function (x) { return x.s === s; }); });
+          SC.store.set('active', { v: 1, id: 'l' + now.toString(36), mode: 'latihan', title: judul, items: items, ans: items.map(function () { return null; }), ragu: items.map(function () { return false; }), cur: 0, start: now, ends: menit ? now + menit * 60000 : null, instant: instant, subtes: sub });
+          w.scrollTo(0, 0); if (location.hash === '#/ujian') route(); else location.hash = '#/ujian';
+        }
+        $('#go-kilat').onclick = function () { mulaiSet('Latihan kilat 12 soal', SC.susunKilat(bank), false, 10); };
+        if ($('#go-salah')) $('#go-salah').onclick = function () { mulaiSet('Ulangi soal yang salah', SC.susunUlang(SC.soalSalah(bank), 20), true, 0); };
         $('.semua', root).onclick = function () { $$('.mchip input', root).forEach(function (c) { c.checked = true; }); };
         var bb = $('.buang', root); if (bb) bb.onclick = function () { SC.store.del('active'); setup(); };
         $('#go-lat').onclick = function () {

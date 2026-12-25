@@ -1,0 +1,107 @@
+# SiapCPNS — Paket 6, TIU verbal (10 soal)
+@paket 6
+
+## tiu.silogisme
+Semua peserta yang lulus seleksi administrasi mendapat kartu ujian.
+Sebagian pelamar formasi guru lulus seleksi administrasi.
+Kesimpulan yang tepat adalah ….
+* Sebagian pelamar formasi guru mendapat kartu ujian.
+- Semua pelamar formasi guru mendapat kartu ujian.
+- Semua yang mendapat kartu ujian adalah pelamar formasi guru.
+- Pelamar formasi guru yang tidak mendapat kartu ujian pasti tidak mendaftar.
+- Sebagian pelamar formasi guru tidak lulus seleksi administrasi.
+> Yang pasti hanya kelompok pelamar guru yang lulus administrasi. Karena semua yang lulus mendapat kartu, sebagian pelamar guru mendapat kartu. Kata "sebagian" tidak otomatis berarti ada yang tidak lulus.
+
+## tiu.silogisme
+Tidak ada berkas palsu yang diterima panitia.
+Semua berkas di map biru diterima panitia.
+Kesimpulan yang tepat adalah ….
+* Tidak ada berkas palsu di map biru.
+- Semua berkas yang diterima ada di map biru.
+- Sebagian berkas di map biru palsu.
+- Berkas di luar map biru palsu.
+- Semua berkas asli ada di map biru.
+> Berkas di map biru semuanya diterima, sedangkan yang palsu tidak pernah diterima. Jadi tidak mungkin ada berkas palsu di map biru.
+
+## tiu.silogisme
+Jika jaringan mati, layanan daring berhenti.
+Jika layanan daring berhenti, antrean di loket bertambah.
+Hari ini antrean di loket tidak bertambah.
+Kesimpulan yang tepat adalah ….
+* Hari ini jaringan tidak mati.
+- Hari ini layanan daring berhenti.
+- Hari ini jaringan mati sebentar.
+- Hari ini tidak ada warga yang datang.
+- Hari ini antrean di loket berkurang.
+> Antrean tidak bertambah, jadi layanan daring tidak berhenti. Layanan daring tidak berhenti, jadi jaringan tidak mati (dua kali modus tollens).
+
+## tiu.silogisme
+Setiap pegawai datang ke kantor dengan bus atau sepeda motor.
+Raka, seorang pegawai kantor itu, hari ini tidak naik bus.
+Kesimpulan yang tepat adalah ….
+* Raka datang dengan sepeda motor.
+- Raka tidak masuk kantor.
+- Raka selalu datang dengan sepeda motor.
+- Raka tidak suka naik bus.
+- Tidak dapat ditarik kesimpulan.
+> Pola silogisme disjungtif: pilihannya hanya bus atau sepeda motor. Bila bukan bus, pasti sepeda motor. Kata "selalu" tidak didukung karena pernyataannya hanya tentang hari ini.
+
+## tiu.induktif
+Tiga kelurahan yang memasang lampu jalan tenaga surya mencatat laporan pencurian turun 20 sampai 30 persen dalam enam bulan. Dua kelurahan tetangga yang belum memasang lampu mencatat jumlah laporan yang tetap.
+Kesimpulan yang paling didukung data tersebut adalah ….
+* Lampu jalan kemungkinan ikut menurunkan pencurian di tiga kelurahan itu.
+- Pencurian akan hilang bila semua jalan dipasangi lampu.
+- Dua kelurahan lainnya tidak peduli pada keamanan.
+- Lampu tenaga surya lebih terang daripada lampu biasa.
+- Pencurian hanya terjadi di jalan yang gelap.
+> Data membandingkan kelurahan dengan dan tanpa lampu, jadi hubungan yang mungkin adalah lampu ikut menurunkan pencurian. Pilihan lain melebih-lebihkan atau membahas hal yang tidak ada di data.
+
+## tiu.induktif
+Selama enam tahun terakhir, permohonan paspor di sebuah kantor selalu naik tajam pada bulan Mei dan Juni, menjelang libur sekolah.
+Tindakan yang paling masuk akal berdasarkan pola itu adalah ….
+* menambah petugas dan kuota layanan menjelang Mei tahun depan
+- menutup layanan pada bulan Mei dan Juni
+- membagi kuota sama rata sepanjang tahun
+- memindahkan libur sekolah ke bulan lain
+- menghapus layanan pada bulan yang sepi
+> Pola yang berulang enam tahun menjadi dasar perkiraan bahwa kenaikan akan terjadi lagi, sehingga kapasitas perlu disiapkan lebih awal.
+
+## tiu.induktif
+Dari lima puskesmas yang memakai antrean daring, empat puskesmas menerima keluhan waktu tunggu lebih sedikit. Satu puskesmas tidak berubah, dan jaringan internetnya sering terputus.
+Kesimpulan yang paling tepat adalah ….
+* Antrean daring cenderung mengurangi keluhan waktu tunggu bila jaringannya lancar.
+- Antrean daring selalu mengurangi keluhan di semua puskesmas.
+- Jaringan internet adalah satu-satunya penyebab keluhan.
+- Puskesmas kelima tidak membutuhkan antrean daring.
+- Keluhan waktu tunggu tidak berkaitan dengan antrean.
+> Empat dari lima kasus mendukung manfaatnya, dan satu kasus yang berbeda punya penjelasan khusus. Kesimpulan yang tepat memuat kecenderungan beserta syaratnya.
+
+## tiu.analitis
+Lima peserta, yaitu Ayu, Bimo, Cici, Dani, dan Eka, diwawancarai satu per satu. Ayu mendapat giliran pertama dan Cici terakhir. Eka diwawancarai sebelum Dani, dan Bimo tepat setelah Dani.
+Peserta yang mendapat giliran ketiga adalah ….
+* Dani
+- Ayu
+- Bimo
+- Cici
+- Eka
+> Ayu pertama dan Cici kelima. Sisa giliran 2, 3, 4 diisi Eka, Dani, Bimo. Eka sebelum Dani dan Bimo tepat setelah Dani, jadi urutannya Ayu, Eka, Dani, Bimo, Cici.
+
+## tiu.analitis
+Rani, Sinta, Tono, dan Umar masing-masing bertugas di loket 1, 2, 3, dan 4 (belum tentu berurutan). Umar di loket 4. Nomor loket Sinta tepat satu angka sebelum loket Tono. Rani tidak bertugas di loket 1.
+Yang bertugas di loket 3 adalah ….
+* Rani
+- Sinta
+- Tono
+- Umar
+- Tidak dapat ditentukan
+> Umar di loket 4. Pasangan Sinta dan Tono bisa di 1 dan 2 atau 2 dan 3. Bila 2 dan 3, Rani harus di loket 1, padahal tidak boleh. Jadi Sinta 1, Tono 2, dan Rani 3.
+
+## tiu.analitis
+Lima kegiatan, yaitu apel, rapat, pelatihan, kunjungan, dan evaluasi, dilaksanakan Senin sampai Jumat, satu kegiatan setiap hari. Evaluasi pada hari Jumat. Apel sehari sebelum rapat. Pelatihan dua hari setelah rapat.
+Kunjungan dilaksanakan pada hari ….
+* Rabu
+- Senin
+- Selasa
+- Kamis
+- Jumat
+> Bila rapat hari Selasa, apel Senin dan pelatihan Kamis. Rapat hari Rabu tidak mungkin karena pelatihan jatuh pada Jumat yang sudah dipakai evaluasi. Hari yang tersisa untuk kunjungan adalah Rabu.

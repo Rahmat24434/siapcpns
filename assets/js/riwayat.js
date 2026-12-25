@@ -44,7 +44,7 @@
         '<h2>Semua percobaan</h2><ul class="att-list">' + all.map(function (a) {
           var page = a.mode === 'simulasi' ? 'simulasi/' : 'latihan/';
           var sk = a.mode === 'simulasi' ? '<b>' + a.skor.total + '</b> <span class="status ' + (a.lulus ? 'ok' : 'no') + '">' + (a.lulus ? 'memenuhi PG' : 'belum PG') + '</span><div class="att-m">TWK ' + a.skor.twk + ', TIU ' + a.skor.tiu + ', TKP ' + a.skor.tkp + '</div>'
-            : (a.subtes && a.subtes[0] === 'tkp' ? '<b>' + a.skor.tkp + '</b> poin' : '<b>' + a.benar + '</b>/' + a.items.length + ' benar');
+            : (function () { var t = a.items.filter(function (x) { return x[1] === 'tkp'; }).length, g = a.items.length - t; return (g ? '<b>' + a.benar + '</b>/' + g + ' benar' : '') + (g && t ? '<div class="att-m">TKP ' + a.skor.tkp + ' dari ' + t * 5 + ' poin</div>' : t ? '<b>' + a.skor.tkp + '</b> poin' : ''); })();
           return '<li><div><div class="att-t">' + esc(a.title) + '</div><div class="att-m">' + SC.tanggal(a.date, true) + ', ' + SC.durasi(a.used) + '</div></div><div class="att-s">' + sk + '</div>' +
             '<div class="att-act"><a href="' + SC.BASE + page + '#/hasil/' + a.id + '">Lihat hasil</a><a href="' + SC.BASE + page + '#/bahas/' + a.id + '">Pembahasan</a><button type="button" data-del="' + a.id + '">Hapus</button></div></li>';
         }).join('') + '</ul>' + dataAct() + '</section>';

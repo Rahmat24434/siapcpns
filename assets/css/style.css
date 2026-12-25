@@ -443,6 +443,11 @@ dialog.dlg::backdrop { background: rgba(10, 14, 20, .55); }
   body.cetak-surat .surat-prev, body.cetak-surat .surat-prev * { visibility: visible; }
   body.cetak-surat .surat-prev { position: absolute; left: 0; top: 0; width: 100%; border: 0; box-shadow: none; padding: 0; font-size: 12pt; }
   .site-header, .bottom-nav, .site-footer { display: none; }
+  :root, :root[data-theme="dark"], :root:not([data-theme="light"]) { --paper: #fff; --sheet: #fff; --graphite: #111; --text: #111; --muted: #444; --line: #bbb; --line-strong: #888; --ink: #9E1B48; --ink-strong: #9E1B48; --ink-soft: #fff; --sel: #f1f1f1; color-scheme: light; }
+  .crumbs, .crumb, nav.crumbs, .btn, .tak-cetak { display: none !important; }
+  .prose { font-size: 10.5pt; line-height: 1.4; max-width: none; } .prose h1 { font-size: 20pt; } .prose h2 { font-size: 13pt; margin: 12pt 0 4pt; break-after: avoid; }
+  .prose table { font-size: 9.5pt; } .prose tr, .prose li { break-inside: avoid; } .prose .tbl-wrap { overflow: visible; }
+  .prose th, .prose td { padding: 3pt 5pt; }
 }
 
 /* ---------- kaki halaman ---------- */
@@ -470,3 +475,5 @@ dialog.dlg::backdrop { background: rgba(10, 14, 20, .55); }
 .panel-bagikan p { margin: 0 0 10px; }
 .panel-aksi { display: flex; flex-wrap: wrap; gap: 8px; }
 @media (max-width: 520px) { .panel-bagikan { flex-direction: column; } }
+.lat-cepat { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem 2rem; margin: 1rem 0 2rem; padding: 1.1rem 1.2rem; border-radius: 12px; background: var(--ink-soft, #eef1f6); }
+.lat-cepat h2 { margin: 0 0 .3rem; font-size: 1.2rem; } .lat-cepat p { margin: 0 0 .8rem; }

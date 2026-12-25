@@ -223,6 +223,7 @@
 
   function init() {
     var tb = d.getElementById('btn-tema');
+    Array.prototype.forEach.call(d.querySelectorAll('[data-cetak]'), function (b) { b.addEventListener('click', function () { w.print(); }); });
     if (tb) tb.addEventListener('click', function () {
       var cur = d.documentElement.getAttribute('data-theme');
       var dark = cur ? cur === 'dark' : w.matchMedia('(prefers-color-scheme: dark)').matches;
