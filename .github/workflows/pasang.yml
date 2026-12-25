@@ -1,0 +1,21 @@
+name: Pasang kiriman
+on:
+  push:
+    paths: ['.github/workflows/pasang.yml']
+permissions:
+  contents: write
+jobs:
+  jalan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -eu
+          echo '18cfd3e40976a3e6ee2ba56ca946035c6a80d7052c7b966b1f2d71d7235bb966  kirim.zip' | sha256sum -c
+          unzip -oq kirim.zip
+          rm kirim.zip
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -qm 'Paket 6, latihan kilat, ulangi soal yang salah, dan rangkuman materi siap cetak'
+          git push
