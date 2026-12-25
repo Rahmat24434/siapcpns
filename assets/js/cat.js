@@ -344,8 +344,8 @@
       }
       x.fillStyle = KW.kertas; x.fillRect(0, 984, SISI, 96);
       x.fillStyle = KW.grafit; x.textBaseline = 'middle';
-      pasHuruf(x, 'Latihan CAT CPNS gratis di rahmat24434.github.io/siapcpns', lebar, 34, 400, HURUF);
-      x.fillText('Latihan CAT CPNS gratis di rahmat24434.github.io/siapcpns', TEPI, 1032);
+      pasHuruf(x, 'Latihan CAT CPNS gratis di urusanku.id/siapcpns', lebar, 34, 400, HURUF);
+      x.fillText('Latihan CAT CPNS gratis di urusanku.id/siapcpns', TEPI, 1032);
       return new Promise(function (ok) { c.toBlob(ok, 'image/png'); });
     });
   };

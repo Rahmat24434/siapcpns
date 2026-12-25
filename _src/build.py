@@ -14,13 +14,13 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = 'https://rahmat24434.github.io/siapcpns/'
+SITE = 'https://urusanku.id/siapcpns/'
 NAME = 'SiapCPNS'
 UPDATED = '2026-12-12'
 GSC_TOKEN = ''  # isi token meta google-site-verification bila diperlukan
 BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember']
 SAWERIA = 'https://saweria.co/raditsalju'
-ALATKU = 'https://rahmat24434.github.io/alatku/'
+ALATKU = 'https://urusanku.id/alatku/'
 
 
 def tgl(iso):
@@ -224,7 +224,7 @@ def layout(p, body, v):
 <div><a class="brand" href="{B}">{BRAND_SVG}{NAME}</a><p class="foot-note">Portal persiapan CPNS gratis: simulasi CAT, latihan TWK, TIU, TKP, dan info seleksi ASN. Semua berjalan di peramban, tanpa login.</p>
 <p class="foot-note">SiapCPNS adalah situs latihan mandiri dan tidak berafiliasi dengan BKN, Kementerian PANRB, maupun instansi pemerintah mana pun. Soal disusun sendiri mengikuti kisi-kisi resmi, bukan bocoran soal. Pendaftaran resmi hanya di <a href="https://sscasn.bkn.go.id" rel="noopener" target="_blank">sscasn.bkn.go.id</a>.</p></div>
 <div><h2>Belajar</h2><ul><li><a href="{B}simulasi/">Simulasi CAT SKD</a></li><li><a href="{B}latihan/twk/">Latihan TWK</a></li><li><a href="{B}latihan/tiu/">Latihan TIU</a></li><li><a href="{B}latihan/tkp/">Latihan TKP</a></li><li><a href="{B}riwayat/">Riwayat nilai</a></li></ul></div>
-<div><h2>Info dan alat</h2><ul><li><a href="{B}info/jadwal-cpns-2026/">Jadwal CPNS 2026</a></li><li><a href="{B}info/cpns-2027/">CPNS 2027</a></li><li><a href="{B}info/passing-grade-skd-2026/">Passing grade SKD 2026</a></li><li><a href="{B}info/contoh-surat-lamaran-cpns-2026/">Contoh surat lamaran</a></li><li><a href="{ALATKU}" target="_blank" rel="noopener">Alatku: kompres PDF &amp; pas foto</a></li><li><a href="https://rahmat24434.github.io/cvku/" target="_blank" rel="noopener">CVku: buat CV dan surat lamaran</a></li><li><a href="https://rahmat24434.github.io/hitungku/" target="_blank" rel="noopener">Hitungku: kalkulator gaji dan pajak</a></li><li><a href="https://rahmat24434.github.io/pasfotoku/" target="_blank" rel="noopener">PasFotoku: ganti latar pas foto</a></li><li><a href="https://rahmat24434.github.io/psikotesku/" target="_blank" rel="noopener">Psikotesku: latihan psikotes kerja</a></li><li><a href="https://rahmat24434.github.io/suratku/" target="_blank" rel="noopener">Suratku: surat pernyataan dan kuasa</a></li><li><a href="https://rahmat24434.github.io/pangkatku/" target="_blank" rel="noopener">Pangkatku: angka kredit dan kenaikan pangkat</a></li><li><a href="{SAWERIA}" target="_blank" rel="noopener">Dukung lewat Saweria</a></li><li><a href="{B}tentang/">Tentang SiapCPNS</a></li></ul></div>
+<div><h2>Info dan alat</h2><ul><li><a href="{B}info/jadwal-cpns-2026/">Jadwal CPNS 2026</a></li><li><a href="{B}info/cpns-2027/">CPNS 2027</a></li><li><a href="{B}info/passing-grade-skd-2026/">Passing grade SKD 2026</a></li><li><a href="{B}info/contoh-surat-lamaran-cpns-2026/">Contoh surat lamaran</a></li><li><a href="{ALATKU}" target="_blank" rel="noopener">Alatku: kompres PDF &amp; pas foto</a></li><li><a href="https://urusanku.id/cvku/" target="_blank" rel="noopener">CVku: buat CV dan surat lamaran</a></li><li><a href="https://urusanku.id/hitungku/" target="_blank" rel="noopener">Hitungku: kalkulator gaji dan pajak</a></li><li><a href="https://urusanku.id/pasfotoku/" target="_blank" rel="noopener">PasFotoku: ganti latar pas foto</a></li><li><a href="https://urusanku.id/psikotesku/" target="_blank" rel="noopener">Psikotesku: latihan psikotes kerja</a></li><li><a href="https://urusanku.id/suratku/" target="_blank" rel="noopener">Suratku: surat pernyataan dan kuasa</a></li><li><a href="https://urusanku.id/pangkatku/" target="_blank" rel="noopener">Pangkatku: angka kredit dan kenaikan pangkat</a></li><li><a href="{SAWERIA}" target="_blank" rel="noopener">Dukung lewat Saweria</a></li><li><a href="{B}tentang/">Tentang SiapCPNS</a></li></ul></div>
 </div></footer>
 <nav class="bottom-nav" aria-label="Menu utama">{bottom}</nav>
 {scripts}{inline}

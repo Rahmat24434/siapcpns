@@ -2,7 +2,7 @@
 
 Portal persiapan CPNS gratis: simulasi CAT SKD (TWK, TIU, TKP) dengan penilaian dan ambang batas sesuai KepmenPANRB Nomor 674 Tahun 2026, latihan soal per materi dengan pembahasan, info seleksi ASN beserta sumber resmi, dan riwayat nilai yang tersimpan di perangkat pengguna. Situs statis tanpa server dan tanpa login.
 
-Situs: https://rahmat24434.github.io/siapcpns/
+Situs: https://urusanku.id/siapcpns/
 
 ## Isi
 
@@ -19,6 +19,6 @@ python3 _src/build.py     # membangun ulang halaman, sitemap, manifest, dan serv
 python3 _src/cek_soal.py  # memeriksa format bank soal
 ```
 
-Dukung pengembangan lewat [Saweria](https://saweria.co/raditsalju). Alat berkas lamaran: [Alatku](https://rahmat24434.github.io/alatku/).
+Dukung pengembangan lewat [Saweria](https://saweria.co/raditsalju). Alat berkas lamaran: [Alatku](https://urusanku.id/alatku/).
 
 SiapCPNS tidak berafiliasi dengan BKN maupun Kementerian PANRB. Soal disusun sendiri mengikuti kisi-kisi resmi.

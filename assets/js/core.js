@@ -7,13 +7,13 @@
 
   SC.LINK = {
     saweria: 'https://saweria.co/raditsalju',
-    alatku: 'https://rahmat24434.github.io/alatku/',
-    kompresPdf: 'https://rahmat24434.github.io/alatku/kompres-pdf.html',
-    pasFoto: 'https://rahmat24434.github.io/alatku/ubah-ukuran-gambar.html',
-    kompresGambar: 'https://rahmat24434.github.io/alatku/kompres-gambar.html',
-    jpgKePdf: 'https://rahmat24434.github.io/alatku/jpg-ke-pdf.html',
-    gabungPdf: 'https://rahmat24434.github.io/alatku/gabung-pdf.html',
-    tandaTangan: 'https://rahmat24434.github.io/alatku/tanda-tangan.html'
+    alatku: 'https://urusanku.id/alatku/',
+    kompresPdf: 'https://urusanku.id/alatku/kompres-pdf.html',
+    pasFoto: 'https://urusanku.id/alatku/ubah-ukuran-gambar.html',
+    kompresGambar: 'https://urusanku.id/alatku/kompres-gambar.html',
+    jpgKePdf: 'https://urusanku.id/alatku/jpg-ke-pdf.html',
+    gabungPdf: 'https://urusanku.id/alatku/gabung-pdf.html',
+    tandaTangan: 'https://urusanku.id/alatku/tanda-tangan.html'
   };
 
   /* Aturan SKD CPNS TA 2026 — KepmenPANRB No. 674 Tahun 2026 (ditetapkan 20 November 2026) */
@@ -277,4 +277,4 @@
 })(window, document);
 
 // Statistik kunjungan anonim (GoatCounter, tanpa cookie, tanpa isian). Kodenya: /alatku/assets/stat.js
-;(function () { try { if (location.hostname === 'rahmat24434.github.io' && !window.__rStatMuat) { window.__rStatMuat = 1; var s = document.createElement('script'); s.src = '/alatku/assets/stat.js?v=1'; s.async = true; (document.head || document.documentElement).appendChild(s); } } catch (e) { /* abaikan */ } })();
+;(function () { try { if (location.hostname === 'urusanku.id' && !window.__rStatMuat) { window.__rStatMuat = 1; var s = document.createElement('script'); s.src = '/alatku/assets/stat.js?v=1'; s.async = true; (document.head || document.documentElement).appendChild(s); } } catch (e) { /* abaikan */ } })();
