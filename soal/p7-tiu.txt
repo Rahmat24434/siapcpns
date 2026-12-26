@@ -51,8 +51,8 @@ Kelas yang jadwalnya dipindah dari pukul 13.00 ke pukul 08.00 menunjukkan kenaik
 Kesimpulan yang paling didukung keterangan tersebut adalah ….
 - Guru kelas pagi mengajar lebih baik.
 * Jadwal pagi kemungkinan berpengaruh terhadap kenaikan kehadiran.
-- Semua kelas sebaiknya diadakan pukul 08.00.
-- Peserta tidak menyukai materi pada siang hari.
+- Semua kelas sebaiknya diadakan pukul 08.00 supaya pesertanya selalu hadir.
+- Peserta kelas siang tidak menyukai materi yang diajarkan oleh gurunya.
 - Kehadiran akan mencapai 100 persen tahun depan.
 > Guru dan materinya sama, yang berbeda hanya jadwal. Jadi jadwal pagi adalah penjelasan yang paling masuk akal, tanpa memastikan berlaku untuk semua kelas.
 
@@ -69,11 +69,11 @@ Perkiraan yang paling masuk akal adalah ….
 ## tiu.induktif
 Hasil survei pada 500 pengunjung perpustakaan kota menunjukkan 8 dari 10 responden datang untuk memakai internet gratis. Survei dilakukan pada hari kerja pukul 09.00 sampai 12.00.
 Pernyataan yang paling melemahkan kesimpulan bahwa sebagian besar pengunjung perpustakaan datang karena internet adalah ….
-- Perpustakaan memiliki lebih dari 20.000 buku.
+- Perpustakaan itu memiliki lebih dari 20.000 buku yang dapat dipinjam secara gratis.
 * Pengunjung pada sore hari dan akhir pekan umumnya datang untuk meminjam buku.
 - Internet di perpustakaan kota tergolong cepat.
 - Responden menjawab survei secara sukarela.
-- Jumlah pengunjung naik dibanding tahun lalu.
+- Jumlah pengunjung perpustakaan pada pagi hari naik dibanding bulan yang sama tahun lalu.
 > Survei hanya menjangkau pengunjung pagi hari kerja. Bila pengunjung di waktu lain datang untuk meminjam buku, hasil survei tidak mewakili seluruh pengunjung.
 
 ## tiu.analitis

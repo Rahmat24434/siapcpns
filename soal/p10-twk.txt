@@ -16,7 +16,7 @@ Sebagian orang menilai Pancasila sudah usang karena teknologi berubah cepat. Tan
 - teknologi harus dibatasi supaya sesuai masa lalu
 - teknologi dan nilai tidak saling berhubungan
 * nilainya tetap menjadi pedoman agar teknologi dipakai untuk kebaikan manusia
-- Pancasila perlu diganti setiap kali teknologi berubah
+- Pancasila perlu diganti setiap kali teknologi berubah supaya tidak tertinggal zaman
 > Teknologi berubah, tetapi pertanyaan tentang kemanusiaan, persatuan, dan keadilan tetap ada. Nilai Pancasila menjadi ukuran penggunaannya.
 
 ## twk.pancasila
@@ -70,14 +70,14 @@ Bila presiden dan wakil presiden berhalangan tetap secara bersamaan, pelaksana t
 - Sekretaris Negara sampai sidang MPR
 * Menteri Luar Negeri, Menteri Dalam Negeri, dan Menteri Pertahanan secara bersama-sama
 - Ketua Mahkamah Agung sampai pemilu berikutnya
-- Ketua MPR, Ketua DPR, dan Ketua DPD secara bergantian
+- Ketua MPR, Ketua DPR, dan Ketua DPD secara bergantian sampai pemilihan umum berikutnya
 > Pasal 8 ayat (3) menyebut tiga menteri itu sebagai pelaksana tugas. MPR kemudian memilih presiden dan wakil presiden dalam waktu paling lambat 30 hari.
 
 ## twk.nkri
 Dua kabupaten berebut wilayah yang ternyata memiliki tambang. Penyelesaian yang paling sesuai dengan semangat NKRI adalah ….
-* menempuh penetapan batas oleh pemerintah yang berwenang dan mengutamakan pelayanan warga
+* menempuh penetapan batas oleh pemerintah yang berwenang
 - meminta negara lain menengahi
-- mengerahkan warga untuk menduduki wilayah itu
+- mengerahkan warga kedua kabupaten untuk menduduki wilayah itu
 - membagi hasil tambang tanpa dasar hukum
 - memisahkan wilayah itu menjadi negara baru
 > Batas antardaerah hanyalah batas administrasi dalam satu negara. Penyelesaiannya lewat jalur hukum, dan pelayanan warga tidak boleh terabaikan.
@@ -86,7 +86,7 @@ Dua kabupaten berebut wilayah yang ternyata memiliki tambang. Penyelesaian yang 
 Semboyan yang diucapkan Gajah Mada untuk mempersatukan Nusantara dikenal sebagai Sumpah Palapa. Nilai yang paling relevan bagi generasi sekarang adalah ….
 * mendahulukan persatuan bangsa sebelum kepentingan pribadi
 - menolak kerja sama antardaerah
-- memperluas wilayah dengan kekuatan senjata
+- memperluas wilayah negara dengan kekuatan senjata yang modern
 - menghidupkan kembali kerajaan lama
 - memusatkan semua pembangunan di satu pulau
 > Yang diteladani adalah semangat mengutamakan persatuan, bukan cara penaklukan pada masa itu.
@@ -94,7 +94,7 @@ Semboyan yang diucapkan Gajah Mada untuk mempersatukan Nusantara dikenal sebagai
 ## twk.nkri
 Pemerintah pusat mengalokasikan Dana Desa langsung ke rekening kas desa. Tujuan kebijakan itu dalam kerangka NKRI ialah ….
 - membuat desa terpisah dari kabupaten
-- menghapus kewenangan pemerintah provinsi
+- menghapus kewenangan pemerintah provinsi dan kabupaten atas desa
 * mempercepat pemerataan pembangunan dari wilayah paling bawah
 - mengganti pajak yang dibayar warga desa
 - mengurangi jumlah perangkat desa
@@ -112,10 +112,10 @@ Dalam sebuah desa, warga Muslim ikut menjaga parkir saat Natal, dan warga Kriste
 ## twk.bhinneka
 Seorang mahasiswa meneliti motif batik dari berbagai daerah dan menemukan pengaruh Tiongkok, Arab, dan Eropa. Temuan itu menunjukkan bahwa budaya Indonesia ….
 * terbuka terhadap pengaruh luar dan mengolahnya menjadi ciri sendiri
-- lebih rendah daripada budaya asing
+- lebih rendah mutunya daripada budaya asing yang memengaruhinya
 - seluruhnya berasal dari luar negeri
 - kehilangan keasliannya
-- tidak pernah berubah sejak dahulu
+- tidak pernah berubah sejak dahulu walaupun bertemu budaya dari luar
 > Budaya Nusantara menyerap unsur luar secara kreatif. Hasilnya tetap memiliki ciri khas setempat.
 
 ## twk.bhinneka
@@ -123,7 +123,7 @@ Pendirian rumah ibadah di suatu wilayah ditolak dengan alasan penganutnya sediki
 * memfasilitasi dialog dan memastikan persyaratan diperiksa secara adil
 - melarangnya demi ketenangan warga
 - menyetujuinya tanpa memeriksa syarat
-- menunggu sampai jumlah penganutnya bertambah
+- menunggu sampai jumlah penganutnya bertambah banyak di wilayah tersebut
 - memindahkan penganutnya ke daerah lain
 > Kebebasan beribadah dijamin konstitusi. Negara memastikan aturan dijalankan adil sambil menjaga kerukunan.
 
@@ -132,7 +132,7 @@ Kebijakan tanam paksa pada abad ke-19 menimbulkan penderitaan rakyat. Buku Max H
 - memuat rencana kemerdekaan Indonesia
 * membuka mata masyarakat Belanda tentang penindasan di tanah jajahan
 - menjadi pedoman penanaman kopi di Jawa
-- ditulis oleh tokoh pergerakan nasional Indonesia
+- ditulis oleh tokoh pergerakan nasional Indonesia yang diasingkan ke Belanda
 - mendukung perluasan tanam paksa
 > Multatuli adalah nama pena Eduard Douwes Dekker. Kritiknya ikut mendorong lahirnya politik balas budi.
 
@@ -158,8 +158,8 @@ Seorang pegawai muda bangga pada budaya populer asing dan enggan memakai batik p
 Jepang membentuk Heiho dan Peta untuk kepentingan perangnya. Bagi bangsa Indonesia, pembentukan Peta ternyata bermanfaat karena ….
 - anggotanya dikirim belajar ke Eropa
 - Peta menjadi partai politik pertama
-* anggotanya memperoleh kemampuan militer yang berguna setelah proklamasi
-- Peta mencegah Sekutu masuk ke Indonesia
+* anggotanya memperoleh kemampuan militer yang kelak berguna
+- Peta berhasil mencegah pasukan Sekutu masuk ke wilayah Indonesia
 - Peta menggantikan peran BPUPKI
 > Banyak bekas anggota Peta menjadi inti Badan Keamanan Rakyat dan tentara nasional.
 
@@ -193,7 +193,7 @@ Anda memperoleh nilai ujian sertifikasi lebih tinggi karena sistem salah menghit
 ## twk.integritas
 Kepala seksi selalu menyalahkan bawahan ketika target tidak tercapai. Dilihat dari nilai akuntabel, sikap yang seharusnya ditunjukkan kepala seksi adalah ….
 * mengakui tanggung jawabnya dan memimpin perbaikan
-- menghukum bawahan agar jera
+- menghukum bawahan yang lalai agar mereka jera dan lebih giat
 - meminta atasan menilai bawahannya
 - mencari alasan dari luar kantor
 - mengubah target supaya tercapai
@@ -203,7 +203,7 @@ Kepala seksi selalu menyalahkan bawahan ketika target tidak tercapai. Dilihat da
 Seorang ahli komputer diminta kelompok peretas asing membocorkan sistem kelistrikan nasional dengan imbalan besar. Penolakannya merupakan wujud bela negara dalam bidang ….
 - kebudayaan
 - perdagangan luar negeri
-* pertahanan siber dan perlindungan prasarana penting
+* pertahanan siber
 - keolahragaan
 - administrasi kependudukan
 > Kelistrikan termasuk prasarana vital. Melindunginya dari serangan siber sama dengan menjaga kehidupan banyak orang.
@@ -220,7 +220,7 @@ Pernyataan yang sesuai dengan UUD 1945 tentang bela negara adalah ….
 ## twk.belanegara
 Kerusakan hutan yang luas dapat menjadi ancaman bagi ketahanan nasional karena ….
 - memperluas lahan perkotaan
-- mengurangi jumlah tempat wisata
+- mengurangi jumlah tempat wisata alam bagi warga kota
 * memicu bencana, krisis air, dan kerugian ekonomi
 - menurunkan minat menjadi petani
 - membuat cuaca lebih dingin
@@ -268,6 +268,6 @@ Kata “bisa” yang bermakna sama dengan kata “bisa” dalam kalimat “Bisa 
 - Rapat bisa dimulai sekarang.
 - Laporan ini bisa diperbaiki.
 - Ia sudah bisa berjalan kembali.
-- Kamu bisa mengambil berkasnya besok.
+- Kamu bisa mengambil berkasnya besok pagi di ruang arsip.
 * Petugas menyimpan bisa kalajengking di laboratorium.
 > Dalam kalimat soal, “bisa” berarti racun. Pada pilihan lain, “bisa” berarti dapat atau mampu. Keduanya berhomonim.

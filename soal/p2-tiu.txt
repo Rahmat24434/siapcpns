@@ -46,31 +46,31 @@ Kesimpulan yang tepat adalah ….
 ## tiu.induktif
 Pengamatan di lima puskesmas menunjukkan antrean terpanjang selalu terjadi pada Senin pagi, sedangkan hari lain relatif lengang.
 Kesimpulan yang paling masuk akal adalah ….
-* Senin pagi cenderung menjadi waktu tersibuk di puskesmas-puskesmas yang diamati.
-- Semua puskesmas di Indonesia sepi kecuali hari Senin.
+* Senin pagi cenderung menjadi waktu tersibuk di puskesmas yang diamati.
+- Semua puskesmas di Indonesia pasti sepi pada hari apa pun kecuali hari Senin.
 - Puskesmas kekurangan dokter setiap hari Senin.
 - Warga hanya jatuh sakit pada akhir pekan.
-- Antrean hari Senin disebabkan sistem antrean daring.
+- Antrean panjang pada hari Senin disebabkan oleh sistem antrean daring yang baru.
 > Kesimpulan induktif yang baik tidak melampaui data: berlaku untuk puskesmas yang diamati dan tidak menebak penyebab yang tidak disebutkan.
 
 ## tiu.induktif
 Pada empat kenaikan harga cabai segar terakhir, permintaan cabai kering olahan di toko daring selalu meningkat pada minggu berikutnya.
 Pernyataan yang paling didukung informasi tersebut adalah ….
-* Kenaikan harga cabai segar cenderung diikuti peningkatan permintaan cabai kering olahan.
+* Kenaikan harga cabai segar cenderung diikuti naiknya permintaan cabai kering.
 - Cabai kering olahan lebih sehat daripada cabai segar.
-- Harga cabai segar naik karena penjualan di toko daring.
+- Harga cabai segar naik karena penjualan cabai kering olahan di toko daring meningkat.
 - Pedagang pasar beralih berjualan di toko daring.
-- Permintaan cabai segar selalu turun saat harganya naik.
+- Permintaan cabai segar di semua pasar selalu turun pada saat harganya sedang naik.
 > Pola yang berulang mendukung kecenderungan hubungan antara dua peristiwa, tanpa menyimpulkan hal yang tidak diamati.
 
 ## tiu.induktif
 Dari 20 desa yang memasang lampu jalan tenaga surya, 18 desa melaporkan penurunan kasus pencurian pada malam hari, sedangkan dua desa lainnya tidak mengalami perubahan.
 Kesimpulan yang paling tepat adalah ….
-* Pemasangan lampu jalan tenaga surya umumnya diikuti penurunan pencurian malam hari di desa-desa tersebut.
-- Lampu jalan tenaga surya pasti menghapus pencurian.
+* Pemasangan lampu jalan umumnya diikuti penurunan pencurian di desa-desa itu.
+- Lampu jalan tenaga surya pasti menghapus pencurian di desa mana pun yang memasangnya.
 - Dua desa itu salah memasang lampu jalan.
 - Pencurian hanya terjadi di desa tanpa lampu jalan.
-- Lampu jalan biasa tidak berpengaruh terhadap pencurian.
+- Lampu jalan biasa tidak akan berpengaruh terhadap jumlah pencurian pada malam hari.
 > Data menunjukkan kecenderungan umum (18 dari 20), bukan kepastian. Kesimpulan lain mengandung klaim yang tidak didukung data.
 
 ## tiu.analitis

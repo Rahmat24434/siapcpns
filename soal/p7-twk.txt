@@ -95,8 +95,8 @@ Pemerintah membangun jalan, pelabuhan, dan jaringan internet di wilayah perbatas
 Provinsi Papua Selatan, Papua Tengah, dan Papua Pegunungan dibentuk pada tahun 2022, lalu disusul Papua Barat Daya. Dalam kerangka NKRI, pembentukan daerah otonom baru bertujuan ….
 - menyiapkan daerah menjadi negara bagian
 - menghapus kekhususan daerah tersebut
-- membedakan hak warga berdasarkan asal daerah
-- mengurangi tanggung jawab pemerintah pusat
+- membedakan hak warga berdasarkan asal daerah dan sukunya
+- mengurangi tanggung jawab pemerintah pusat terhadap wilayah yang jauh
 * mendekatkan pelayanan dan mempercepat pemerataan pembangunan
 > Pemekaran dilakukan di dalam negara kesatuan. Tujuannya memperpendek rentang kendali agar pelayanan dan pembangunan lebih merata.
 
@@ -166,18 +166,18 @@ Dekrit Presiden 5 Juli 1959 dikeluarkan antara lain karena ….
 ## twk.integritas
 Tim audit akan datang besok. Atasan meminta Anda melengkapi notulen rapat yang sebenarnya tidak pernah dibuat. Rapatnya memang berlangsung. Sikap yang paling berintegritas adalah ….
 - meminta rekan lain membuat notulen agar Anda tidak terlibat
-* menyampaikan kepada auditor bahwa notulen tidak dibuat saat rapat dan menawarkan bukti lain seperti undangan dan daftar hadir
+* mengakui bahwa notulen tidak dibuat dan menawarkan bukti lain yang ada
 - menunggu auditor menanyakan lebih dulu
 - menghilangkan kegiatan itu dari daftar yang diaudit
-- menyusun notulen dengan tanggal rapat karena rapatnya memang ada
+- menyusun notulen dengan tanggal rapat karena rapatnya memang benar-benar ada
 > Membuat dokumen bertanggal mundur tetap merupakan rekayasa. Kekurangan diakui apa adanya, lalu didukung bukti yang benar-benar ada.
 
 ## twk.integritas
 Seorang calon penyedia mengundang Anda, anggota tim pengadaan, bermain golf dan menginap gratis sebelum proses pemilihan dimulai. Penerimaan undangan itu tidak tepat terutama karena ….
 - undangan seharusnya dikirim lewat surat resmi
 - pegawai tidak boleh berolahraga pada hari libur
-- biaya menginap terlalu kecil untuk dilaporkan
-- golf bukan olahraga yang lazim di kantor pemerintah
+- biaya menginap terlalu kecil untuk dilaporkan kepada atasan maupun inspektorat
+- golf bukan olahraga yang lazim dilakukan oleh pegawai di kantor pemerintah
 * fasilitas tersebut termasuk gratifikasi yang dapat memengaruhi keputusan
 > Gratifikasi meliputi fasilitas penginapan dan hiburan. Pemberian dari pihak yang berkepentingan harus ditolak atau dilaporkan.
 
@@ -185,7 +185,7 @@ Seorang calon penyedia mengundang Anda, anggota tim pengadaan, bermain golf dan 
 Anda menemukan dompet berisi uang di ruang tunggu layanan. Tidak ada kamera dan tidak ada saksi. Tindakan yang paling tepat adalah ….
 - meninggalkannya karena bukan urusan Anda
 - mengambil uangnya sebagai imbalan lalu mengembalikan dompetnya
-* menyerahkannya ke petugas barang hilang dengan berita acara dan membantu mencari pemiliknya
+* menyerahkannya ke petugas barang hilang dengan berita acara
 - menyumbangkan uangnya atas nama kantor
 - menyimpannya di laci sampai pemiliknya datang
 > Integritas diuji ketika tidak ada yang melihat. Berita acara melindungi pemilik barang dan Anda sendiri.
@@ -229,8 +229,8 @@ Seorang pegawai imigrasi di bandara menolak bujukan sindikat untuk meloloskan or
 ## twk.belanegara
 Desa pesisir rutin berlatih evakuasi tsunami, menyiapkan jalur aman, dan menyimpan cadangan pangan. Kesiapsiagaan itu memperkuat ketahanan nasional terutama karena ….
 - pemerintah tidak perlu lagi membantu desa
-* masyarakat menjadi tangguh dan pulih lebih cepat ketika ancaman datang
-- desa menjadi wilayah tertutup bagi pendatang
+* masyarakat lebih tangguh dan cepat pulih ketika bencana datang
+- desa menjadi wilayah tertutup bagi pendatang yang tidak dikenal warga
 - warga dibebaskan dari kewajiban lain
 - bencana dapat dihilangkan dengan latihan
 > Ketahanan nasional berisi keuletan dan ketangguhan menghadapi ancaman, termasuk bencana. Masyarakat yang siap mengurangi korban dan mempercepat pemulihan.

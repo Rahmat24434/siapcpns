@@ -11,10 +11,10 @@ Kegiatan pemberian keyakinan dan konsultasi yang independen dan objektif untuk m
 
 ## skb.auditor | Pengawasan intern
 Menurut PP Nomor 60 Tahun 2008, SPIP terdiri atas lima unsur, yaitu lingkungan pengendalian, penilaian risiko, kegiatan pengendalian, informasi dan komunikasi, serta ….
-- pengadaan barang
+- pengadaan barang dan jasa
 - pembinaan pajak
-- penyusunan anggaran
-- penjatuhan hukuman
+- penyusunan anggaran tahunan
+- penjatuhan hukuman disiplin
 * pemantauan pengendalian intern
 > Kelima unsur dijalankan menyeluruh dan menyatu dengan kegiatan sehari-hari instansi.
 
@@ -113,7 +113,7 @@ Perencanaan audit berbasis risiko berarti ….
 - memeriksa unit yang paling mudah
 * mendahulukan objek dengan risiko paling tinggi terhadap tujuan organisasi
 - memilih objek yang paling dekat
-- memeriksa semua unit dengan waktu yang sama
+- memeriksa semua unit dengan lama waktu dan jumlah auditor yang sama
 - mengaudit hanya bila ada permintaan
 > Sumber daya audit terbatas, jadi diarahkan ke tempat yang paling berdampak.
 
@@ -131,7 +131,7 @@ Peringkat risiko umumnya ditentukan dari ….
 * kemungkinan terjadi dan besarnya dampak
 - jumlah rapat dan surat
 - nama unit dan pimpinannya
-- jumlah pegawai dan luas gedung
+- jumlah pegawai dan luas gedung kantornya
 - umur organisasi dan lokasi
 > Risiko dengan kemungkinan tinggi dan dampak besar ditangani lebih dulu.
 
@@ -166,7 +166,7 @@ Auditor membandingkan belanja perjalanan tahun ini dengan tahun lalu untuk menca
 Menelusuri angka dalam laporan mundur ke dokumen sumbernya dilakukan untuk menguji ….
 - masa jabatan pejabat
 - mutu kertas dokumen
-- kelengkapan pencatatan
+- kelengkapan pencatatan seluruh transaksi
 * keberadaan atau keterjadian transaksi
 - jumlah pegawai
 > Vouching menguji apakah yang dicatat benar terjadi. Penelusuran maju dari dokumen ke laporan menguji kelengkapan.
@@ -212,7 +212,7 @@ Sebelum laporan diterbitkan, auditor membahas temuan dengan pihak yang diaudit. 
 * memastikan ketepatan fakta dan memperoleh tanggapan
 - menunda laporan tanpa batas
 - mengganti anggota tim
-- meminta izin menghapus temuan
+- meminta izin untuk menghapus temuan yang memberatkan
 - menentukan besarnya hadiah
 > Tanggapan pihak yang diaudit dimuat dalam laporan sehingga isinya berimbang.
 
@@ -227,8 +227,8 @@ Segitiga kecurangan (fraud triangle) terdiri atas tekanan, kesempatan, dan ….
 
 ## skb.auditor | Kecurangan
 Tanda awal (red flag) kecurangan dalam pengadaan adalah ….
-- kontrak yang ditandatangani lengkap
-- jumlah peserta tender yang banyak
+- kontrak yang ditandatangani lengkap sebelum pekerjaan dimulai
+- jumlah peserta tender yang banyak dan berasal dari berbagai daerah
 - barang diterima tepat waktu
 * pemenang yang selalu sama dengan harga mendekati perkiraan rahasia
 - pengumuman yang terbuka
@@ -237,8 +237,8 @@ Tanda awal (red flag) kecurangan dalam pengadaan adalah ….
 ## skb.auditor | Kecurangan
 Saluran pengaduan yang menjaga kerahasiaan pelapor efektif mengungkap kecurangan karena ….
 - laporan tidak perlu diperiksa
-- pelapor selalu mendapat hadiah
-- auditor tidak perlu bekerja lagi
+- pelapor selalu mendapat hadiah besar dari uang yang diselamatkan
+- auditor tidak perlu lagi mengumpulkan bukti setelah ada laporan
 - pelaku akan mengaku sendiri
 * banyak kecurangan pertama kali diketahui dari laporan orang dalam
 > Orang yang bekerja di dekat pelaku sering melihat kejanggalan lebih dulu. Perlindungan membuat mereka berani melapor.
@@ -273,7 +273,7 @@ Laporan yang membandingkan anggaran dengan realisasi pendapatan dan belanja dise
 ## skb.auditor | Pengawasan intern
 Tujuan sistem pengendalian intern pemerintah adalah memberi keyakinan memadai atas kegiatan yang efektif dan efisien, keandalan laporan keuangan, pengamanan aset, dan ….
 * ketaatan terhadap peraturan perundang-undangan
-- kenaikan pendapatan pegawai
+- kenaikan pendapatan pegawai di seluruh instansi
 - kepuasan semua rekanan
 - kerahasiaan seluruh anggaran
 - pengurangan jumlah kantor
@@ -281,10 +281,10 @@ Tujuan sistem pengendalian intern pemerintah adalah memberi keyakinan memadai at
 
 ## skb.auditor | Pengawasan intern
 Pengendalian intern hanya memberi keyakinan memadai, bukan mutlak, karena ….
-- peraturan melarang pengendalian yang ketat
+- peraturan melarang pengendalian yang ketat terhadap pejabat pimpinan
 - semua risiko sudah hilang
-- pengendalian hanya berlaku pada hari kerja
-* pegawai dapat keliru atau bersekongkol, dan biayanya harus sebanding dengan manfaatnya
+- pengendalian hanya berlaku pada hari kerja dan di dalam kantor
+* pegawai dapat keliru atau bersekongkol, dan biayanya perlu sebanding
 - auditor tidak pernah memeriksanya
 > Pengendalian yang baik menurunkan risiko sampai tingkat yang dapat diterima, bukan menghapusnya.
 
@@ -327,7 +327,7 @@ Agar independen, unit audit intern sebaiknya melapor langsung kepada ….
 ## skb.auditor | Kode etik dan standar
 Auditor ditugasi memeriksa sistem informasi yang tidak ia kuasai. Tindakan yang sesuai prinsip kompetensi adalah ….
 * meminta bantuan tenaga ahli atau pelatihan sebelum bertugas
-- meminta unit yang diperiksa menyusun simpulan
+- meminta unit yang diperiksa menyusun sendiri simpulan auditnya
 - menyalin laporan tahun lalu
 - memeriksanya berdasarkan perkiraan
 - menyatakan sistemnya baik
@@ -373,7 +373,7 @@ Sebelum menyusun program kerja, tim mempelajari kegiatan, peraturan, dan risiko 
 Pengendalian di sebuah unit dinilai lemah. Agar risiko audit tetap rendah, auditor sebaiknya ….
 - menghentikan audit
 - mengurangi jumlah sampel
-- memeriksa pada akhir tahun berikutnya
+- memeriksanya kembali pada akhir tahun anggaran berikutnya
 * memperbanyak pengujian atas transaksi dan saldo
 - mempercayai penjelasan lisan
 > Bila risiko pengendalian tinggi, risiko deteksi harus diturunkan dengan pengujian substantif yang lebih luas.
@@ -425,11 +425,11 @@ Kontrak pemasangan pagar 100 meter dibayar Rp200.000 per meter. Hasil pengukuran
 
 ## skb.auditor | Bukti dan prosedur
 Pernyataan lisan bendahara tentang jumlah kas sebaiknya ….
-- langsung dijadikan simpulan
+- langsung dijadikan simpulan karena ia yang memegang kasnya
 - diabaikan sepenuhnya
 - dicatat tanpa diperiksa
 - disampaikan kepada media
-* didukung bukti lain, misalnya hasil penghitungan fisik dan catatan
+* didukung bukti lain, misalnya hasil penghitungan fisik kas
 > Keterangan lisan adalah bukti yang lemah bila berdiri sendiri. Penguatan dari sumber lain membuatnya andal.
 
 ## skb.auditor | Temuan dan laporan
@@ -453,10 +453,10 @@ Pejabat wajib memberi jawaban tentang tindak lanjut rekomendasi BPK paling lamba
 ## skb.auditor | Temuan dan laporan
 Rekomendasi berikut yang paling dapat ditindaklanjuti adalah ….
 - “Pegawai harus lebih jujur.”
-- “Kegiatan sebaiknya lebih baik lagi.”
+- “Kegiatan pada tahun mendatang sebaiknya dilaksanakan dengan lebih baik lagi daripada tahun ini.”
 * “PPK menghitung volume bersama penyedia sebelum menyetujui setiap pembayaran.”
 - “Pengawasan ditingkatkan.”
-- “Semua pihak perlu lebih peduli.”
+- “Semua pihak perlu lebih peduli dan bersinergi dalam mendukung keberhasilan kegiatan.”
 > Rekomendasi yang baik menyebutkan siapa, melakukan apa, dan kapan, sehingga pelaksanaannya bisa diperiksa.
 
 ## skb.auditor | Kecurangan
@@ -471,18 +471,18 @@ Harga barang di kuitansi dibuat lebih tinggi daripada harga sebenarnya, dan seli
 ## skb.auditor | Kecurangan
 Pegawai menerima sebagian uang pembayaran dari penyedia sebagai balas jasa pemenangan lelang. Perbuatan ini disebut ….
 - uang muka
-- jaminan pelaksanaan
+- jaminan pelaksanaan pekerjaan
 * imbalan terselubung (kickback)
-- potongan harga resmi
+- potongan harga resmi dari penyedia
 - biaya administrasi
 > Imbalan itu membuat harga lebih mahal dan mutu lebih rendah. Pola pemenang yang berulang menjadi tandanya.
 
 ## skb.auditor | Kecurangan
 Seorang bendahara tidak pernah mengambil cuti selama lima tahun dan menolak digantikan. Mengapa hal itu perlu diperhatikan auditor?
-- Hanya auditor yang boleh menggantikan bendahara.
+- Hanya auditor yang boleh menggantikan tugas bendahara selama ia cuti.
 - Pegawai yang rajin selalu melakukan kecurangan.
 - Cuti menambah biaya kantor.
-- Bendahara dilarang bekerja lebih dari lima tahun.
+- Bendahara dilarang bekerja lebih dari lima tahun di unit yang sama.
 * Kecurangan sering terungkap ketika orang lain menggantikan pekerjaannya.
 > Kewajiban cuti dan rotasi adalah pengendalian. Penolakan bukan bukti, tetapi tanda untuk memeriksa lebih dalam.
 

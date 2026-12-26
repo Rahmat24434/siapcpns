@@ -30,10 +30,10 @@ Tidak ada karyawan toko yang boleh ikut undian.
 Semua pemenang undian mengikuti undian.
 Kesimpulan yang tepat adalah ….
 - Karyawan toko tidak menyukai undian.
-- Semua yang bukan karyawan menjadi pemenang.
+- Semua orang yang bukan karyawan toko menjadi pemenang undian.
 * Tidak ada pemenang undian yang merupakan karyawan toko.
 - Semua peserta undian menjadi pemenang.
-- Sebagian pemenang adalah karyawan toko.
+- Sebagian pemenang undian adalah karyawan toko yang beruntung.
 > Pemenang pasti ikut undian, sedangkan karyawan toko tidak ikut. Jadi keduanya tidak mungkin orang yang sama.
 
 ## tiu.silogisme
@@ -51,10 +51,10 @@ Kesimpulan yang tepat adalah ….
 Empat kelas memakai buku yang sama. Kelas yang gurunya memberi kuis mingguan memperoleh rata-rata 82 dan 84, sedangkan dua kelas tanpa kuis memperoleh 71 dan 73.
 Kesimpulan yang paling hati-hati adalah ….
 - Buku yang dipakai tidak bermutu.
-- Kuis mingguan pasti menaikkan nilai di semua sekolah.
-* Kuis mingguan berhubungan dengan nilai yang lebih tinggi pada keempat kelas itu.
+- Kuis mingguan pasti menaikkan nilai di semua sekolah yang menerapkannya.
+* Kuis mingguan berhubungan dengan nilai yang lebih tinggi di kelas itu.
 - Kelas tanpa kuis tidak pernah belajar.
-- Nilai kelas dengan kuis akan terus naik.
+- Nilai kelas yang memakai kuis akan terus naik setiap minggu sampai mencapai 100.
 > Data hanya mencakup empat kelas dan menunjukkan hubungan, bukan kepastian untuk semua sekolah.
 
 ## tiu.induktif
@@ -70,10 +70,10 @@ Usulan yang paling didukung informasi itu adalah ….
 ## tiu.induktif
 Pengunjung taman kota meningkat pada hari cerah dan menurun pada hari hujan. Pekan ini pengunjung turun drastis, padahal cuaca cerah.
 Kesimpulan yang paling masuk akal adalah ….
-- Pengunjung tidak lagi menyukai taman.
-* Ada penyebab lain selain cuaca yang memengaruhi jumlah pengunjung pekan ini.
+- Pengunjung tidak lagi menyukai taman itu dan tidak akan datang kembali.
+* Ada penyebab lain selain cuaca yang memengaruhi jumlah pengunjungnya.
 - Pekan depan akan turun hujan.
-- Cuaca tidak pernah memengaruhi jumlah pengunjung.
+- Cuaca tidak pernah memengaruhi jumlah pengunjung taman pada pekan apa pun.
 - Catatan cuaca pekan ini pasti salah.
 > Pola cuaca tidak cocok dengan data pekan ini, jadi ada faktor lain, misalnya perbaikan taman atau acara di tempat lain.
 

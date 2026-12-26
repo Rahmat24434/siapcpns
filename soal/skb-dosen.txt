@@ -49,15 +49,15 @@ Dalam Kerangka Kualifikasi Nasional Indonesia, lulusan sarjana setara dengan jen
 Kebebasan dosen menyampaikan pandangan keilmuan di forum akademik sesuai bidang keahliannya disebut ….
 - hak imunitas
 - hak cipta
-- kebebasan pers
+- kebebasan pers mahasiswa
 * kebebasan mimbar akademik
-- otonomi keuangan
+- otonomi keuangan perguruan tinggi
 > Kebebasan mimbar akademik dijalankan secara bertanggung jawab berdasarkan norma keilmuan.
 
 ## skb.dosen | Kurikulum dan pembelajaran
 Penyusunan kurikulum yang dimulai dari kemampuan yang harus dikuasai lulusan disebut pendekatan ….
-- berbasis ujian masuk
-- berbasis isi buku
+- berbasis ujian masuk (entrance test)
+- berbasis isi buku (textbook-based learning)
 * berbasis capaian (outcome-based education)
 - berbasis jumlah dosen
 - berbasis jadwal
@@ -67,9 +67,9 @@ Penyusunan kurikulum yang dimulai dari kemampuan yang harus dikuasai lulusan dis
 Dokumen yang memuat capaian, bahan kajian, metode, waktu, dan penilaian suatu mata kuliah selama satu semester adalah ….
 * rencana pembelajaran semester
 - kalender akademik
-- kartu rencana studi
+- kartu rencana studi mahasiswa
 - berita acara ujian
-- transkrip nilai
+- transkrip nilai akademik
 > RPS disusun dosen atau tim dosen dan disampaikan kepada mahasiswa di awal kuliah.
 
 ## skb.dosen | Kurikulum dan pembelajaran
@@ -83,16 +83,16 @@ Kata kerja yang tepat untuk capaian pada tingkat “mencipta” dalam taksonomi 
 
 ## skb.dosen | Kurikulum dan pembelajaran
 Mahasiswa memecahkan masalah nyata dalam kelompok kecil sebelum dosen memberi penjelasan. Metode ini adalah ….
-- ceramah
+- ceramah satu arah
 - diktat
 - hafalan bersama
-- demonstrasi
+- demonstrasi alat di laboratorium
 * pembelajaran berbasis masalah
 > Masalah menjadi pemicu belajar. Dosen berperan sebagai fasilitator yang mengarahkan proses berpikir.
 
 ## skb.dosen | Kurikulum dan pembelajaran
 Mahasiswa menonton video materi di rumah dan memakai waktu kelas untuk diskusi serta latihan. Model ini disebut ….
-- kuliah jarak jauh penuh
+- kuliah jarak jauh penuh (full online)
 - remedial
 - kelas paralel
 * kelas terbalik (flipped classroom)
@@ -149,8 +149,8 @@ Kesenjangan antara yang sudah diketahui dan yang belum terjawab dalam penelitian
 - abstrak
 - populasi target
 * celah penelitian (research gap)
-- variabel kontrol
-- hipotesis nol
+- variabel kontrol (control variable)
+- hipotesis nol (null hypothesis)
 > Celah penelitian menjadi dasar kebaruan dan alasan pentingnya penelitian.
 
 ## skb.dosen | Metodologi penelitian
@@ -167,8 +167,8 @@ Penelitian yang melibatkan manusia harus memperoleh persetujuan sadar. Artinya, 
 - dipilih tanpa diberi tahu
 - wajib ikut karena diperintah
 * bersedia ikut setelah memahami tujuan, manfaat, dan risikonya
-- menandatangani formulir kosong
-- dibayar agar tidak bertanya
+- menandatangani formulir kosong yang akan diisi oleh penelitinya
+- dibayar agar tidak bertanya tentang tujuan penelitiannya
 > Persetujuan setelah penjelasan (informed consent) melindungi hak peserta, termasuk hak mengundurkan diri.
 
 ## skb.dosen | Integritas dan publikasi
@@ -182,7 +182,7 @@ Mengambil gagasan atau kalimat orang lain tanpa menyebutkan sumbernya disebut �
 
 ## skb.dosen | Integritas dan publikasi
 Mencantumkan nama seseorang sebagai penulis padahal tidak memberi sumbangan berarti disebut ….
-- penelaahan sejawat
+- penelaahan sejawat tertutup
 - publikasi terbuka
 * kepengarangan yang tidak sah
 - pengutipan silang
@@ -192,7 +192,7 @@ Mencantumkan nama seseorang sebagai penulis padahal tidak memberi sumbangan bera
 ## skb.dosen | Integritas dan publikasi
 Jurnal predator dapat dikenali dari ciri berikut, yaitu ….
 - memiliki pedoman etika publikasi
-- memiliki dewan penyunting yang dapat dihubungi
+- memiliki dewan penyunting yang jelas dan mudah dihubungi penulis
 * menjanjikan terbit sangat cepat tanpa penelaahan yang jelas
 - mengumumkan proses penelaahan secara terbuka
 - terindeks pada pangkalan data bereputasi
@@ -219,10 +219,10 @@ Mengarang data penelitian yang tidak pernah dikumpulkan disebut ….
 ## skb.dosen | Pengabdian dan mutu
 Kegiatan pengabdian yang paling mencerminkan pemberdayaan masyarakat adalah ….
 - memasang spanduk nama kampus
-- mengunjungi desa untuk berfoto
+- mengunjungi desa sekali untuk berfoto dan menyusun laporan kegiatan
 * mendampingi kelompok usaha desa sampai mampu mengelola pembukuan sendiri
 - membagikan uang tunai satu kali
-- mengadakan seminar yang dihadiri dosen saja
+- mengadakan seminar tentang kewirausahaan yang dihadiri para dosen saja
 > Pemberdayaan meninggalkan kemampuan yang terus dipakai setelah kegiatan selesai.
 
 ## skb.dosen | Pengabdian dan mutu
@@ -247,9 +247,9 @@ Lembaga yang melaksanakan akreditasi perguruan tinggi adalah ….
 Seorang mahasiswa menyampaikan tekanan mental kepada dosen walinya. Tindakan dosen yang tepat adalah ….
 - memintanya cuti saat itu juga
 - menceritakannya di ruang dosen
-* mendengarkan, menjaga kerahasiaannya, dan menghubungkannya dengan layanan konseling
+* mendengarkannya dan menghubungkannya dengan layanan konseling
 - memberinya diagnosis sendiri
-- mengabaikannya karena bukan urusan akademik
+- mengabaikannya karena hal itu bukan bagian dari urusan akademik
 > Dosen bukan pengganti tenaga profesional. Perannya mendengar, menjaga keamanan, dan merujuk dengan tepat.
 
 ## skb.dosen | Regulasi dan karier
@@ -300,7 +300,7 @@ Hak dosen menentukan sendiri metode dan arah pengembangan ilmunya secara bertang
 ## skb.dosen | Kurikulum dan pembelajaran
 Hubungan yang benar antara capaian pembelajaran lulusan (CPL) dan capaian pembelajaran mata kuliah (CPMK) adalah ….
 * CPMK diturunkan dari CPL yang dibebankan pada mata kuliah itu
-- CPMK hanya ditulis untuk mata kuliah pilihan
+- CPMK hanya ditulis untuk mata kuliah pilihan pada semester akhir
 - CPL ditentukan setiap mahasiswa
 - keduanya tidak berhubungan
 - CPL diturunkan dari satu mata kuliah
@@ -317,7 +317,7 @@ Capaian pembelajaran, kegiatan belajar, dan penilaian harus saling mendukung. Pr
 
 ## skb.dosen | Kurikulum dan pembelajaran
 Pengalaman kerja seseorang diakui sebagai bagian dari capaian belajar untuk melanjutkan kuliah. Mekanisme ini disebut ….
-- alih jenjang otomatis
+- alih jenjang otomatis antarprodi
 - semester pendek
 * rekognisi pembelajaran lampau
 - beasiswa prestasi
@@ -338,8 +338,8 @@ Kelas berisi 120 mahasiswa. Cara yang paling efektif agar mereka tetap aktif ada
 - memperpanjang ceramah
 - melarang pertanyaan sampai akhir
 - mengurangi waktu istirahat
-- membacakan salindia kata demi kata
-* menyisipkan pertanyaan singkat yang dijawab bersama pasangan atau lewat gawai
+- membacakan salindia kata demi kata dengan suara yang lebih keras
+* menyisipkan pertanyaan singkat yang dijawab bersama pasangan
 > Kegiatan singkat setiap 10 sampai 15 menit menjaga perhatian dan menunjukkan bagian yang belum dipahami.
 
 ## skb.dosen | Kurikulum dan pembelajaran
@@ -410,7 +410,7 @@ Hasil uji menunjukkan nilai p = 0,04, tetapi selisih rata-rata kedua kelompok ha
 * perbedaannya signifikan secara statistik, tetapi manfaat praktisnya kecil
 - tidak ada perbedaan sama sekali
 - hipotesis nol harus diterima
-- perbedaannya pasti penting bagi kebijakan
+- perbedaannya pasti sangat penting bagi kebijakan karena nilai p-nya kecil
 - penelitiannya pasti salah
 > Nilai p tidak menunjukkan besarnya pengaruh. Ukuran pengaruh dan konteksnya perlu ikut dilaporkan.
 
@@ -425,8 +425,8 @@ Peneliti mengubah beberapa angka hasil percobaan agar sesuai dengan hipotesisnya
 
 ## skb.dosen | Integritas dan publikasi
 Satu penelitian dipecah menjadi banyak artikel kecil yang isinya hampir sama demi menambah jumlah publikasi. Praktik ini dikenal sebagai ….
-- akses terbuka
-- tinjauan sejawat
+- akses terbuka (open access)
+- tinjauan sejawat terbuka (open review)
 * pemecahan publikasi (salami slicing)
 - ralat
 - replikasi
@@ -453,9 +453,9 @@ Kesalahan besar ditemukan pada artikel yang sudah terbit sehingga kesimpulannya 
 ## skb.dosen | Integritas dan publikasi
 Mahasiswa memakai kecerdasan buatan untuk memperbaiki tata bahasa naskahnya. Sikap yang sesuai dengan integritas akademik adalah ….
 - menyerahkan seluruh penulisan kepada alat itu
-- mencantumkan kecerdasan buatan sebagai penulis utama
+- mencantumkan kecerdasan buatan sebagai penulis utama bersama nama pembimbingnya
 - merahasiakannya agar tidak dicurigai
-* menyatakan pemakaiannya sesuai aturan kampus atau jurnal dan tetap bertanggung jawab atas isinya
+* menyatakan pemakaiannya sesuai aturan dan tetap bertanggung jawab atas isinya
 - memakai kutipan yang dibuat alat itu tanpa memeriksanya
 > Alat tidak dapat bertanggung jawab atas isi. Keterbukaan dan pemeriksaan oleh penulis tetap diperlukan.
 
@@ -464,7 +464,7 @@ Lisensi Creative Commons BY pada sebuah artikel mengizinkan pembaca ….
 - membacanya hanya sekali
 - memakainya tanpa menyebut sumber
 - mengaku sebagai penulisnya
-- memakainya hanya setelah membayar
+- memakainya hanya setelah membayar kepada penciptanya
 * memakai dan membagikannya asalkan menyebut penciptanya
 > BY berarti atribusi. Tambahan NC melarang pemakaian komersial dan ND melarang perubahan.
 
@@ -479,7 +479,7 @@ Pelindungan paten di Indonesia diberikan selama … sejak tanggal penerimaan per
 
 ## skb.dosen | Pengabdian dan mutu
 Dosen menemukan alat pengering padi yang murah. Agar bermanfaat luas, langkah yang paling tepat setelah pengujian adalah ….
-- menerbitkannya tanpa mempertimbangkan pelindungan
+- menerbitkannya secepat mungkin tanpa mempertimbangkan pelindungan hasilnya
 - menyimpan alat itu di laboratorium
 - menunggu perusahaan datang sendiri
 - menjual satu alat kepada petani terdekat
@@ -498,17 +498,17 @@ Dalam siklus PPEPP, hasil evaluasi dipakai untuk mengendalikan pelaksanaan stand
 ## skb.dosen | Pengabdian dan mutu
 Seorang mahasiswi melaporkan pelecehan oleh staf kampus kepada dosennya. Langkah dosen yang tepat adalah ….
 - menyebarkan ceritanya agar pelaku jera
-* mendengarkannya, menjaga kerahasiaannya, dan membantunya melapor ke satuan tugas kampus
-- memintanya berdamai demi nama baik kampus
+* mendengarkannya dan membantunya melapor ke satuan tugas kampus
+- memintanya berdamai dengan staf itu demi menjaga nama baik kampus
 - menanyakan cara berpakaiannya
 - menyarankannya cuti kuliah
 > Korban perlu merasa aman dan dipercaya. Satuan tugas kampus menangani laporan dan pemulihannya.
 
 ## skb.dosen | Pengabdian dan mutu
 Mahasiswa bimbingan tidak pernah datang selama dua bulan. Tindakan dosen pembimbing yang paling membantu adalah ….
-* menghubunginya, menanyakan kendala, dan menyepakati target kecil dengan jadwal tetap
+* menanyakan kendalanya dan menyepakati target kecil dengan jadwal tetap
 - mengumumkan namanya di papan pengumuman
 - menulis sebagian skripsinya
-- mengganti pembimbing tanpa memberi tahu
+- mengganti pembimbing tanpa memberi tahu mahasiswa maupun program studinya
 - menunggu sampai masa studinya habis
 > Hambatan skripsi sering berupa rasa takut atau masalah pribadi. Target kecil membuatnya kembali bergerak.

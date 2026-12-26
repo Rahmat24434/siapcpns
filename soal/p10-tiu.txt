@@ -51,8 +51,8 @@ Kesimpulan yang tepat adalah ….
 ## tiu.induktif
 Di tiga kota yang menaikkan tarif parkir di pusat kota, jumlah penumpang bus kota naik dalam tiga bulan. Di dua kota yang tarif parkirnya tetap, jumlah penumpang bus tidak berubah.
 Kesimpulan yang paling didukung adalah ….
-- Semua orang akan meninggalkan kendaraan pribadi.
-- Tarif parkir harus dinaikkan di seluruh Indonesia.
+- Semua orang di kota itu akan meninggalkan kendaraan pribadinya.
+- Tarif parkir harus segera dinaikkan di seluruh kota di Indonesia.
 * Kenaikan tarif parkir kemungkinan mendorong orang beralih ke bus.
 - Bus di kota lain tidak nyaman.
 - Pendapatan kota dari parkir pasti turun.
@@ -61,19 +61,19 @@ Kesimpulan yang paling didukung adalah ….
 ## tiu.induktif
 Setiap Jumat selama dua bulan, kantin kehabisan nasi kuning sebelum pukul delapan. Pada hari lain, nasi kuning selalu tersisa. Pengelola ingin mengurangi sisa makanan.
 Langkah yang paling tepat berdasarkan pola itu adalah ….
-- menyediakan jumlah yang sama setiap hari
+- menyediakan nasi kuning dalam jumlah yang sama banyak setiap hari
 - menghapus nasi kuning dari menu
 - membuka kantin hanya pada Jumat
 * menambah nasi kuning pada Jumat dan menguranginya pada hari lain
-- menaikkan harga nasi kuning setiap hari
+- menaikkan harga nasi kuning setiap hari supaya pembelinya berkurang
 > Permintaan tinggi pada Jumat dan rendah pada hari lain, jadi jumlahnya disesuaikan menurut hari.
 
 ## tiu.induktif
 Seorang peneliti menyimpulkan bahwa minum kopi meningkatkan ketelitian karena pegawai yang minum kopi lebih jarang salah mengisi formulir. Fakta yang paling melemahkan kesimpulan itu adalah ….
 - Sebagian pegawai lebih suka teh.
-- Kopi yang diminum berasal dari daerah setempat.
+- Kopi yang diminum pegawai berasal dari kebun di daerah setempat.
 - Pegawai minum kopi pada pagi hari.
-- Formulir yang diisi terdiri atas dua halaman.
+- Formulir yang diisi pegawai terdiri atas dua halaman bolak-balik.
 * Pegawai yang minum kopi rata-rata sudah bekerja jauh lebih lama.
 > Pengalaman kerja bisa menjadi penyebab sebenarnya dari ketelitian mereka, bukan kopinya.
 

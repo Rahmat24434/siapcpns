@@ -41,7 +41,7 @@ Dalam sidang PPKI, rancangan yang semula menyebut presiden harus “orang Indone
 Pasal 34 UUD 1945 mewajibkan negara mengembangkan sistem jaminan sosial. Program yang paling langsung mewujudkan ketentuan itu adalah ….
 - pertukaran pelajar dengan negara lain
 * jaminan kesehatan nasional yang dikelola BPJS Kesehatan
-- pembangunan jalan tol antarprovinsi
+- pembangunan jalan tol yang menghubungkan beberapa provinsi
 - pemilihan umum yang dibiayai negara
 - pembentukan komponen cadangan
 > Jaminan sosial melindungi warga saat sakit, tua, atau kehilangan pekerjaan. Jaminan kesehatan nasional adalah salah satu bentuknya.
@@ -69,7 +69,7 @@ Warga yang menganut kepercayaan terhadap Tuhan Yang Maha Esa kini dapat mencantu
 * putusan Mahkamah Konstitusi yang menjamin perlakuan setara
 - perubahan kelima UUD 1945
 - hasil pemungutan suara rakyat
-- keputusan pemerintah daerah masing-masing
+- keputusan pemerintah daerah di tempat tinggal masing-masing
 - perjanjian internasional tentang kependudukan
 > Putusan MK Nomor 97/PUU-XIV/2016 menyatakan kata “agama” dalam aturan administrasi kependudukan harus mencakup “kepercayaan”.
 
@@ -77,15 +77,15 @@ Warga yang menganut kepercayaan terhadap Tuhan Yang Maha Esa kini dapat mencantu
 Penyebutan “tanah air” khas Indonesia karena menggambarkan ….
 - pulau tempat ibu kota berada
 - tanah pertanian yang subur
-* daratan dan lautan sebagai satu kesatuan tempat hidup bangsa
-- wilayah yang dibatasi pegunungan
+* daratan dan lautan sebagai satu kesatuan
+- wilayah yang dibatasi pegunungan dan sungai
 - daerah asal setiap suku
 > Bagi bangsa kepulauan, laut bukan pemisah melainkan penghubung. Pandangan ini menjadi dasar wawasan nusantara.
 
 ## twk.nkri
 Pemerintah menetapkan harga BBM yang sama di seluruh Indonesia, termasuk pedalaman Papua. Dari sudut persatuan, kebijakan itu penting karena ….
 - perusahaan memperoleh keuntungan terbesar
-- wilayah pedalaman tidak perlu membangun jalan
+- wilayah pedalaman tidak perlu lagi membangun jalan dan pelabuhan
 * warga di semua wilayah merasakan perlakuan negara yang setara
 - semua warga membeli kendaraan pribadi
 - harga BBM menjadi yang termurah di dunia
@@ -94,17 +94,17 @@ Pemerintah menetapkan harga BBM yang sama di seluruh Indonesia, termasuk pedalam
 ## twk.nkri
 Rencana pemindahan ibu kota ke Kalimantan Timur sering dikaitkan dengan pemerataan. Alasan yang paling sesuai adalah ….
 * mengurangi pemusatan kegiatan ekonomi dan pemerintahan di Pulau Jawa
-- menghapus peran kota Jakarta dalam perekonomian
+- menghapus sepenuhnya peran kota Jakarta dalam perekonomian nasional
 - memisahkan pemerintahan dari rakyat
-- menjadikan Kalimantan sebagai negara bagian
+- menjadikan Kalimantan sebagai negara bagian yang mempunyai pemerintahan sendiri
 - mengurangi jumlah pegawai pemerintah pusat
 > Ibu kota baru diharapkan menjadi pusat pertumbuhan di luar Jawa sehingga pembangunan lebih merata.
 
 ## twk.bhinneka
 Dalam sejarah, para pedagang Gujarat, Arab, Tiongkok, dan Persia singgah di pelabuhan Nusantara dan menikah dengan penduduk setempat. Pengaruh jangka panjangnya adalah ….
-- hilangnya semua kerajaan setempat
+- hilangnya semua kerajaan setempat di wilayah pesisir
 * masyarakat yang majemuk dan terbuka terhadap perbedaan
-- seragamnya bahasa di seluruh Nusantara
+- seragamnya bahasa dan adat istiadat di seluruh Nusantara
 - berhentinya perdagangan rempah
 - terputusnya hubungan antarpulau
 > Pertemuan berbagai bangsa sejak lama membentuk keberagaman yang menjadi ciri masyarakat Indonesia.
@@ -114,7 +114,7 @@ Pada hari raya, seorang pejabat hanya mengunjungi rumah pegawai yang seagama den
 - berhenti mengunjungi siapa pun
 - mengirim hadiah hanya kepada pegawai yang berbeda agama
 - mengunjungi mereka secara diam-diam
-* memberi perhatian yang setara kepada semua pegawai pada hari raya masing-masing
+* memberi perhatian yang setara pada hari raya setiap pegawai
 - meminta pegawai lain datang ke rumahnya
 > Pemimpin di lingkungan yang majemuk menunjukkan perhatian yang adil kepada setiap kelompok.
 
@@ -123,14 +123,14 @@ Seorang pendatang ingin membuka usaha makanan khas daerahnya di pasar tradisiona
 - menolaknya karena bukan warga asli
 - memungut biaya lebih besar darinya
 - memberinya tempat paling belakang
-- meminta pendatang itu mengganti jenis makanannya
+- meminta pendatang itu mengganti jenis makanan yang akan dijualnya
 * memberi tempat sesuai aturan yang berlaku bagi semua pedagang
 > Aturan yang sama untuk semua pedagang mencegah diskriminasi. Ragam makanan juga membuat pasar lebih ramai.
 
 ## twk.nasionalisme
 Pada 14 Februari 1946 bendera Merah Putih dikibarkan di Manado oleh pasukan KNIL asal Minahasa yang berbalik mendukung Republik. Peristiwa itu menunjukkan bahwa ….
 * dukungan terhadap kemerdekaan muncul di berbagai daerah di luar Jawa
-- rakyat Minahasa ingin mendirikan negara sendiri
+- rakyat Minahasa ingin mendirikan negara sendiri yang lepas dari Republik
 - perjuangan kemerdekaan hanya terjadi di Jawa
 - Belanda sudah mengakui kemerdekaan sejak awal
 - Jepang masih berkuasa di Sulawesi Utara
@@ -138,10 +138,10 @@ Pada 14 Februari 1946 bendera Merah Putih dikibarkan di Manado oleh pasukan KNIL
 
 ## twk.nasionalisme
 Volksraad dibentuk pemerintah kolonial pada tahun 1918. Kaum pergerakan memanfaatkannya untuk ….
-- memilih gubernur jenderal
+- memilih gubernur jenderal dari kalangan bumiputra
 * menyuarakan kepentingan rakyat dan mengkritik kebijakan kolonial
 - mengumumkan kemerdekaan
-- mengatur perdagangan dengan Jepang
+- mengatur hubungan dagang Hindia Belanda dengan Jepang dan negara tetangga
 - membentuk tentara nasional
 > Wewenangnya terbatas, tetapi tokoh seperti M.H. Thamrin memakai mimbar itu untuk membela kepentingan rakyat.
 
@@ -151,24 +151,24 @@ Seorang pembuat gim memasukkan cerita rakyat Nusantara ke dalam gimnya, dan gim 
 - mengganti pelajaran sejarah di sekolah
 - mengubah cerita rakyat menjadi milik asing
 * mengenalkan budaya Indonesia lewat cara yang sesuai zaman
-- memaksa pemain asing belajar bahasa Indonesia
+- memaksa pemain asing belajar bahasa dan sejarah Indonesia
 > Cinta tanah air berkembang sesuai zaman. Budaya hidup terus bila hadir di ruang yang dekat dengan generasi muda.
 
 ## twk.nasionalisme
 Konferensi Tingkat Tinggi pertama Gerakan Non-Blok diadakan tahun 1961 di Beograd. Sikap dasar gerakan itu adalah ….
-- menutup hubungan dengan semua negara maju
+- menutup hubungan dagang dan politik dengan semua negara maju
 - menyerahkan urusan dunia kepada PBB saja
 * tidak memihak blok mana pun dan aktif mendorong perdamaian dunia
-- membentuk pasukan gabungan untuk berperang
+- membentuk pasukan gabungan untuk berperang melawan salah satu blok
 - mendukung blok yang paling kuat
 > Sikap itu sejalan dengan politik luar negeri Indonesia yang bebas aktif.
 
 ## twk.integritas
 Anda mendapat tugas mengawasi proyek, dan kontraktornya ternyata teman sekolah Anda. Mutu pekerjaannya di bawah ketentuan. Tindakan yang tepat adalah ….
 - memberitahunya cara menutupi kekurangan
-* mencatat kekurangannya sesuai pemeriksaan dan melaporkan hubungan pertemanan itu
+* mencatat kekurangannya sesuai pemeriksaan dan melaporkan pertemanan itu
 - meminta rekan lain menandatangani berita acara
-- menerima pekerjaannya karena percaya kepadanya
+- menerima pekerjaannya karena percaya bahwa ia akan memperbaikinya sendiri nanti
 - memberinya waktu tanpa mencatat apa pun
 > Mutu pekerjaan umum menyangkut keselamatan orang banyak. Hubungan pribadi diungkapkan, dan pemeriksaan tetap apa adanya.
 
@@ -178,7 +178,7 @@ Sebuah kantor memasang tulisan “zona bebas korupsi”, tetapi pungutan kecil m
 * teladan pimpinan dan sanksi yang konsisten
 - warna seragam petugas loket
 - luas ruang tunggu
-- jumlah penghargaan yang diterima
+- jumlah penghargaan yang pernah diterima kantor
 > Integritas dibangun dari keteladanan dan aturan yang ditegakkan, bukan dari slogan.
 
 ## twk.integritas
@@ -203,9 +203,9 @@ Dana kegiatan sosial tersisa Rp2 juta setelah semua kebutuhan terpenuhi. Panitia
 Pada masa damai, negara tetap menyelenggarakan latihan bersama antara TNI, pemerintah daerah, dan warga menghadapi bencana. Tujuan utamanya adalah ….
 * membangun kesiapan dan kerja sama sebelum keadaan darurat terjadi
 - mengisi waktu luang prajurit
-- mengganti tugas petugas pemadam kebakaran
+- mengganti tugas petugas pemadam kebakaran dengan tenaga prajurit
 - menunjukkan kekuatan kepada negara lain
-- memilih warga yang akan menjadi tentara
+- memilih warga yang akan diwajibkan menjadi tentara pada masa perang
 > Kesiapan yang dilatih bersama membuat penanganan keadaan darurat lebih cepat dan terarah.
 
 ## twk.belanegara
@@ -222,7 +222,7 @@ Peran warga dalam menghadapi pandemi, seperti mengantar makanan untuk tetangga y
 - kepatuhan karena takut dihukum
 * rela berkorban dan peduli terhadap keselamatan bersama
 - keinginan mendapat penghargaan
-- kemampuan memakai peralatan tempur
+- kemampuan memakai peralatan tempur dalam keadaan darurat
 - persaingan antarwarga
 > Kepedulian yang nyata dalam krisis merupakan pengabdian kepada bangsa.
 
@@ -246,9 +246,9 @@ Penulisan kutipan langsung yang sesuai kaidah ejaan adalah ….
 
 ## twk.bahasa
 Kata bercetak miring yang diperlukan dalam naskah dinas adalah untuk ….
-- semua angka dalam laporan
+- semua angka dan tanggal yang ada dalam laporan
 - nama lembaga pemerintah
-* kata atau ungkapan asing dan judul buku atau majalah yang dikutip
+* ungkapan asing dan judul buku yang dikutip
 - semua nama orang
 - setiap kalimat penting
 > Huruf miring dipakai untuk judul buku, majalah, atau surat kabar, menegaskan kata, dan menulis kata dalam bahasa asing atau daerah.

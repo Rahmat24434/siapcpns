@@ -53,17 +53,17 @@ Penjelasan yang paling masuk akal adalah ….
 * Cuaca panas membuat orang membeli es krim dan juga lebih banyak berenang.
 - Pantai sebaiknya melarang penjualan es krim.
 - Kedua angka itu sama setiap bulan.
-- Orang yang tenggelam biasanya penjual es krim.
-- Makan es krim menyebabkan orang tenggelam.
+- Orang yang tenggelam biasanya penjual es krim yang bekerja di tepi pantai.
+- Makan es krim di pantai menyebabkan orang mudah tenggelam ketika berenang.
 > Dua hal yang naik bersamaan belum tentu saling menyebabkan. Di sini ada penyebab ketiga, yaitu cuaca panas.
 
 ## tiu.induktif
 Seorang pengusaha memasang iklan radio pada bulan Desember. Penjualannya naik 30 persen dibanding November. Ia menyimpulkan iklannya berhasil.
 Pernyataan yang paling melemahkan kesimpulan itu adalah ….
-- Biaya iklan radio lebih murah daripada iklan televisi.
+- Biaya iklan radio jauh lebih murah daripada biaya iklan televisi di kota itu.
 * Penjualannya selalu naik sekitar 30 persen setiap Desember, juga tanpa iklan.
 - Pesaingnya juga memasang iklan radio.
-- Banyak pelanggan menyukai suara penyiarnya.
+- Banyak pelanggan mengaku menyukai suara penyiar yang membacakan iklannya itu.
 - Iklan itu disiarkan tiga kali sehari.
 > Bila kenaikan yang sama terjadi tanpa iklan, iklan tidak bisa dianggap sebagai penyebabnya.
 

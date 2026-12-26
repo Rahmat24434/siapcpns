@@ -50,8 +50,8 @@ Kesimpulan yang tepat adalah ….
 Tiga kelurahan yang memasang lampu jalan tenaga surya mencatat laporan pencurian turun 20 sampai 30 persen dalam enam bulan. Dua kelurahan tetangga yang belum memasang lampu mencatat jumlah laporan yang tetap.
 Kesimpulan yang paling didukung data tersebut adalah ….
 * Lampu jalan kemungkinan ikut menurunkan pencurian di tiga kelurahan itu.
-- Pencurian akan hilang bila semua jalan dipasangi lampu.
-- Dua kelurahan lainnya tidak peduli pada keamanan.
+- Pencurian akan hilang sama sekali bila semua jalan di kota itu dipasangi lampu.
+- Dua kelurahan lainnya tidak peduli pada keamanan karena belum memasang lampu.
 - Lampu tenaga surya lebih terang daripada lampu biasa.
 - Pencurian hanya terjadi di jalan yang gelap.
 > Data membandingkan kelurahan dengan dan tanpa lampu, jadi hubungan yang mungkin adalah lampu ikut menurunkan pencurian. Pilihan lain melebih-lebihkan atau membahas hal yang tidak ada di data.
@@ -61,19 +61,19 @@ Selama enam tahun terakhir, permohonan paspor di sebuah kantor selalu naik tajam
 Tindakan yang paling masuk akal berdasarkan pola itu adalah ….
 * menambah petugas dan kuota layanan menjelang Mei tahun depan
 - menutup layanan pada bulan Mei dan Juni
-- membagi kuota sama rata sepanjang tahun
+- membagi kuota layanan sama rata sepanjang tahun untuk semua bulan
 - memindahkan libur sekolah ke bulan lain
-- menghapus layanan pada bulan yang sepi
+- menghapus layanan pada bulan yang permohonannya paling sepi
 > Pola yang berulang enam tahun menjadi dasar perkiraan bahwa kenaikan akan terjadi lagi, sehingga kapasitas perlu disiapkan lebih awal.
 
 ## tiu.induktif
 Dari lima puskesmas yang memakai antrean daring, empat puskesmas menerima keluhan waktu tunggu lebih sedikit. Satu puskesmas tidak berubah, dan jaringan internetnya sering terputus.
 Kesimpulan yang paling tepat adalah ….
-* Antrean daring cenderung mengurangi keluhan waktu tunggu bila jaringannya lancar.
-- Antrean daring selalu mengurangi keluhan di semua puskesmas.
+* Antrean daring cenderung mengurangi keluhan bila jaringannya lancar.
+- Antrean daring selalu mengurangi keluhan waktu tunggu di semua puskesmas.
 - Jaringan internet adalah satu-satunya penyebab keluhan.
 - Puskesmas kelima tidak membutuhkan antrean daring.
-- Keluhan waktu tunggu tidak berkaitan dengan antrean.
+- Keluhan tentang waktu tunggu sama sekali tidak berkaitan dengan cara antrean.
 > Empat dari lima kasus mendukung manfaatnya, dan satu kasus yang berbeda punya penjelasan khusus. Kesimpulan yang tepat memuat kecenderungan beserta syaratnya.
 
 ## tiu.analitis

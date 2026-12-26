@@ -49,8 +49,8 @@ Indonesia secara tetap mendukung kemerdekaan bangsa yang masih dijajah. Bagian P
 ## twk.uud
 Data pribadi pelanggan sebuah toko daring disebarkan tanpa izin. Hak pelanggan yang dilanggar dijamin UUD 1945 dalam ketentuan tentang ….
 * perlindungan diri pribadi, keluarga, kehormatan, martabat, dan harta benda
-- hak memperoleh pendidikan dan manfaat ilmu pengetahuan
-- kebebasan berserikat, berkumpul, dan mengeluarkan pendapat
+- hak memperoleh pendidikan dan manfaat ilmu pengetahuan serta teknologi
+- kebebasan berserikat, berkumpul, dan mengeluarkan pendapat secara lisan dan tulisan
 - kesempatan yang sama dalam pemerintahan
 - hak atas jaminan sosial
 > Pasal 28G ayat (1) menjamin perlindungan diri pribadi. Ketentuan itu menjadi salah satu landasan perlindungan data pribadi.
@@ -120,7 +120,7 @@ Seseorang menganggap semua orang dari satu daerah berwatak keras, padahal ia bel
 
 ## twk.bhinneka
 Pemilik rumah kos menolak calon penyewa semata-mata karena asal sukunya. Selain bertentangan dengan semboyan negara, tindakan itu dilarang oleh undang-undang tentang ….
-- pelayanan publik
+- pemberantasan tindak pidana perdagangan orang
 - perlindungan konsumen
 - sistem pendidikan nasional
 * penghapusan diskriminasi ras dan etnis
@@ -131,7 +131,7 @@ Pemilik rumah kos menolak calon penyewa semata-mata karena asal sukunya. Selain 
 Pada tahun 1930 Soekarno menyampaikan pembelaan berjudul Indonesia Menggugat di pengadilan kolonial Bandung. Pembelaan itu berpengaruh besar karena ….
 - mengumumkan berdirinya negara Indonesia
 - menghasilkan perjanjian damai antara PNI dan Belanda
-- membuat pemerintah kolonial segera meninggalkan Indonesia
+- membuat pemerintah kolonial segera meninggalkan Indonesia pada tahun berikutnya
 * mengubah ruang sidang menjadi mimbar yang membongkar kejahatan penjajahan
 - meminta Jepang membantu perjuangan kemerdekaan
 > Soekarno memakai sidang itu untuk menjelaskan penderitaan rakyat dan tuntutan kemerdekaan, sehingga gaungnya sampai ke luar negeri.
@@ -193,7 +193,7 @@ Seorang pegawai rutin mempelajari aturan baru dan membagikan ringkasannya agar r
 ## twk.integritas
 Ayah Anda yang tidak tahu aturan kantor menitipkan berkas saudaranya agar “dibantu lewat jalur dalam”. Sikap Anda adalah ….
 - meminta imbalan agar terlihat resmi
-- mendahulukannya karena yang meminta orang tua sendiri
+- mendahulukannya karena yang meminta adalah orang tua sendiri, bukan orang lain
 * menjelaskan dengan santun bahwa berkasnya harus melalui prosedur yang sama
 - meminta rekan lain mengurusnya supaya tidak terlihat
 - menerimanya lalu membiarkannya tidak diproses
@@ -222,7 +222,7 @@ Kabar bohong yang disebar terus-menerus membuat warga di dua kabupaten saling me
 - alam, karena terjadi di luar kendali manusia
 - militer, karena melibatkan dua wilayah
 - ekonomi, karena mengurangi pendapatan daerah
-- militer, karena harus dihadapi dengan senjata
+- militer, karena harus dihadapi dengan senjata dan pengerahan pasukan
 * nonmiliter, karena merusak persatuan tanpa kekuatan bersenjata
 > Ancaman nonmiliter menyasar ideologi, politik, sosial budaya, atau keselamatan umum. Penangkalnya antara lain literasi dan pendekatan sosial.
 
@@ -232,7 +232,7 @@ Di sebuah kampung, warga bergiliran meronda dan mencatat tamu yang menginap. Man
 - warga memperoleh penghasilan tambahan
 * kewaspadaan dini warga mencegah gangguan sebelum membesar
 - tugas polisi di kampung itu dihapuskan
-- warga dapat menahan siapa pun yang dicurigai
+- warga dapat menahan siapa pun yang dicurigai di kampung itu
 > Keamanan lingkungan adalah pertahanan paling dekat. Penindakan tetap menjadi wewenang aparat, warga membantu dengan melapor.
 
 ## twk.bahasa

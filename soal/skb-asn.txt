@@ -121,8 +121,8 @@ Warga menilai laporannya tentang penundaan layanan tidak ditanggapi instansi. Le
 Survei Kepuasan Masyarakat menurut PermenPANRB Nomor 14 Tahun 2017 menilai sembilan unsur. Yang termasuk unsur tersebut adalah ….
 - jumlah pelanggaran disiplin
 - tingkat pendidikan pimpinan
-- luas kantor dan jumlah kendaraan
-- usia pegawai dan masa kerja
+- luas kantor dan jumlah kendaraan operasional
+- usia pegawai dan masa kerja pimpinannya
 * waktu penyelesaian dan perilaku pelaksana
 > Unsurnya: persyaratan, prosedur, waktu penyelesaian, biaya, produk, kompetensi pelaksana, perilaku pelaksana, penanganan pengaduan, serta sarana dan prasarana.
 
@@ -175,7 +175,7 @@ Yang termasuk asas umum pemerintahan yang baik (AUPB) menurut UU Nomor 30 Tahun 
 Warga merasa dirugikan oleh keputusan kepala dinas dan menempuh upaya administratif. Langkah pertama yang dapat ia lakukan adalah mengajukan ….
 * keberatan kepada pejabat yang menerbitkan keputusan
 - kasasi kepada Mahkamah Agung
-- uji materi kepada Mahkamah Konstitusi
+- uji materi undang-undang kepada Mahkamah Konstitusi
 - laporan pidana kepada polisi
 - grasi kepada presiden
 > Upaya administratif dimulai dengan keberatan, lalu banding administratif kepada atasan pejabat. Sesudah itu warga dapat menggugat ke pengadilan tata usaha negara.
@@ -239,7 +239,7 @@ Asas pengelolaan keuangan negara yang mengharuskan setiap penggunaan anggaran da
 - kesatuan
 * akuntabilitas berorientasi pada hasil
 - universalitas anggaran
-- kerahasiaan
+- keterbukaan dalam pengelolaan keuangan negara
 - tahunan
 > UU Nomor 17 Tahun 2003 menambahkan asas akuntabilitas berorientasi hasil, profesionalitas, proporsionalitas, keterbukaan, dan pemeriksaan oleh badan yang bebas.
 
@@ -299,9 +299,9 @@ Hasil langsung kegiatan pelatihan, misalnya “60 pegawai terlatih”, dalam ker
 
 ## skb.asn | Perencanaan dan pengawasan
 Unit yang menjalankan pengawasan intern di kementerian dan lembaga adalah ….
-- pusat pendidikan dan pelatihan
+- pusat pendidikan dan pelatihan kepegawaian
 * inspektorat jenderal atau inspektorat utama
-- sekretariat jenderal
+- sekretariat jenderal atau sekretariat utama
 - badan pemeriksa keuangan
 - biro hubungan masyarakat
 > BPK adalah pemeriksa ekstern. Pengawasan intern dilakukan aparat pengawasan intern pemerintah, seperti inspektorat dan BPKP.
@@ -335,9 +335,9 @@ Lembaga yang menyelenggarakan manajemen ASN secara nasional, seperti pengelolaan
 
 ## skb.asn | Aparatur sipil negara
 Pengisian jabatan pimpinan tinggi dilakukan secara terbuka dan kompetitif terutama untuk ….
-- memberi giliran kepada setiap daerah
+- memberi giliran kepada pejabat dari setiap daerah
 - mengurangi jumlah jabatan
-- memenuhi permintaan partai politik
+- memenuhi permintaan partai politik pemenang pemilu
 * memperoleh pejabat berdasarkan kompetensi dan kinerja
 - mempercepat pensiun pejabat lama
 > Seleksi terbuka adalah penerapan sistem merit, termasuk lewat manajemen talenta.
@@ -372,10 +372,10 @@ PNS yang sudah bekerja paling sedikit satu tahun terus-menerus berhak atas cuti 
 ## skb.asn | Disiplin dan kinerja
 Atasan dan bawahan berdialog secara berkala tentang kemajuan pekerjaan dan cara memperbaikinya. Kegiatan ini termasuk tahap ….
 - pengadaan pegawai
-- pemberian sanksi
+- perencanaan kinerja tahunan
 * pemantauan dan pembinaan kinerja
 - mutasi
-- pensiun
+- tindak lanjut penilaian kinerja
 > Umpan balik berkelanjutan membuat perbaikan dilakukan sebelum penilaian akhir tahun.
 
 ## skb.asn | Pelayanan publik
@@ -389,9 +389,9 @@ Undang-undang yang menjadi dasar pelayanan publik di Indonesia adalah ….
 
 ## skb.asn | Pelayanan publik
 Komponen standar pelayanan yang harus diketahui pemohon antara lain ….
-- jumlah surat masuk setiap hari
+- jumlah surat masuk dan keluar setiap hari kerja
 - daftar rekanan kantor
-- nama semua pegawai dan gajinya
+- nama semua pegawai, pangkat, dan besar gajinya
 * persyaratan, prosedur, jangka waktu, dan biaya
 - riwayat jabatan kepala kantor
 > Standar yang terbuka memberi kepastian dan menutup peluang pungutan liar.
@@ -507,10 +507,10 @@ Arsip yang tidak dapat digantikan bila hilang dan menentukan kelangsungan organi
 ## skb.asn | Arsip dan surat dinas
 Dalam surat dinas, bagian “Tembusan” dipakai untuk ….
 - menyebutkan sifat surat
-* memberi tahu pihak lain yang perlu mengetahui isi surat
+* memberi tahu pihak lain yang perlu mengetahui isinya
 - mencantumkan lampiran
 - menuliskan nomor agenda
-- menuliskan alamat pengirim
+- menuliskan alamat lengkap instansi pengirim surat
 > Tembusan hanya dicantumkan bila memang ada pihak lain yang berkepentingan.
 
 ## skb.asn | Perencanaan dan pengawasan
@@ -534,7 +534,7 @@ Rencana Pembangunan Jangka Menengah Nasional berlaku selama ….
 ## skb.asn | Perencanaan dan pengawasan
 Diagram tulang ikan (fishbone) dipakai dalam rapat evaluasi untuk ….
 - menyusun jadwal kerja
-- menggambar struktur organisasi
+- menggambar struktur organisasi dan jabatannya
 - menghitung gaji pegawai
 - menampilkan peta wilayah
 * mencari berbagai penyebab sebuah masalah

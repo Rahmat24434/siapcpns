@@ -66,9 +66,9 @@ Undang-undang yang secara khusus mengatur pencegahan dan pemberantasan perusakan
 ## skb.polhut | Hukum kehutanan
 Warga yang turun-temurun tinggal di sekitar hutan menebang satu pohon untuk memperbaiki rumahnya sendiri. Dalam pengertian UU Nomor 18 Tahun 2013, perbuatan itu ….
 - selalu dipidana dengan hukuman terberat
-- termasuk kejahatan terorganisasi karena menebang tanpa izin
+- termasuk kejahatan terorganisasi karena menebang tanpa izin pejabat
 - dianggap sah tanpa pembinaan apa pun
-* tidak termasuk kelompok terorganisasi karena untuk keperluan sendiri dan tidak komersial
+* tidak termasuk kelompok terorganisasi karena untuk keperluan sendiri
 - termasuk kejahatan korporasi
 > Pengertian terorganisasi tidak mencakup masyarakat di dalam atau sekitar hutan yang berladang tradisional atau menebang untuk keperluan sendiri. Petugas tetap melakukan pembinaan.
 
@@ -86,7 +86,7 @@ Polisi Kehutanan menjalankan wewenang kepolisian khusus. Artinya, wewenang itu �
 - hanya berlaku saat ada bencana
 - dijalankan tanpa dasar undang-undang
 - berlaku untuk semua jenis kejahatan
-- sama luasnya dengan wewenang Polri
+- sama luasnya dengan wewenang Polri di seluruh wilayah
 * terbatas pada bidang kehutanan dan wilayah tugasnya
 > Wewenang kepolisian khusus diberikan undang-undang kepada pejabat tertentu untuk bidang teknisnya, dalam hal ini perlindungan hutan.
 
@@ -95,17 +95,17 @@ Wewenang Polisi Kehutanan menurut Pasal 51 UU Nomor 41 Tahun 1999 antara lain �
 * memeriksa dokumen yang berkaitan dengan pengangkutan hasil hutan
 - menuntut terdakwa di pengadilan
 - mengubah batas kawasan hutan
-- menjatuhkan hukuman kepada pelanggar
+- menjatuhkan hukuman kepada pelanggar tanpa menunggu pengadilan
 - menerbitkan izin usaha pertambangan
 > Wewenang lainnya: patroli, menerima laporan tindak pidana, mencari keterangan dan barang bukti, menangkap tersangka yang tertangkap tangan untuk diserahkan, serta membuat laporan.
 
 ## skb.polhut | Tugas dan wewenang Polhut
 Saat patroli, Anda memergoki orang yang sedang menebang pohon di hutan lindung. Tindakan yang sesuai wewenang Polisi Kehutanan adalah ….
-- menahan pelaku di pos selama proses sidang
+- menahan pelaku di pos selama proses sidang sampai putusannya dibacakan
 - memutuskan besarnya denda di tempat
 - membiarkannya sampai ada surat perintah
 - menyita rumah pelaku sebagai jaminan
-* menangkap pelaku, mengamankan barang bukti, dan menyerahkannya kepada penyidik
+* menangkap pelaku dan menyerahkannya beserta barang bukti kepada penyidik
 > Dalam keadaan tertangkap tangan, Polhut wajib menangkap tersangka untuk diserahkan kepada yang berwenang. Penahanan dan hukuman bukan wewenangnya.
 
 ## skb.polhut | Tugas dan wewenang Polhut
@@ -114,15 +114,15 @@ Penyidikan tindak pidana kehutanan dilakukan oleh penyidik Polri dan ….
 - penyuluh pertanian
 - anggota DPRD
 - kepala desa setempat
-- petugas pemadam kebakaran
+- petugas pemadam kebakaran hutan dan lahan daerah
 > PPNS kehutanan memiliki wewenang khusus penyidikan di bidang kehutanan dan berkoordinasi dengan penyidik Polri.
 
 ## skb.polhut | Tugas dan wewenang Polhut
 Menurut PP Nomor 45 Tahun 2004, perlindungan hutan bertujuan menjaga hutan, kawasan hutan, dan lingkungannya agar ….
 - dikelola oleh negara lain
-* fungsi lindung, konservasi, dan produksi tercapai secara optimal dan lestari
+* fungsi lindung, konservasi, dan produksinya tercapai secara lestari
 - berubah menjadi permukiman teratur
-- seluruhnya tertutup bagi masyarakat
+- seluruh kawasannya tertutup bagi masyarakat yang tinggal di sekitarnya
 - hasil kayunya habis dimanfaatkan
 > Perlindungan hutan menjaga ketiga fungsi sekaligus, bukan sekadar melarang orang masuk.
 
@@ -141,7 +141,7 @@ Pendekatan yang paling didahulukan saat menghadapi warga sekitar hutan yang meng
 - penangkapan massal
 * pembinaan dan penyuluhan tentang aturan pemanfaatan
 - pembakaran kayu di depan warga
-- pengenaan denda tanpa kuitansi
+- pengenaan denda di tempat tanpa kuitansi dan catatan
 > Pencegahan lewat pembinaan (preemtif dan preventif) didahulukan. Tindakan represif ditujukan kepada pelanggaran yang nyata dan merusak.
 
 ## skb.polhut | Konservasi
@@ -209,9 +209,9 @@ Perdagangan internasional satwa dan tumbuhan yang terancam punah dikendalikan me
 
 ## skb.polhut | Konservasi
 Warga menyerahkan seekor kukang yang dipeliharanya sejak kecil. Langkah pertama petugas yang tepat adalah ….
-- langsung melepaskannya ke hutan terdekat
+- langsung melepaskannya ke hutan terdekat supaya tidak kembali dipelihara
 - memeliharanya di kantor sebagai hiburan
-* menerima, mencatat kronologi, dan membawanya untuk pemeriksaan kesehatan sebelum dilepasliarkan
+* menerimanya, mencatat riwayatnya, dan membawanya untuk diperiksa
 - menjualnya kepada kebun binatang
 - menghukum warga itu di tempat
 > Satwa yang lama dipelihara perlu diperiksa dan direhabilitasi. Pelepasan tanpa persiapan bisa membunuhnya atau menularkan penyakit.
@@ -219,10 +219,10 @@ Warga menyerahkan seekor kukang yang dipeliharanya sejak kecil. Langkah pertama 
 ## skb.polhut | Konservasi
 Harimau terlihat di dekat permukiman dan warga ingin memburunya. Tindakan Polisi Kehutanan yang paling tepat adalah ….
 - memasang racun di sekitar kampung
-* menenangkan warga, mengamankan lokasi, dan meminta tim penanganan konflik satwa
+* menenangkan warga dan meminta tim penanganan konflik satwa
 - mengumumkan hadiah bagi penangkapnya
 - mengizinkan warga menembaknya
-- meninggalkan lokasi karena berbahaya
+- meninggalkan lokasi karena berbahaya dan bukan tugas patroli
 > Harimau adalah satwa dilindungi. Penanganan konflik mengutamakan keselamatan manusia sekaligus satwanya dengan tim yang terlatih.
 
 ## skb.polhut | Konservasi
@@ -231,7 +231,7 @@ Kegiatan yang dilarang di dalam zona inti taman nasional adalah ….
 - penelitian dengan izin
 * mengubah keutuhan ekosistemnya, misalnya membuka lahan
 - pengamanan kawasan
-- pendataan keanekaragaman hayati
+- pendataan keanekaragaman hayati oleh peneliti berizin
 > Zona inti dijaga tetap alami. Kegiatan di dalamnya terbatas pada penelitian, pemantauan, dan perlindungan.
 
 ## skb.polhut | Patroli dan penjagaan
@@ -239,7 +239,7 @@ Tujuan utama patroli rutin di kawasan hutan adalah ….
 - memungut iuran dari warga
 * mencegah dan menemukan gangguan sedini mungkin
 - menghitung harga kayu
-- mengganti pal batas setiap hari
+- mengganti pal batas kawasan setiap hari kerja
 - mencari jalur wisata baru
 > Kehadiran petugas mencegah pelanggaran, dan temuan dini membuat kerusakan bisa dibatasi.
 
@@ -254,8 +254,8 @@ Sebelum patroli, ketua regu menjelaskan rute, pembagian tugas, isyarat, dan titi
 
 ## skb.polhut | Patroli dan penjagaan
 Aplikasi yang banyak dipakai untuk mencatat jalur dan temuan patroli kawasan konservasi adalah SMART. Keunggulan utamanya adalah ….
-* data temuan terekam bersama lokasinya sehingga patroli berikutnya bisa diarahkan
-- bisa menggantikan seluruh petugas di lapangan
+* temuan terekam bersama lokasinya sehingga patroli berikutnya bisa diarahkan
+- bisa menggantikan seluruh petugas di lapangan sehingga biayanya lebih hemat
 - tidak memerlukan pelatihan apa pun
 - dapat menindak pelanggar secara otomatis
 - hanya dipakai untuk membuat laporan keuangan
@@ -310,7 +310,7 @@ Garis kontur yang digambar sangat rapat menunjukkan medan yang ….
 Regu patroli menemukan jerat satwa. Tindakan yang tepat adalah ….
 - membiarkannya sebagai umpan
 * mencatat lokasi dan memotretnya, lalu melepas serta mengamankan jerat itu
-- membawa pulang satwa yang tertangkap
+- membawa pulang satwa yang tertangkap dan membiarkan jeratnya tetap terpasang
 - memindahkannya ke jalur lain
 - merusaknya tanpa mencatat apa pun
 > Catatan lokasi berguna untuk pola perburuan dan barang bukti. Jerat dilepas supaya tidak mencelakai satwa.
@@ -329,14 +329,14 @@ Truk bermuatan kayu dihentikan di pos. Dokumen angkutannya tidak sesuai jumlah k
 - mengganti angka pada dokumennya
 - menurunkan kelebihan kayu di pinggir jalan
 - meminta sopir kembali besok
-* mengamankan truk dan muatannya, mencatat keterangan sopir, dan melaporkan kepada atasan serta penyidik
-- mengizinkannya jalan setelah membayar denda di tempat
+* mengamankan truk dan muatannya, lalu melaporkannya kepada penyidik
+- mengizinkannya jalan setelah membayar denda di tempat kepada regu
 > Ketidaksesuaian dokumen adalah petunjuk pelanggaran. Muatan diamankan sebagai barang bukti untuk diproses.
 
 ## skb.polhut | Penegakan hukum
 Ketika tiba di tempat kejadian perkara pembalakan, hal pertama yang harus dilakukan adalah ….
 - mengundang warga melihat dari dekat
-- memindahkan semua kayu ke pos
+- memindahkan semua kayu ke pos supaya tidak dicuri
 - membersihkan bekas roda kendaraan
 - menebang pohon yang tersisa
 * mengamankan lokasi agar keadaannya tidak berubah
@@ -347,14 +347,14 @@ Seorang terduga pelaku ditangkap. Petugas tetap memperlakukannya dengan baik sam
 - legalitas
 * praduga tidak bersalah
 - kedaluwarsa
-- keterbukaan
+- keterbukaan informasi
 - retroaktif
 > Seseorang dianggap tidak bersalah sampai pengadilan memutuskan sebaliknya.
 
 ## skb.polhut | Penegakan hukum
 Penggunaan kekuatan oleh petugas harus memenuhi asas proporsionalitas. Contohnya adalah ….
 * memilih tindakan yang seimbang dengan ancaman yang dihadapi
-- memakai senjata api untuk setiap pelanggaran
+- memakai senjata api untuk setiap pelanggaran di kawasan hutan
 - memukul tersangka yang sudah menyerah
 - merusak kendaraan pelanggar
 - mengejar pelanggar sampai kelelahan
@@ -383,7 +383,7 @@ Informasi dari warga tentang rencana pembalakan harus dirahasiakan sumbernya. Al
 - menutupi kesalahan petugas
 - mengurangi jumlah laporan
 - menghindari pekerjaan tambahan
-- mempercepat kenaikan pangkat petugas
+- mempercepat kenaikan pangkat petugas yang menerima laporan itu
 * melindungi keselamatan pelapor dan menjaga kepercayaan masyarakat
 > Pelapor yang terlindungi membuat warga berani memberi informasi lagi.
 
@@ -410,7 +410,7 @@ Titik panas (hotspot) dari satelit perlu diperiksa ke lapangan karena titik pana
 - tidak memiliki koordinat
 - selalu berarti kebakaran besar
 * menandakan suhu tinggi dan belum tentu kebakaran
-- menunjukkan jumlah pohon yang terbakar
+- menunjukkan jumlah pohon yang terbakar di lokasi itu
 - hanya muncul pada malam hari
 > Atap seng atau tanah terbuka yang panas pun dapat terbaca. Pemeriksaan lapangan memastikan keadaan sebenarnya.
 
@@ -435,7 +435,7 @@ Arah yang paling berbahaya bagi petugas saat memadamkan kebakaran di lereng adal
 ## skb.polhut | Pemberdayaan masyarakat
 Program perhutanan sosial memberi akses legal kepada masyarakat untuk mengelola hutan. Skemanya antara lain ….
 * hutan desa, hutan kemasyarakatan, dan hutan tanaman rakyat
-- hutan negara, hutan primer, dan hutan sekunder
+- hutan negara, hutan primer, hutan sekunder, dan hutan alam
 - hutan mangrove, hutan rawa, dan hutan kerangas
 - hak guna usaha, hak pakai, dan hak sewa
 - hutan kota, kebun raya, dan taman bunga
@@ -461,7 +461,7 @@ Kelompok warga yang dibina untuk membantu pengamanan hutan secara sukarela diken
 
 ## skb.polhut | Pemberdayaan masyarakat
 Terjadi sengketa batas antara warga dan kawasan hutan. Langkah awal yang paling tepat adalah ….
-- memindahkan pal batas sesuai permintaan warga
+- memindahkan pal batas sesuai permintaan warga supaya cepat selesai
 - menangkap semua warga yang hadir
 - mengabaikan pengaduan warga
 - merobohkan rumah warga saat itu juga
@@ -472,7 +472,7 @@ Terjadi sengketa batas antara warga dan kawasan hutan. Langkah awal yang paling 
 Tes lari 12 menit terutama mengukur ….
 - kekuatan lengan
 - kelincahan
-- kelenturan tubuh
+- kelenturan sendi dan otot
 * daya tahan jantung dan paru
 - keseimbangan
 > Jarak yang ditempuh dalam 12 menit menggambarkan daya tahan kardiovaskular. Angka kelulusan mengikuti ketentuan panitia.
@@ -490,14 +490,14 @@ Lari bolak-balik (shuttle run) dalam tes kesamaptaan terutama mengukur ….
 Latihan yang paling aman bagi pemula yang mempersiapkan tes lari dua bulan lagi adalah ….
 - berlari dengan perut kosong tanpa minum
 - menahan sakit saat cedera
-- berlari sejauh mungkin setiap hari tanpa jeda
+- berlari sejauh mungkin setiap hari tanpa jeda sampai hari tes
 - berlatih hanya sehari sebelum tes
 * menambah jarak sedikit demi sedikit dengan hari istirahat
 > Beban yang naik bertahap memberi waktu tubuh menyesuaikan diri. Periksakan diri ke dokter bila memiliki keluhan jantung atau sendi.
 
 ## skb.polhut | Pertolongan pertama
 Rekan patroli tidak sadar dan tidak bernapas normal. Setelah meminta bantuan, tindakan berikutnya adalah ….
-- menggendongnya sambil berlari
+- menggendongnya sambil berlari menuju pos yang paling dekat
 * melakukan kompresi dada dengan tempo 100–120 kali per menit
 - menyiramnya dengan air dingin
 - memberinya minum
@@ -506,9 +506,9 @@ Rekan patroli tidak sadar dan tidak bernapas normal. Setelah meminta bantuan, ti
 
 ## skb.polhut | Pertolongan pertama
 Seorang petugas digigit ular di kaki. Pertolongan pertama yang dianjurkan adalah ….
-- memintanya berjalan cepat supaya bisa keluar
+- memintanya berjalan cepat keluar hutan supaya racunnya ikut keluar bersama keringat
 - mengikat kaki sekencang-kencangnya
-* menenangkannya, menjaga kaki tidak bergerak, dan segera membawanya ke fasilitas kesehatan
+* menjaga kakinya tidak bergerak dan segera membawanya ke fasilitas kesehatan
 - mengisap bisanya dengan mulut
 - menyayat luka gigitan
 > Gerakan mempercepat penyebaran bisa. Mengisap, menyayat, dan ikatan ketat justru menambah kerusakan.
@@ -528,7 +528,7 @@ Hutan produksi terdiri atas hutan produksi terbatas, hutan produksi tetap, dan �
 - hutan produksi rakyat
 - hutan produksi suaka
 - hutan produksi lindung
-- hutan produksi adat
+- hutan produksi milik masyarakat adat
 > Hutan produksi yang dapat dikonversi dicadangkan bagi pembangunan di luar kegiatan kehutanan.
 
 ## skb.polhut | Hukum kehutanan
@@ -544,14 +544,14 @@ Perizinan untuk memanfaatkan hutan lindung dan hutan produksi menurut PP Nomor 2
 Truk membawa kayu dari kawasan hutan. Dokumen yang membuktikan kayu itu sah adalah ….
 - surat izin mengemudi
 - surat keterangan domisili
-- surat tanda nomor kendaraan
+- surat tanda nomor kendaraan bermotor
 - buku uji kendaraan
 * surat keterangan sahnya hasil hutan
 > SKSHH memuat asal, jenis, jumlah, dan tujuan hasil hutan. Isinya harus cocok dengan muatan di lapangan.
 
 ## skb.polhut | Hukum kehutanan
 Sistem Verifikasi Legalitas dan Kelestarian (SVLK) dipakai terutama untuk memastikan ….
-- semua kayu diolah oleh satu perusahaan
+- semua kayu diolah oleh satu perusahaan yang ditunjuk pemerintah
 - harga kayu sama di seluruh daerah
 - pohon ditebang pada usia yang sama
 - kayu hanya dijual di dalam negeri
@@ -569,7 +569,7 @@ Pemegang perizinan berusaha pemanfaatan hutan memiliki kewajiban terhadap kebaka
 
 ## skb.polhut | Tugas dan wewenang Polhut
 Polisi Kehutanan menangkap tangan pelaku pencurian kayu di kawasan hutan. Langkah berikutnya yang benar adalah ….
-* segera menyerahkan pelaku dan barang bukti kepada penyidik yang berwenang
+* segera menyerahkan pelaku dan barang bukti kepada penyidik
 - menjual kayunya untuk biaya patroli
 - menjatuhkan denda di tempat
 - melepaskannya setelah menandatangani surat pernyataan
@@ -589,9 +589,9 @@ Di dalam kawasan hutan, Polisi Kehutanan mendapati pengunjung membawa gergaji me
 Perbedaan utama antara cagar alam dan suaka margasatwa adalah ….
 - cagar alam boleh ditebang, suaka margasatwa tidak
 - cagar alam hanya di laut, suaka margasatwa hanya di darat
-- cagar alam untuk wisata massal, suaka margasatwa untuk berburu
+- cagar alam untuk wisata massal, sedangkan suaka margasatwa untuk berburu
 - cagar alam milik swasta, suaka margasatwa milik negara
-* cagar alam dibiarkan berkembang alami, sedangkan habitat suaka margasatwa boleh dibina
+* cagar alam dibiarkan alami, sedangkan habitat suaka margasatwa boleh dibina
 > Keduanya kawasan suaka alam. Pembinaan habitat dilakukan di suaka margasatwa agar satwanya dapat bertahan.
 
 ## skb.polhut | Konservasi
@@ -661,7 +661,7 @@ Regu membidik dua puncak yang dikenal di peta untuk mengetahui posisinya sendiri
 Penunjuk posisi satelit (GPS) sulit memperoleh sinyal di bawah tajuk yang rapat. Cara yang tepat adalah ….
 * mencari tempat yang lebih terbuka dan menunggu sampai posisinya stabil
 - mengocok alat beberapa kali
-- memperkirakan posisi tanpa mencatatnya
+- memperkirakan posisi berdasarkan ingatan tanpa mencatatnya di peta
 - menebang pohon di sekitarnya
 - memakai koordinat dari patroli bulan lalu
 > Ketelitian bertambah bila lebih banyak satelit tertangkap. Posisi yang keliru membuat laporan sulit ditindaklanjuti.
@@ -670,7 +670,7 @@ Penunjuk posisi satelit (GPS) sulit memperoleh sinyal di bawah tajuk yang rapat.
 Regu kehilangan arah ketika kabut turun. Tindakan pertama yang paling aman adalah ….
 - berpencar mencari jalan
 * berhenti, berkumpul, dan menentukan posisi sebelum bergerak lagi
-- mengikuti aliran sungai tanpa melapor
+- mengikuti aliran sungai ke arah hilir tanpa melapor ke pos
 - membuang perlengkapan supaya ringan
 - berjalan lebih cepat menuruni lereng
 > Berhenti mencegah regu makin tersesat. Posisi ditentukan dengan peta, kompas, dan alat komunikasi.
@@ -697,7 +697,7 @@ Hukum acara pidana yang berlaku sejak 2 Januari 2026 dan menjadi pedoman penanga
 Setiap perpindahan barang bukti dicatat: siapa yang menyerahkan, siapa yang menerima, dan kapan. Tujuannya adalah ….
 * keaslian barang bukti tidak diragukan di persidangan
 - jumlah petugas dapat dikurangi
-- pelaku mengetahui letak barang bukti
+- pelaku mengetahui letak barang bukti yang disimpan
 - laporan patroli menjadi lebih panjang
 - barang bukti cepat dijual
 > Catatan penguasaan yang tidak terputus menutup celah tuduhan bahwa barang bukti ditukar atau diubah.
@@ -713,7 +713,7 @@ Dalam skema hutan desa, hak mengelola hutan diberikan kepada ….
 
 ## skb.polhut | Pemberdayaan masyarakat
 Usaha wisata alam di sekitar hutan paling mendukung kelestarian bila ….
-- satwa dibiasakan makan dari tangan pengunjung
+- satwa dibiasakan makan dari tangan pengunjung setiap hari
 - pengunjung bebas membuat jalur baru
 - jumlah pengunjung tidak dibatasi
 - seluruh keuntungan dibawa ke luar daerah
@@ -732,7 +732,7 @@ Gerakan pull up terutama melatih kekuatan otot ….
 ## skb.polhut | Kesamaptaan
 Pemanasan sebelum tes lari dilakukan terutama agar ….
 - jantung berhenti berdebar
-- waktu tes menjadi lebih singkat
+- waktu tes menjadi lebih singkat dari biasanya
 - berat badan turun saat itu juga
 * otot siap bekerja dan risiko cedera berkurang
 - tubuh cepat lelah
@@ -759,7 +759,7 @@ Setelah kehujanan semalaman, seorang petugas menggigil hebat, bicaranya tidak je
 ## skb.polhut | Pertolongan pertama
 Setelah disengat tawon, wajah seorang petugas bengkak dan ia sulit bernapas. Tindakan yang tepat adalah ….
 - memberinya kopi panas
-- menunggu sampai bengkaknya hilang
+- menunggu sampai bengkaknya hilang sambil memintanya tetap melanjutkan patroli
 - mengoleskan tanah pada bekas sengatan
 - memintanya tidur sebentar
 * segera mencari pertolongan medis darurat karena bisa berupa alergi berat

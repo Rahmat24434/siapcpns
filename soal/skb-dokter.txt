@@ -39,10 +39,10 @@ Atasan seorang pasien menelepon dokter untuk menanyakan penyakit pegawainya. Sik
 ## skb.dokter | Etika dan hukum kedokteran
 Pernyataan yang benar tentang rekam medis adalah ….
 - boleh dihapus bila ada kesalahan tulis
-- seluruhnya milik dokter yang memeriksa
+- seluruhnya milik dokter yang memeriksa dan boleh dibawa ketika ia pindah tugas
 - hanya dibuat untuk pasien rawat inap
 * isinya milik pasien, sedangkan dokumennya milik fasilitas pelayanan kesehatan
-- boleh dibaca semua pegawai rumah sakit
+- boleh dibaca semua pegawai rumah sakit selama pasien masih dirawat
 > Kesalahan dikoreksi tanpa menghilangkan catatan sebelumnya. Aksesnya dibatasi pada petugas yang berkepentingan.
 
 ## skb.dokter | Kegawatdaruratan
@@ -92,10 +92,10 @@ Pada triase bencana, pasien dengan ancaman nyawa yang masih mungkin diselamatkan
 
 ## skb.dokter | Kegawatdaruratan
 Mulut seorang pria mendadak mencong, lengan kanannya lemah, dan bicaranya pelo sejak satu jam lalu. Tindakan yang paling tepat adalah ….
-- menunggu apakah gejalanya hilang
-* segera merujuk ke rumah sakit yang dapat melakukan pencitraan otak dan mencatat waktu mulainya gejala
+- menunggu beberapa jam untuk melihat apakah gejalanya hilang sendiri
+* segera merujuknya ke rumah sakit yang dapat melakukan pencitraan otak
 - memijat lengannya
-- memintanya beristirahat dan kontrol besok
+- memintanya beristirahat di rumah dan kontrol kembali keesokan harinya
 - memberinya makan dan minum
 > Stroke adalah kegawatan yang bergantung waktu. Waktu mulai gejala menentukan pilihan pengobatan.
 
@@ -121,16 +121,16 @@ Pemeriksaan awal yang dianjurkan untuk menegakkan diagnosis tuberkulosis paru di
 Pengobatan tahap awal tuberkulosis sensitif obat berlangsung dua bulan dengan ….
 - isoniazid dan vitamin C
 - rifampisin saja
-- klorokuin dan primakuin
+- klorokuin, primakuin, artesunat, dan doksisiklin
 * rifampisin, isoniazid, pirazinamid, dan etambutol
-- amoksisilin dan parasetamol
+- amoksisilin, parasetamol, vitamin B6, dan dekstrometorfan
 > Tahap lanjutannya memakai rifampisin dan isoniazid selama empat bulan. Pengobatan yang terputus memicu kekebalan obat.
 
 ## skb.dokter | Penyakit menular
 Tanda bahaya pada pasien demam berdarah dengue yang mengharuskan perawatan segera adalah ….
 - bersin dan mata gatal
-- pegal di satu lengan
-- demam hari pertama tanpa keluhan lain
+- pegal di satu lengan setelah mengangkat barang berat
+- demam hari pertama tanpa keluhan lain dan masih mau minum
 - nafsu makan membaik
 * nyeri perut hebat, muntah terus-menerus, dan perdarahan gusi
 > Masa kritis sering terjadi ketika demam turun, sekitar hari ketiga sampai ketujuh.
@@ -138,10 +138,10 @@ Tanda bahaya pada pasien demam berdarah dengue yang mengharuskan perawatan seger
 ## skb.dokter | Penyakit menular
 Pemeriksaan baku untuk memastikan malaria adalah ….
 * sediaan darah tepi secara mikroskopis
-- kultur dahak
-- pemeriksaan tinja
+- kultur dahak pada media khusus
+- pemeriksaan tinja selama tiga hari
 - tes pendengaran
-- foto dada
+- foto dada dari depan dan samping
 > Tetes tebal menemukan parasit, sedangkan sediaan tipis membantu menentukan jenisnya.
 
 ## skb.dokter | Penyakit menular
@@ -156,8 +156,8 @@ Setelah banjir, seorang petani mengalami demam, nyeri betis hebat, dan mata mera
 ## skb.dokter | Penyakit menular
 Seorang anak digigit anjing yang tidak dikenal. Tindakan pertama yang paling penting adalah ….
 - memberi obat penenang
-- menutup luka dengan tanah
-- menjahit luka rapat-rapat
+- menutup luka dengan tanah atau bubuk kopi
+- menjahit luka rapat-rapat supaya perdarahannya segera berhenti
 - menunggu apakah anjingnya mati
 * mencuci luka dengan sabun dan air mengalir selama 15 menit
 > Pencucian luka menurunkan risiko rabies. Setelah itu dinilai kebutuhan vaksin dan serum antirabies.
@@ -212,8 +212,8 @@ Seorang balita disebut pendek (stunting) bila panjang atau tinggi badan menurut 
 - sama dengan median
 - di bawah tinggi saudaranya
 * di bawah −2 simpangan baku standar WHO
-- di atas +2 simpangan baku
-- di bawah rata-rata kelasnya
+- di atas +2 simpangan baku standar WHO
+- di bawah rata-rata anak di kelasnya
 > Stunting mencerminkan kekurangan gizi dan infeksi berulang yang berlangsung lama, terutama pada 1.000 hari pertama kehidupan.
 
 ## skb.dokter | Kesehatan anak
@@ -237,8 +237,8 @@ Anak berusia 2 tahun batuk dan demam dengan frekuensi napas 48 kali per menit ta
 ## skb.dokter | Kesehatan anak
 Seorang anak kejang ketika demam tinggi di ruang tunggu. Pertolongan pertama yang benar adalah ….
 - memberinya minum
-- memegang erat tangan dan kakinya
-- memasukkan sendok ke mulutnya
+- memegang erat tangan dan kakinya supaya gerakannya segera berhenti
+- memasukkan sendok ke mulutnya supaya lidahnya tidak tergigit
 - menyiramnya dengan air es
 * memiringkan tubuhnya, menjauhkan benda berbahaya, dan mencatat lama kejang
 > Benda di mulut dapat menyebabkan cedera dan sumbatan. Kejang lebih dari lima menit membutuhkan obat antikejang.
@@ -275,7 +275,7 @@ Penyebab tersering perdarahan setelah persalinan adalah ….
 - radang payudara
 - tekanan darah rendah
 * rahim tidak berkontraksi dengan baik (atonia uteri)
-- infeksi saluran kemih
+- infeksi saluran kemih yang tidak diobati saat hamil
 - kurang tidur
 > Pencegahannya adalah manajemen aktif kala III, termasuk pemberian oksitosin segera setelah bayi lahir.
 
@@ -337,7 +337,7 @@ Suhu penyimpanan yang dianjurkan untuk sebagian besar vaksin program di puskesma
 Puskesmas menyelenggarakan dua jenis upaya kesehatan tingkat pertama, yaitu ….
 - upaya swasta dan upaya negeri
 * upaya kesehatan masyarakat dan upaya kesehatan perseorangan
-- upaya penelitian dan upaya pendidikan
+- upaya penelitian kesehatan dan upaya pendidikan kedokteran
 - upaya asuransi dan upaya farmasi
 - upaya bedah dan upaya jiwa
 > Puskesmas mengutamakan promosi dan pencegahan di wilayah kerjanya, di samping melayani pasien.
@@ -347,7 +347,7 @@ Dalam satu minggu, jumlah kasus campak di sebuah kecamatan melonjak dari 1 menja
 - menunggu laporan bulanan
 * melaporkannya dalam 24 jam dan melakukan penyelidikan epidemiologi
 - membagikan antibiotik kepada semua warga
-- menutup semua sekolah tanpa penyelidikan
+- menutup semua sekolah di kecamatan itu tanpa melakukan penyelidikan
 - merahasiakan data itu
 > Kewaspadaan dini dan laporan cepat memungkinkan penularan dihentikan, antara lain dengan imunisasi tambahan.
 

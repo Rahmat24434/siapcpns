@@ -50,7 +50,7 @@ Sebuah rancangan undang-undang telah disetujui bersama DPR dan presiden, tetapi 
 Dalam keadaan genting yang memaksa, presiden menetapkan peraturan pemerintah pengganti undang-undang (perpu). Agar tetap berlaku, perpu itu harus ….
 * mendapat persetujuan DPR dalam persidangan yang berikut
 - disahkan MPR dalam sidang tahunan
-- diuji lebih dulu oleh Mahkamah Agung
+- diuji lebih dulu oleh Mahkamah Agung sebelum diumumkan resmi
 - disetujui oleh semua gubernur
 - diumumkan ulang setiap enam bulan
 > Pasal 22 ayat (2) UUD 1945: perpu harus mendapat persetujuan DPR dalam persidangan yang berikut. Bila tidak disetujui, perpu harus dicabut.
@@ -94,7 +94,7 @@ Pemerintah pusat menyerahkan urusan pengelolaan pendidikan dasar kepada pemerint
 ## twk.nkri
 Mosi Integral yang disampaikan Mohammad Natsir di parlemen pada 3 April 1950 menjadi tonggak penting karena mendorong ….
 * kembalinya Republik Indonesia Serikat menjadi negara kesatuan
-- pengakuan kedaulatan Indonesia oleh Belanda
+- pengakuan kedaulatan Indonesia oleh Belanda lewat perundingan di Den Haag
 - kembalinya Irian Barat ke wilayah Indonesia
 - pemindahan ibu kota ke Yogyakarta
 - keluarnya Dekrit Presiden 5 Juli 1959
@@ -111,8 +111,8 @@ Pada lambang negara, semboyan Bhinneka Tunggal Ika tertulis pada ….
 
 ## twk.bhinneka
 Di grup percakapan kantor, seorang rekan mengirim lelucon yang merendahkan suku tertentu. Beberapa anggota grup tertawa, tetapi rekan dari suku itu diam. Sikap yang paling tepat ….
-* mengingatkan pengirim dengan sopan bahwa lelucon itu menyinggung, lalu menyapa rekan yang tersinggung
-- membalas dengan lelucon tentang suku si pengirim supaya seimbang
+* mengingatkan pengirim dengan sopan bahwa lelucon itu menyinggung rekan lain
+- membalas dengan lelucon tentang suku si pengirim supaya keadaannya menjadi seimbang
 - keluar dari grup tanpa penjelasan
 - membiarkannya karena hanya bercanda
 - menyebarkan tangkapan layarnya ke media sosial
@@ -124,7 +124,7 @@ Bangsa Indonesia terdiri atas ratusan suku, tetapi mampu bersatu merebut kemerde
 - kesamaan mata pencaharian penduduk
 - kesamaan agama di seluruh wilayah
 - kesamaan ras dan bahasa daerah
-- paksaan dari kerajaan yang paling kuat
+- paksaan dari kerajaan yang paling kuat pada masa penjajahan
 > Penderitaan bersama di bawah penjajahan menumbuhkan perasaan senasib sepenanggungan yang mempersatukan suku, agama, dan daerah yang berbeda.
 
 ## twk.nasionalisme
@@ -147,27 +147,27 @@ Partai Nasional Indonesia (PNI) yang didirikan di Bandung pada 4 Juli 1927 dan b
 
 ## twk.nasionalisme
 Perjanjian Renville yang ditandatangani pada 17 Januari 1948 merugikan Indonesia karena ….
-* wilayah Republik makin sempit dan pasukan Indonesia harus meninggalkan daerah di belakang garis van Mook
+* wilayah Republik makin sempit dan pasukan harus meninggalkan kantong gerilya
 - Indonesia harus membubarkan pemerintahannya
 - Belanda menolak semua bentuk perundingan
-- Indonesia kehilangan keanggotaan di Perserikatan Bangsa-Bangsa
+- Indonesia kehilangan keanggotaannya yang baru di Perserikatan Bangsa-Bangsa pada tahun itu
 - Jepang kembali berkuasa di Jawa
 > Garis van Mook dijadikan batas wilayah, sehingga Republik hanya menguasai sebagian Jawa dan Sumatra, dan pasukan Siliwangi harus hijrah ke Yogyakarta.
 
 ## twk.nasionalisme
 Anda menempuh pendidikan di luar negeri. Teman sekelas bertanya tentang Indonesia yang hanya ia kenal dari berita bencana. Sikap yang paling mencerminkan cinta tanah air ….
-* menceritakan keadaan Indonesia secara jujur dan seimbang, termasuk budaya dan upaya bangkit dari bencana
+* menceritakan keadaan Indonesia secara jujur dan seimbang, termasuk budayanya
 - mengatakan bahwa berita itu bohong semua
 - mengalihkan pembicaraan ke negara lain
-- membenarkan bahwa Indonesia memang tidak layak dikunjungi
+- membenarkan bahwa Indonesia memang tidak layak dikunjungi karena sering dilanda bencana
 - memintanya mencari sendiri di internet
 > Cinta tanah air tampak dari kebanggaan yang jujur: tidak menutupi masalah, tetapi juga menunjukkan kekuatan bangsa.
 
 ## twk.integritas
 Anda mendapat tugas dinas luar kota selama tiga hari. Kegiatan ternyata selesai dalam dua hari dan Anda pulang lebih cepat. Dalam laporan pertanggungjawaban, Anda ….
-* menulis lama perjalanan yang sebenarnya dan mengembalikan kelebihan uang harian
+* menulis lama perjalanan sebenarnya dan mengembalikan kelebihan uangnya
 - menulis tiga hari karena surat tugasnya tiga hari
-- menulis tiga hari, lalu menyumbangkan kelebihannya
+- menulis tiga hari, lalu menyumbangkan kelebihan uang hariannya ke kotak amal masjid
 - menunggu ditanya bendahara sebelum menjelaskan
 - membagi kelebihan uang dengan rekan seperjalanan
 > Pertanggungjawaban harus sesuai keadaan sebenarnya. Niat baik seperti menyumbang tidak membenarkan laporan yang tidak benar.
@@ -183,11 +183,11 @@ KPK memperkenalkan sembilan nilai antikorupsi: jujur, peduli, mandiri, disiplin,
 
 ## twk.integritas
 Atasan menegur tim lain karena data yang keliru. Anda tahu kekeliruan itu berasal dari tim Anda, tetapi tidak ada yang menyadarinya. Tindakan yang paling tepat ….
-* menyampaikan kepada atasan bahwa kekeliruan berasal dari tim Anda dan menyerahkan data yang benar
+* mengakui kepada atasan bahwa kekeliruan itu dari tim Anda dan memperbaikinya
 - memperbaiki data diam-diam tanpa memberi tahu siapa pun
 - meminta tim lain menerima teguran itu demi kekompakan
 - menunggu sampai atasan menemukannya sendiri
-- memberi tahu tim lain secara pribadi supaya mereka tidak protes
+- memberi tahu tim lain secara pribadi supaya mereka tidak menyampaikan protes kepada atasan
 > Integritas menuntut keberanian mengakui kesalahan sekaligus memperbaikinya, terutama bila orang lain menanggung akibatnya.
 
 ## twk.integritas
@@ -228,10 +228,10 @@ Prajurit TNI membantu mengevakuasi warga dan membangun jembatan darurat setelah 
 
 ## twk.belanegara
 Anda diundang ke diskusi daring yang ternyata mengajak peserta menolak kewajiban sebagai warga negara karena kecewa pada pelayanan pemerintah. Sikap yang paling mencerminkan bela negara ….
-* menyampaikan bahwa kekecewaan sebaiknya disalurkan lewat pengaduan resmi, tidak mengikuti ajakan itu, dan mengingatkan peserta lain
+* menolak ajakan itu dan menyarankan kekecewaan disalurkan lewat pengaduan resmi
 - mengikuti ajakan itu sampai pelayanan membaik
 - keluar dari diskusi dan melupakannya
-- merekam lalu menyebarkan identitas seluruh peserta
+- merekam lalu menyebarkan identitas seluruh peserta diskusi itu supaya mereka merasa jera
 - menghina penyelenggara di kolom komentar
 > Bela negara berarti tetap menjalankan kewajiban sambil memperbaiki keadaan lewat saluran yang sah, sekaligus mencegah ajakan yang merugikan.
 

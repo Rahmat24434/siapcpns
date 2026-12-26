@@ -70,11 +70,11 @@ Pernyataan yang paling tepat berdasarkan informasi tersebut adalah ….
 ## tiu.induktif
 Survei terhadap 400 pengguna kereta komuter di Jakarta menunjukkan 70 persen responden lebih suka membayar dengan kartu elektronik daripada tunai.
 Kesimpulan yang paling tepat adalah ….
-* Mayoritas pengguna kereta komuter yang disurvei lebih menyukai pembayaran dengan kartu elektronik.
-- Tujuh puluh persen penduduk Indonesia menggunakan kartu elektronik.
+* Sebagian besar responden lebih menyukai pembayaran dengan kartu elektronik.
+- Tujuh puluh persen penduduk Indonesia lebih suka memakai kartu elektronik daripada tunai.
 - Pembayaran tunai di kereta komuter akan segera dihapus.
 - Semua pengguna kereta komuter memiliki kartu elektronik.
-- Tiga puluh persen responden tidak pernah naik kereta komuter.
+- Tiga puluh persen responden tidak pernah naik kereta komuter dalam sebulan terakhir.
 > Kesimpulan hanya berlaku untuk kelompok yang disurvei. Menggeneralisasi ke seluruh penduduk Indonesia atau meramalkan kebijakan tidak didukung data.
 
 ## tiu.analitis

@@ -40,10 +40,10 @@ Pemerintah memberikan subsidi listrik hanya kepada keluarga berpenghasilan renda
 ## twk.uud
 Seorang calon presiden memperoleh lebih dari 50 persen suara nasional. Agar terpilih dalam putaran pertama, Pasal 6A ayat (3) UUD 1945 juga mensyaratkan ….
 - suara terbanyak di lima provinsi terbesar
-* sedikitnya 20 persen suara di setiap provinsi yang tersebar di lebih dari setengah jumlah provinsi
-- pengesahan hasil oleh dua pertiga anggota MPR
+* sedikitnya 20 persen suara di tiap provinsi pada lebih dari setengah jumlah provinsi
+- pengesahan hasil oleh dua pertiga anggota MPR dalam sidang paripurna pertama
 - kemenangan di semua provinsi di Pulau Jawa
-- dukungan dari seluruh partai politik peserta pemilu
+- dukungan tertulis dari seluruh partai politik peserta pemilu yang memperoleh kursi di DPR
 > Syarat sebaran memastikan presiden didukung secara luas, bukan hanya oleh daerah berpenduduk besar.
 
 ## twk.uud
@@ -93,18 +93,18 @@ Kapal nelayan asing menangkap ikan di Zona Ekonomi Eksklusif Indonesia tanpa izi
 
 ## twk.nkri
 Bentuk negara Indonesia pernah berubah menjadi serikat pada akhir 1949. Alasan utama rakyat di banyak negara bagian mendesak kembali ke negara kesatuan ialah ….
-- negara bagian ingin bergabung dengan Belanda
+- negara bagian ingin bergabung kembali dengan Kerajaan Belanda
 - jumlah negara bagian terlalu sedikit
-* negara serikat dipandang sebagai bentukan Belanda yang tidak sesuai cita-cita proklamasi
+* negara serikat dipandang sebagai bentukan Belanda
 - PBB mewajibkan setiap negara berbentuk kesatuan
 - UUD 1945 melarang adanya provinsi
 > RIS lahir dari Konferensi Meja Bundar. Gerakan kembali ke negara kesatuan memuncak pada 17 Agustus 1950.
 
 ## twk.bhinneka
 Di kelas pelatihan, peserta dari satu daerah selalu duduk berkelompok dan enggan bekerja sama dengan yang lain. Langkah pelatih yang paling tepat adalah ….
-- melarang peserta berbicara dengan teman sedaerah
+- melarang peserta berbicara dengan teman sedaerah selama pelatihan berlangsung
 - memberi nilai rendah kepada kelompok itu
-* membentuk kelompok campuran dan memberi tugas yang membutuhkan peran setiap anggota
+* membentuk kelompok campuran dengan tugas yang membutuhkan peran semua
 - memisahkan kelas berdasarkan daerah asal
 - membiarkan karena itu pilihan mereka
 > Kerja sama dengan tujuan bersama membuat orang saling mengenal. Cara ini lebih mendidik daripada hukuman atau pemisahan.
@@ -113,18 +113,18 @@ Di kelas pelatihan, peserta dari satu daerah selalu duduk berkelompok dan enggan
 Suku pendatang di sebuah kota tetap memakai bahasa daerahnya di rumah, tetapi memakai bahasa Indonesia saat berdagang dan bersekolah. Keadaan itu menunjukkan ….
 - penolakan terhadap budaya setempat
 * integrasi yang tetap memelihara identitas budaya
-- pemisahan pendatang dari penduduk asli
+- pemisahan warga pendatang dari penduduk asli di kota
 - hilangnya budaya asli pendatang
-- persaingan antarbahasa di masyarakat
+- persaingan antarbahasa yang tajam di tengah masyarakat
 > Identitas daerah dan identitas nasional dapat berjalan bersama. Itulah makna berbeda-beda tetapi tetap satu.
 
 ## twk.bhinneka
 Seorang warga menolak donor darah karena takut darahnya diberikan kepada pemeluk agama lain. Penjelasan yang paling tepat kepadanya adalah ….
-* donor darah adalah bantuan kemanusiaan yang tidak membedakan latar belakang penerima
+* donor darah adalah bantuan kemanusiaan yang tidak membedakan penerimanya
 - menolak donor berarti melanggar undang-undang
 - darah yang tidak terpakai akan dikembalikan
 - petugas bisa diminta memilihkan penerimanya
-- darah hanya diberikan kepada penerima yang seagama
+- darah hanya akan diberikan kepada penerima yang seagama dengan pendonornya
 > Kemanusiaan melintasi perbedaan. Penjelasan yang tenang lebih mengubah sikap daripada menyalahkan.
 
 ## twk.nasionalisme
@@ -132,16 +132,16 @@ Pers bumiputra seperti Medan Prijaji berperan penting dalam pergerakan nasional 
 - menggantikan sekolah di pedesaan
 - mengatur pemilihan anggota Volksraad
 - memuat berita perdagangan rempah untuk Eropa
-- menjadi corong resmi pemerintah Hindia Belanda
-* menyebarkan kesadaran tentang ketidakadilan kolonial kepada masyarakat
+- menjadi corong resmi pemerintah Hindia Belanda di kalangan pribumi
+* menyebarkan kesadaran tentang ketidakadilan kolonial
 > Medan Prijaji dipimpin Tirto Adhi Soerjo. Lewat surat kabar, gagasan kebangsaan menjangkau pembaca di berbagai kota.
 
 ## twk.nasionalisme
 Proklamasi kemerdekaan dibacakan ketika terjadi kekosongan kekuasaan. Keadaan yang dimaksud adalah ….
 - Jepang dan Belanda bersama-sama memerintah
 - pemerintah kolonial sudah membubarkan diri
-* Jepang sudah menyerah kepada Sekutu, sedangkan Sekutu belum tiba di Indonesia
-- Sekutu sudah menyerahkan Indonesia kepada PBB
+* Jepang sudah menyerah, sedangkan Sekutu belum tiba di Indonesia
+- Sekutu sudah menyerahkan Indonesia kepada PBB untuk diperintah sementara
 - Belanda sudah pergi, tetapi Jepang belum datang
 > Jepang menyatakan menyerah pada pertengahan Agustus 1945. Golongan muda mendesak agar kemerdekaan segera diproklamasikan tanpa menunggu janji Jepang.
 
@@ -150,7 +150,7 @@ Seorang diaspora Indonesia yang bekerja di luar negeri ingin berkontribusi bagi 
 - membeli barang buatan negara tempatnya bekerja
 * membimbing peneliti muda Indonesia dan membuka jaringan kerja sama
 - menunggu diminta pemerintah untuk membantu
-- membandingkan kekurangan Indonesia di media sosial
+- membandingkan kekurangan Indonesia dengan negara maju di media sosial
 - mengganti kewarganegaraan agar lebih leluasa
 > Nasionalisme tidak dibatasi tempat tinggal. Berbagi keahlian dan jaringan membawa manfaat nyata.
 
@@ -166,8 +166,8 @@ Pada masa pendudukan Jepang, semboyan Jepang pemimpin, pelindung, dan cahaya Asi
 ## twk.integritas
 Anda diminta menyusun daftar penerima bantuan. Seorang anggota DPRD menitipkan lima nama yang tidak memenuhi syarat. Sikap yang tepat adalah ….
 - memasukkan dua nama sebagai jalan tengah
-* memverifikasi semua nama dengan syarat yang sama dan menjelaskan hasilnya kepadanya
-- memasukkan nama titipan supaya hubungan tetap baik
+* memverifikasi semua nama dengan syarat yang sama dan menjelaskan hasilnya
+- memasukkan nama titipan supaya hubungan baik dengan anggota DPRD tetap terjaga
 - mengabaikan titipan itu tanpa penjelasan
 - meminta atasan yang memutuskan tanpa memberi data
 > Syarat berlaku sama bagi semua. Penjelasan berdasarkan hasil verifikasi menjaga hubungan sekaligus integritas.
@@ -175,7 +175,7 @@ Anda diminta menyusun daftar penerima bantuan. Seorang anggota DPRD menitipkan l
 ## twk.integritas
 Rekan Anda memakai printer kantor untuk mencetak undangan pernikahan adiknya sebanyak 300 lembar. Ia mengajak Anda ikut memakai. Sikap Anda ….
 * menolak dan mengingatkan bahwa peralatan kantor untuk keperluan dinas
-- ikut memakai asalkan membawa kertas sendiri
+- ikut memakai asalkan membawa kertas sendiri dan mengganti tinta yang terpakai
 - memakai printer itu setelah jam kerja
 - melaporkannya ke media sosial
 - diam saja karena jumlahnya tidak banyak
@@ -194,7 +194,7 @@ Seseorang menawarkan bantuan mengurus kelulusan CPNS dengan bayaran. Tindakan ya
 Sebagai pejabat pembuat komitmen, Anda mendapati harga penawaran sebuah perusahaan persis sama dengan perkiraan harga yang dirahasiakan panitia. Langkah yang paling tepat adalah ….
 - meminta perusahaan itu menurunkan harga
 - mengabaikannya karena mungkin kebetulan
-- memenangkan perusahaan itu karena harganya sesuai
+- memenangkan perusahaan itu karena harganya paling sesuai dengan perkiraan panitia
 * menghentikan sementara proses dan melaporkan dugaan kebocoran untuk diperiksa
 - mengubah perkiraan harga supaya berbeda
 > Kesamaan persis dengan angka rahasia merupakan tanda kebocoran. Pemeriksaan melindungi proses dan keuangan negara.
@@ -232,7 +232,7 @@ Kesadaran bela negara pada pelajar paling efektif ditumbuhkan melalui ….
 - larangan mempelajari budaya asing
 - latihan menembak sejak sekolah dasar
 * kegiatan yang melatih disiplin, gotong royong, dan kepedulian sosial
-- pemberian seragam militer kepada pelajar
+- pemberian seragam dan pangkat militer kepada semua pelajar sekolah menengah
 > Bela negara dimulai dari sikap. Disiplin, gotong royong, dan kepedulian menjadi bekal untuk mengabdi kelak.
 
 ## twk.bahasa
@@ -250,7 +250,7 @@ Paragraf berikut belum memiliki kalimat utama.
 Kalimat utama yang paling tepat adalah ….
 - Puskesmas buka sejak pukul tujuh pagi.
 * Pendaftaran daring memudahkan pasien di puskesmas.
-- Ponsel kini dimiliki hampir semua orang.
+- Ponsel kini dimiliki hampir semua orang di Indonesia.
 - Dokter di puskesmas perlu ditambah.
 - Pasien sebaiknya menjaga kesehatan.
 > Ketiga kalimat menjelaskan kemudahan setelah pendaftaran dilakukan lewat ponsel, jadi kalimat utamanya tentang manfaat pendaftaran daring.

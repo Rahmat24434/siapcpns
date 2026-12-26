@@ -248,7 +248,7 @@ Penyerang memasukkan ' OR '1'='1 ke kolom masuk. Serangan ini disebut ….
 Pencegahan yang tepat terhadap cross-site scripting adalah ….
 * mengubah karakter khusus pada keluaran (output encoding)
 - menghapus riwayat peramban
-- memakai nama pengguna yang panjang
+- memakai nama pengguna yang panjang dan sulit ditebak orang
 - memperbesar kapasitas server
 - mematikan firewall
 > XSS terjadi ketika masukan pengguna ditampilkan sebagai kode. Penyandian keluaran dan kebijakan CSP mencegahnya.
@@ -365,7 +365,7 @@ Hasil operasi biner 1010 AND 1100 adalah ….
 Dibandingkan harddisk, SSD umumnya lebih cepat karena ….
 - memakai cakram magnetik ganda
 - hanya dapat dibaca
-- selalu berkapasitas lebih besar
+- selalu berkapasitas lebih besar daripada harddisk
 - datanya hilang saat dimatikan
 * tidak memiliki bagian mekanis yang berputar
 > SSD menyimpan data di memori kilat sehingga tidak menunggu piringan berputar dan jarum bergerak.
@@ -454,7 +454,7 @@ Pegawai perlu membuka aplikasi internal dari rumah lewat jalur terenkripsi. Solu
 ## skb.prakom | Basis data
 Kolom pada sebuah tabel yang merujuk ke kunci utama tabel lain disebut ….
 - pemicu
-- kunci kandidat
+- kunci kandidat (candidate key)
 * kunci tamu (foreign key)
 - indeks
 - tampilan (view)
@@ -475,7 +475,7 @@ Semua pegawai harus tampil, termasuk yang belum memiliki data pelatihan. Penggab
 - CROSS JOIN kedua tabel
 - DELETE pada tabel pelatihan
 * LEFT JOIN dari tabel pegawai ke tabel pelatihan
-- INNER JOIN kedua tabel
+- INNER JOIN dari tabel pelatihan ke tabel pegawai
 > INNER JOIN membuang pegawai yang tidak punya pasangan. LEFT JOIN tetap menampilkannya dengan nilai kosong.
 
 ## skb.prakom | Basis data
@@ -517,8 +517,8 @@ Pencarian biner pada 1.000 data yang sudah terurut membutuhkan paling banyak sek
 ## skb.prakom | Pemrograman dan sistem informasi
 Kelas Guru dan Dosen mewarisi atribut nama dan NIP dari kelas Pegawai. Konsep pemrograman berorientasi objek ini disebut ….
 - abstraksi data
-- enkapsulasi
-- polimorfisme
+- enkapsulasi (encapsulation)
+- polimorfisme (polymorphism)
 * pewarisan (inheritance)
 - rekursi
 > Enkapsulasi menyembunyikan rincian, sedangkan polimorfisme membuat satu perintah berperilaku berbeda pada kelas yang berbeda.
@@ -536,7 +536,7 @@ Alat yang mencatat riwayat perubahan kode dan memudahkan kerja banyak pemrogram 
 Server membalas permintaan dengan kode status 404. Artinya, ….
 - server sedang diperbaiki
 - pengguna harus masuk lebih dulu
-- terjadi kesalahan di dalam server
+- terjadi kesalahan di dalam server sehingga halaman gagal dibuat
 - permintaan berhasil
 * halaman atau sumber daya yang diminta tidak ditemukan
 > Kode 200 berarti berhasil, 401 perlu masuk, 500 kesalahan server, dan 503 layanan tidak tersedia.
@@ -570,7 +570,7 @@ Pegawai menerima surel yang meniru tampilan kantor dan meminta kata sandinya. Se
 
 ## skb.prakom | Keamanan informasi
 Malware mengenkripsi berkas korban dan meminta tebusan. Persiapan yang paling menentukan pemulihan adalah ….
-- kata sandi yang ditulis di kertas
+- kata sandi yang ditulis di kertas dan disimpan di laci meja
 - mematikan pembaruan sistem
 * cadangan data yang terpisah dari jaringan dan pernah diuji
 - layar monitor yang lebih besar
@@ -600,8 +600,8 @@ Perbedaan hash dan enkripsi adalah ….
 - enkripsi hanya untuk gambar, hash untuk teks
 - hash dapat dibaca siapa pun, enkripsi tidak dapat dibuka lagi
 - keduanya sama persis
-- hash membutuhkan kunci publik, enkripsi tidak
-* hash bersifat satu arah, sedangkan hasil enkripsi dapat dikembalikan dengan kunci
+- hash membutuhkan kunci publik, sedangkan enkripsi tidak memerlukan kunci apa pun
+* hash bersifat satu arah, sedangkan enkripsi dapat dikembalikan dengan kunci
 > Hash dipakai untuk memeriksa keutuhan dan menyimpan kata sandi. Enkripsi dipakai untuk merahasiakan data.
 
 ## skb.prakom | Keamanan informasi
@@ -609,7 +609,7 @@ Laporan insiden diberi tanda TLP:RED. Artinya, laporan itu ….
 - boleh disebarkan di media sosial
 - tidak penting
 - sudah kedaluwarsa
-- boleh dibagikan ke seluruh organisasi
+- boleh dibagikan ke seluruh organisasi, tetapi tidak ke media massa
 * hanya untuk penerima yang disebut dan tidak boleh diteruskan
 > Traffic Light Protocol mengatur batas berbagi informasi. TLP:CLEAR boleh dibagikan tanpa batas.
 
@@ -645,7 +645,7 @@ Kegiatan membuat ruang cadangan dan prosedur agar layanan tetap berjalan ketika 
 * keberlangsungan layanan dan pemulihan bencana
 - desain antarmuka
 - kenaikan pangkat
-- pengadaan alat tulis
+- pengadaan perangkat keras dan perangkat lunak
 - pemasaran digital
 > Dua ukuran pentingnya adalah RTO (lama pemulihan) dan RPO (banyaknya data yang boleh hilang).
 
@@ -655,5 +655,5 @@ RPO sebuah aplikasi ditetapkan 4 jam. Artinya, ….
 * data yang hilang paling banyak dari 4 jam terakhir sebelum gangguan
 - pencadangan cukup sekali seminggu
 - hanya 4 orang yang boleh mengaksesnya
-- aplikasi harus pulih dalam 4 hari
+- aplikasi harus pulih paling lambat 4 jam setelah gangguan terjadi
 > RPO menentukan seberapa sering data dicadangkan. RTO menentukan seberapa cepat layanan harus pulih.

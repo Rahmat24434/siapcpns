@@ -185,7 +185,7 @@ Petugas sensus wajib merahasiakan jawaban responden karena ….
 * kerahasiaan keterangan responden dijamin undang-undang statistik
 - data hanya untuk petugas itu sendiri
 - jawaban responden selalu salah
-- responden tidak boleh melihat kuesionernya
+- responden tidak boleh melihat kuesioner yang sudah diisi petugas
 - hasil sensus tidak pernah diumumkan
 > Data disajikan dalam bentuk gabungan, sehingga jawaban perorangan tidak dapat dikenali.
 
@@ -220,14 +220,14 @@ Pertanyaan “Apakah petugas ramah dan cepat?” perlu diperbaiki karena ….
 Responden menolak diwawancarai karena sibuk. Tindakan petugas yang tepat adalah ….
 - menghapusnya dari daftar sampel
 - mengisi sendiri kuesionernya
-- mengganti dengan tetangganya tanpa aturan
+- menggantinya dengan tetangga terdekat tanpa mengikuti aturan survei
 * menjelaskan manfaatnya dengan singkat dan menyepakati waktu lain
 - memaksanya menjawab
 > Mengganti atau mengarang jawaban merusak mutu data. Kunjungan ulang adalah cara yang benar.
 
 ## skb.statistisi | Pengolahan dan analisis
 Data umur seorang responden tercatat 230 tahun. Tahap yang menemukan kesalahan seperti ini adalah ….
-- pencetakan publikasi
+- pencetakan dan penyebaran publikasi
 - penyusunan anggaran
 - penentuan sampel
 * penyuntingan dan validasi data
@@ -345,7 +345,7 @@ Grafik yang paling tepat menunjukkan perkembangan inflasi bulanan selama tiga ta
 ## skb.statistisi | Penyajian data
 Diagram lingkaran paling tepat dipakai untuk menampilkan ….
 * bagian setiap kategori terhadap keseluruhan
-- perubahan harian selama setahun
+- perubahan suhu udara harian selama setahun
 - sebaran data kontinu
 - perbandingan 25 daerah
 - hubungan dua variabel
@@ -354,7 +354,7 @@ Diagram lingkaran paling tepat dipakai untuk menampilkan ….
 ## skb.statistisi | Penyajian data
 Grafik batang yang sumbu tegaknya dimulai dari angka 90, bukan 0, berisiko ….
 - menghapus data yang ada
-- membuat data menjadi rahasia
+- membuat data menjadi rahasia bagi pembacanya
 * membuat perbedaan kecil terlihat besar
 - mengubah nilai rata-rata
 - membuat grafik tidak berwarna
@@ -474,7 +474,7 @@ Petugas mewawancarai orang yang kebetulan lewat di sebuah mal untuk mengetahui p
 - respondennya pasti berbohong
 - biayanya terlalu besar
 * sampelnya tidak mewakili warga yang jarang ke mal
-- jumlah pertanyaannya terlalu sedikit
+- jumlah pertanyaannya terlalu sedikit untuk satu kota
 > Sampel kemudahan tidak memberi peluang yang sama kepada semua warga, sehingga hasilnya bias.
 
 ## skb.statistisi | Penarikan sampel
@@ -518,7 +518,7 @@ Kode wilayah yang sama dipakai semua instansi untuk menyebut kabupaten. Manfaat 
 * data dari berbagai instansi dapat digabungkan dengan tepat
 - kerahasiaan data dapat dihapus
 - survei tidak perlu dilakukan lagi
-- semua data menjadi milik satu instansi
+- semua data menjadi milik satu instansi yang menetapkan kodenya
 - jumlah kabupaten dapat dikurangi
 > Kode referensi menjadi tanda pengenal yang seragam, sehingga data mudah dipertukarkan.
 
@@ -536,7 +536,7 @@ Pertanyaan “Berapa kali Anda batuk selama lima tahun terakhir?” sulit mengha
 - batuk bukan penyakit
 * responden tidak mungkin mengingatnya dengan tepat
 - jawabannya berupa angka
-- pertanyaannya terlalu pendek
+- pertanyaannya terlalu pendek untuk sebuah kuesioner
 - lima tahun adalah bilangan ganjil
 > Rentang ingatan yang terlalu panjang menimbulkan kesalahan ingatan. Rentang yang pendek, misalnya sebulan, lebih tepat.
 
@@ -573,7 +573,7 @@ Model regresi memiliki koefisien determinasi (R²) 0,64. Artinya, ….
 - korelasinya pasti negatif
 * 64 persen keragaman variabel terikat dijelaskan oleh model
 - model itu pasti benar untuk semua data
-- setiap kenaikan X menaikkan Y sebesar 0,64
+- setiap kenaikan X sebesar satu satuan menaikkan Y sebesar 0,64
 > R² menunjukkan bagian keragaman yang dijelaskan. Sisanya, 36 persen, berasal dari faktor lain.
 
 ## skb.statistisi | Pengolahan dan analisis
@@ -597,7 +597,7 @@ Jawaban pendapatan sebagian responden kosong, lalu diisi dengan perkiraan dari r
 ## skb.statistisi | Pengolahan dan analisis
 Pada survei berstrata, setiap responden diberi penimbang (bobot). Tujuannya adalah ….
 - data yang salah menjadi benar
-- jawaban responden terlihat lebih banyak
+- jumlah jawaban responden terlihat lebih banyak daripada aslinya
 - waktu pengolahan menjadi lebih lama
 - semua strata memiliki jumlah yang sama
 * hasil sampel mencerminkan jumlah populasi yang diwakilinya
@@ -617,7 +617,7 @@ Nilai tukar petani sebesar 108 berarti dibandingkan tahun dasar ….
 * kenaikan harga yang diterima petani lebih besar daripada harga yang dibayarnya
 - harga beras naik 108 persen
 - petani merugi 8 persen
-- petani membayar lebih mahal daripada yang diterimanya
+- petani membayar harga yang lebih mahal daripada harga jual hasil panen mereka
 - jumlah petani bertambah 8 persen
 > NTP di atas 100 menunjukkan daya tukar petani lebih baik daripada pada tahun dasar.
 
@@ -641,8 +641,8 @@ PDRB harga konstan sebuah provinsi naik dari Rp500 triliun menjadi Rp525 triliun
 
 ## skb.statistisi | Statistik ekonomi dan sosial
 Angka kelahiran total (TFR) sebesar 2,1 sering disebut tingkat penggantian. Artinya, ….
-* setiap generasi kira-kira digantikan oleh generasi berikutnya dengan jumlah yang sama
-- setiap keluarga memiliki tepat dua anak
+* setiap generasi kira-kira digantikan generasi berikutnya dengan jumlah sama
+- setiap keluarga di negara itu memiliki tepat dua anak, laki-laki dan perempuan
 - jumlah penduduk langsung berkurang
 - angka kematian bayi 2,1 persen
 - penduduk lansia lebih banyak daripada anak-anak
@@ -651,7 +651,7 @@ Angka kelahiran total (TFR) sebesar 2,1 sering disebut tingkat penggantian. Arti
 ## skb.statistisi | Statistik ekonomi dan sosial
 BPS mengukur kemiskinan dengan pendekatan kemampuan memenuhi ….
 - kepemilikan kendaraan
-- tingkat pendidikan kepala desa
+- tingkat pendidikan kepala keluarga dan anaknya
 - luas tanah warisan
 - jumlah anggota keluarga
 * kebutuhan dasar makanan dan bukan makanan

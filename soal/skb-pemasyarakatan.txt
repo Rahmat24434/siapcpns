@@ -15,7 +15,7 @@ Tujuan akhir pembinaan narapidana adalah agar mereka ….
 - terpisah dari masyarakat selamanya
 - menjadi pegawai lembaga pemasyarakatan
 - menghindari penilaian masyarakat
-- menjalani hukuman seberat mungkin
+- menjalani hukuman seberat mungkin supaya tidak mengulangi perbuatannya
 > Pemasyarakatan menekankan pemulihan hubungan narapidana dengan masyarakat, bukan pembalasan.
 
 ## skb.pemasyarakatan | Dasar pemasyarakatan
@@ -39,8 +39,8 @@ Lembaga yang melaksanakan pembimbingan kemasyarakatan terhadap klien adalah ….
 ## skb.pemasyarakatan | Dasar pemasyarakatan
 Anak yang telah diputus bersalah dan menjalani pembinaan ditempatkan di ….
 - panti jompo
-- lapas dewasa
-- rutan umum
+- lapas dewasa dengan blok tersendiri
+- rumah tahanan negara (rutan) umum
 * Lembaga Pembinaan Khusus Anak (LPKA)
 - kantor polisi
 > LPAS menampung anak selama proses peradilan, sedangkan LPKA menampung anak yang menjalani pidananya.
@@ -85,8 +85,8 @@ Pelatihan menjahit, pertanian, dan perbengkelan bagi narapidana termasuk pembina
 Seorang narapidana sakit pada malam hari. Tindakan petugas jaga yang tepat adalah ….
 - menunggu sampai pagi
 - menyuruhnya tidur
-* melaporkannya, menghubungi tenaga kesehatan, dan memindahkannya dengan pengawalan bila perlu dirujuk
-- memberinya obat milik narapidana lain
+* menghubungi tenaga kesehatan dan melaporkannya kepada komandan jaga
+- memberinya obat milik narapidana lain yang penyakitnya tampak serupa
 - mengabaikannya karena bisa berpura-pura
 > Pelayanan kesehatan adalah hak. Keluhan ditindaklanjuti sambil tetap menjaga prosedur keamanan.
 
@@ -96,7 +96,7 @@ Tujuan utama penggeledahan kamar hunian adalah ….
 * mencegah dan menemukan barang terlarang yang mengganggu keamanan
 - mengganti susunan tempat tidur
 - menghukum penghuni kamar
-- mencari kesalahan penghuni
+- mencari kesalahan penghuni supaya masa pidananya dapat diperpanjang
 > Penggeledahan dilakukan sesuai prosedur, menghormati martabat, dan hasilnya dicatat dalam berita acara.
 
 ## skb.pemasyarakatan | Pengamanan
@@ -114,13 +114,13 @@ Saat pergantian regu jaga, hal yang wajib dilakukan adalah ….
 - mengosongkan pos jaga
 * menghitung penghuni dan mencatat serah terima
 - meminjamkan kunci kepada penghuni
-- menghapus catatan regu sebelumnya
+- menghapus catatan regu sebelumnya dari buku jaga
 > Jumlah penghuni harus sesuai catatan. Serah terima yang tertulis memperjelas tanggung jawab.
 
 ## skb.pemasyarakatan | Pengamanan
 Anda menemukan kunci kamar hunian tertinggal di pintu. Tindakan yang tepat adalah ….
 * mengamankan kunci, memeriksa penghuni, dan melaporkannya
-- meletakkannya kembali tanpa memberi tahu
+- meletakkannya kembali tanpa memberi tahu siapa pun di pos
 - menyimpannya di saku sampai pulang
 - memarahi rekan di depan penghuni
 - meminta penghuni menjaganya
@@ -140,14 +140,14 @@ Dua kelompok penghuni mulai saling mengancam di lapangan. Langkah pertama yang t
 - mendukung kelompok yang lebih besar
 - mengunci pos dan pergi
 - masuk ke tengah kerumunan sendirian
-- menunggu sampai terjadi perkelahian
+- menunggu sampai terjadi perkelahian supaya jelas siapa yang bersalah
 * meminta bantuan, memisahkan kedua kelompok, dan menenangkan keadaan
 > Deteksi dan pencegahan dini lebih aman. Petugas tidak bertindak sendirian menghadapi massa.
 
 ## skb.pemasyarakatan | Pengamanan
 Penggunaan kekuatan terhadap penghuni dibenarkan bila ….
 - penghuni terlambat mengikuti apel
-- penghuni berbicara kasar
+- penghuni berbicara kasar kepada petugas di depan penghuni yang lain
 - untuk memberi pelajaran
 - petugas sedang marah
 * diperlukan untuk menghentikan ancaman dan seimbang dengan ancamannya
@@ -177,7 +177,7 @@ Dalam KUHP nasional, pidana pokok selain penjara antara lain ….
 - pencabutan kewarganegaraan
 * pidana pengawasan, denda, dan kerja sosial
 - hukuman cambuk nasional
-- pengasingan dan kerja paksa
+- pengasingan, kerja paksa, dan penyitaan harta
 > Pidana pokok terdiri atas penjara, tutupan, pengawasan, denda, dan kerja sosial.
 
 ## skb.pemasyarakatan | Hukum pidana
@@ -200,7 +200,7 @@ Ganja, menurut penggolongan dalam UU Nomor 35 Tahun 2009, termasuk narkotika …
 
 ## skb.pemasyarakatan | Hukum pidana
 Singkatan P4GN dalam program pemerintah berarti ….
-- pembinaan petugas pemasyarakatan dan pengamanan negara
+- pembinaan petugas pengamanan, penjagaan, dan patroli gabungan nasional
 - pelayanan publik dan pengawasan gedung negara
 - pelatihan petugas pengamanan gabungan nasional
 - pengelolaan pangan dan pertanian garis nasional
@@ -230,7 +230,7 @@ Keluarga ingin berkunjung di luar jadwal karena datang dari jauh. Sikap petugas 
 * memeriksa ketentuan yang ada dan meminta persetujuan pejabat yang berwenang
 - mengizinkannya setelah diberi uang
 - menolaknya dengan kasar
-- meminta mereka menunggu sampai minggu depan tanpa penjelasan
+- meminta mereka menunggu sampai minggu depan tanpa penjelasan apa pun
 - membiarkannya masuk tanpa pencatatan
 > Kebijakan khusus tetap lewat pejabat berwenang dan tercatat, sehingga adil dan aman.
 
@@ -248,7 +248,7 @@ Seorang narapidana ingin menyampaikan keluhan tentang makanan. Petugas sebaiknya
 - meminta penghuni lain membujuknya
 - mengurangi jatah makannya
 - melarangnya mengeluh
-- mengejeknya di depan penghuni lain
+- mengejeknya di depan penghuni lain supaya tidak banyak menuntut
 * menerima keluhannya, mencatat, dan meneruskannya untuk diperiksa
 > Saluran keluhan yang berfungsi mencegah ketidakpuasan berkembang menjadi gangguan keamanan.
 
@@ -318,7 +318,7 @@ Bimbingan rohani, pendidikan kesetaraan, dan olahraga bagi warga binaan termasuk
 ## skb.pemasyarakatan | Hak dan pembinaan
 Seorang penghuni ingin menjalankan ibadah agamanya, tetapi jumlah penganutnya hanya dua orang. Petugas sebaiknya ….
 - melarangnya karena jumlahnya sedikit
-- memintanya mengikuti ibadah agama lain
+- memintanya mengikuti ibadah agama lain yang jumlah penganutnya banyak
 * menyediakan tempat dan waktu yang layak serta menghubungi rohaniwannya
 - menunggu sampai penganutnya bertambah
 - memintanya beribadah setelah bebas
@@ -330,14 +330,14 @@ Warga binaan perempuan yang membawa bayi ke dalam lapas memerlukan perlakuan khu
 - penempatan di kamar hukuman
 - pengurangan jatah air
 - pemisahan bayi sejak hari pertama
-- jadwal kerja yang sama dengan penghuni lain
+- jadwal kerja yang sama dengan penghuni lain supaya tidak menimbulkan iri
 > Kebutuhan ibu dan anak dilindungi peraturan serta standar internasional tentang tahanan perempuan.
 
 ## skb.pemasyarakatan | Pengamanan
 Waktu kontrol keliling sebaiknya dibuat tidak selalu sama setiap malam agar ….
 - laporan tidak perlu ditulis
 - lampu dapat dimatikan
-- petugas dapat tidur lebih lama
+- petugas dapat tidur lebih lama pada malam-malam tertentu
 - jumlah penghuni berkurang
 * penghuni tidak dapat menebak waktu yang aman untuk melanggar
 > Pola yang mudah ditebak menjadi celah. Hasil setiap kontrol tetap dicatat.
@@ -348,13 +348,13 @@ Persiapan yang paling penting sebelum petugas memeriksa kamar hunian adalah ….
 * datang bersama rekan, mengamankan kunci, dan membawa alat komunikasi
 - memberi tahu penghuni sehari sebelumnya
 - menitipkan kunci kepada penghuni yang dipercaya
-- datang sendirian supaya tidak menarik perhatian
+- datang sendirian pada malam hari supaya tidak menarik perhatian penghuni
 > Petugas tidak masuk sendirian, tidak membawa barang yang dapat direbut, dan selalu dapat meminta bantuan.
 
 ## skb.pemasyarakatan | Pengamanan
 Dalam hitungan malam, jumlah penghuni kurang satu dibandingkan catatan. Tindakan pertama yang tepat adalah ….
 - membangunkan semua penghuni untuk bertanya
-- mengubah catatan sesuai jumlah yang ada
+- mengubah catatan sesuai jumlah yang ada supaya laporannya tampak lengkap
 - mencarinya sendirian di luar tembok
 - menunggu sampai pagi
 * menghitung ulang, menutup semua pintu, dan melapor kepada komandan jaga
@@ -362,18 +362,18 @@ Dalam hitungan malam, jumlah penghuni kurang satu dibandingkan catatan. Tindakan
 
 ## skb.pemasyarakatan | Pengamanan
 Paket makanan untuk warga binaan ternyata menyembunyikan bubuk mencurigakan. Tindakan yang tepat adalah ….
-* mengamankan paket dan pengantarnya, mencatat kejadian, dan melapor kepada pimpinan serta polisi
+* mengamankan paket serta pengantarnya dan melaporkannya kepada pimpinan
 - meneruskan paket setelah bubuknya diambil
 - membuang bubuk itu ke saluran air
-- mengembalikan paket dan membiarkan pengantarnya pergi
+- mengembalikan paket itu dan membiarkan pengantarnya pergi begitu saja
 - mencicipinya untuk memastikan
 > Barang bukti dan orang yang membawanya diperlukan untuk penyidikan. Mencicipi zat tidak dikenal berbahaya.
 
 ## skb.pemasyarakatan | Pengamanan
 Kebakaran kecil terjadi di dapur lapas. Urutan tindakan yang tepat adalah ….
-* membunyikan tanda bahaya, memadamkan api, dan memindahkan penghuni terdekat dengan pengawalan
+* membunyikan tanda bahaya, memadamkan api, dan memindahkan penghuni
 - membuka semua pintu gerbang utama
-- menunggu petugas pemadam tanpa berbuat apa pun
+- menunggu petugas pemadam kebakaran datang tanpa berbuat apa pun
 - meminta penghuni memadamkan api sendiri
 - mengunci dapur lalu meninggalkannya
 > Keselamatan jiwa didahulukan, tetapi pengamanan tetap berjalan agar keadaan tidak dimanfaatkan untuk melarikan diri.
@@ -390,10 +390,10 @@ Enam petugas menjaga 240 penghuni. Perbandingan petugas dan penghuni adalah ….
 ## skb.pemasyarakatan | Pengamanan
 Penghuni yang mampu memengaruhi banyak orang mulai mengatur pembagian kamar dan memungut uang. Langkah petugas yang tepat adalah ….
 - memindahkan semua orang yang mengeluh
-* mengambil alih pengaturan, menghentikan pungutan, dan melaporkannya untuk ditindak
+* mengambil alih pengaturannya dan melaporkan pungutan itu
 - membiarkannya selama tidak ada keributan
 - meminta bagian dari pungutan itu
-- memanfaatkannya agar pekerjaan lebih ringan
+- memanfaatkannya agar pekerjaan petugas menjadi lebih ringan
 > Penguasaan oleh penghuni adalah awal pemerasan dan kekerasan. Pengaturan kamar adalah tugas petugas.
 
 ## skb.pemasyarakatan | Hukum pidana
@@ -455,14 +455,14 @@ Pengunjung tunanetra ingin menemui keluarganya di rumah tahanan. Pelayanan yang 
 - membebaskannya dari semua pemeriksaan
 - melayani setelah semua pengunjung selesai
 - membatasi waktu kunjungannya
-* mendampinginya sejak pendaftaran, menjelaskan pemeriksaan, dan mengantarnya ke ruang kunjungan
-- memintanya datang bersama pendamping lain hari
+* mendampinginya sejak pendaftaran sampai di ruang kunjungan
+- memintanya datang lagi bersama pendamping pada hari yang lain
 > Pendampingan memberi kemudahan tanpa menghapus pemeriksaan keamanan. Petugas menjelaskan setiap langkah sebelum melakukannya.
 
 ## skb.pemasyarakatan | Pelayanan dan hak asasi
 Petugas dilarang memberi hukuman berupa pengurangan makanan atau air karena ….
 - menambah pekerjaan dapur
-- membuat penghuni terlalu tenang
+- membuat penghuni terlalu lemah untuk mengikuti kerja bakti
 - mengurangi anggaran makan
 * termasuk perlakuan tidak manusiawi yang melanggar hak dasar
 - tidak tercatat dalam buku tamu
@@ -473,7 +473,7 @@ Wartawan ingin memotret wajah penghuni untuk berita. Sikap petugas yang tepat ad
 - mengusirnya tanpa penjelasan
 - mengizinkannya asalkan cepat
 - meminta bayaran kepada wartawan
-- memotretkannya dengan ponsel petugas
+- memotretkannya dengan ponsel petugas supaya wartawan tidak perlu masuk
 * mengarahkannya meminta izin resmi dan melindungi identitas penghuni
 > Hak pribadi penghuni tetap dilindungi. Peliputan dilakukan lewat izin dan pendampingan.
 
@@ -481,9 +481,9 @@ Wartawan ingin memotret wajah penghuni untuk berita. Sikap petugas yang tepat ad
 Seorang penghuni tersedak dan tidak dapat berbicara. Pertolongan pertama yang tepat adalah ….
 - menunggu sampai ia batuk sendiri
 - memberinya minum banyak air
-- membaringkannya telentang dan pergi mencari bantuan
+- membaringkannya telentang dan pergi mencari bantuan ke ruang kesehatan
 - memasukkan jari sedalam mungkin ke tenggorokannya
-* memberikan tepukan punggung dan hentakan perut sampai bendanya keluar, sambil memanggil tenaga kesehatan
+* memberikan tepukan punggung dan hentakan perut sambil memanggil bantuan
 > Orang yang tidak dapat berbicara atau batuk mengalami sumbatan berat dan perlu ditolong saat itu juga.
 
 ## skb.pemasyarakatan | Pertolongan dan kedaruratan
@@ -491,8 +491,8 @@ Beberapa penghuni satu kamar batuk lebih dari dua minggu dan berat badannya turu
 - memberi obat batuk dari warung
 - menunggu sampai semua penghuni sakit
 - melarang mereka keluar untuk berjemur
-- memindahkan mereka ke kamar lain yang penuh
-* melaporkannya kepada petugas kesehatan untuk pemeriksaan tuberkulosis dan memperbaiki sirkulasi udara
+- memindahkan mereka ke kamar lain yang penuh supaya kamarnya dibersihkan
+* melaporkannya kepada petugas kesehatan untuk pemeriksaan tuberkulosis
 > Tuberkulosis mudah menular di ruang padat. Penemuan dini melindungi penghuni dan petugas.
 
 ## skb.pemasyarakatan | Pertolongan dan kedaruratan
@@ -501,5 +501,5 @@ Seorang penghuni baru gemetar, berkeringat, dan gelisah beberapa jam setelah ber
 - memintanya berolahraga
 * segera menghubungi tenaga kesehatan dan mengawasinya
 - menganggapnya berpura-pura
-- mengurungnya sendirian tanpa pengawasan
+- mengurungnya sendirian tanpa pengawasan sampai tenang
 > Gejala putus zat dapat berbahaya dan perlu penilaian medis.

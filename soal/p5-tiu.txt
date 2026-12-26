@@ -58,11 +58,11 @@ Kesimpulan yang paling tepat adalah ….
 ## tiu.induktif
 Petugas memeriksa 10 karung beras bantuan yang dipilih secara acak dari 500 karung, dan semuanya sesuai berat yang tertera.
 Kesimpulan yang paling tepat adalah ….
-* Kemungkinan besar sebagian besar karung beras bantuan itu sesuai berat, walaupun belum pasti semuanya.
+* Sebagian besar karung kemungkinan sesuai berat, walaupun belum pasti semuanya.
 - Semua 500 karung pasti sesuai berat.
 - Pemeriksaan berikutnya tidak perlu dilakukan.
-- Karung yang tidak diperiksa pasti kurang berat.
-- Pemasok beras selalu jujur dalam setiap pengiriman.
+- Karung yang tidak diperiksa pasti kurang berat karena tidak dipilih oleh petugas.
+- Pemasok beras itu selalu jujur dalam setiap pengiriman bantuan ke daerah mana pun.
 > Sampel acak memberi petunjuk yang kuat, tetapi tidak menjamin seluruh karung. Kesimpulan yang tepat bersifat kemungkinan, bukan kepastian.
 
 ## tiu.induktif

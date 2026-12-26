@@ -70,8 +70,8 @@ Kesimpulan yang paling didukung adalah ….
 Seorang pelatih mencatat bahwa atlet yang tidur kurang dari enam jam lebih sering cedera daripada atlet yang tidur delapan jam. Ia ingin membuktikan bahwa kurang tidur meningkatkan risiko cedera.
 Keterangan yang paling perlu ia periksa adalah ….
 - di mana pertandingan berikutnya diadakan
-- apakah cedera terjadi pada pagi hari
-- apakah atlet menyukai tempat tidurnya
+- apakah cedera lebih banyak terjadi pada pagi atau sore hari
+- apakah atlet menyukai tempat tidur yang mereka pakai
 * apakah kedua kelompok berlatih dengan porsi yang sama
 - berapa jumlah pelatih di klub itu
 > Bila atlet yang kurang tidur juga berlatih lebih berat, cederanya bisa disebabkan latihan. Porsi latihan harus sama agar perbandingannya adil.

@@ -48,11 +48,11 @@ Kesimpulan yang tepat adalah ….
 ## tiu.induktif
 Sebuah kota melarang kantong plastik. Setahun kemudian sampah plastik yang tersangkut di sungai berkurang 20 persen. Wali kota menyimpulkan larangan itu berhasil.
 Pernyataan yang paling melemahkan kesimpulan itu adalah ….
-- Petugas mencatat sampah sungai setiap bulan.
+- Petugas kebersihan mencatat jumlah sampah plastik di sungai itu setiap akhir bulan.
 - Kota lain ingin meniru larangan itu.
-- Beberapa toko mengganti kantong plastik dengan kantong kertas.
+- Beberapa toko di kota itu mengganti kantong plastiknya dengan kantong kertas tebal.
 - Warga mendukung larangan itu.
-* Curah hujan tahun itu jauh lebih rendah sehingga lebih sedikit sampah terbawa ke sungai.
+* Curah hujan tahun itu jauh lebih rendah sehingga lebih sedikit sampah yang hanyut.
 > Bila hujan berkurang, sampah di sungai bisa berkurang tanpa larangan. Penyebab lain itu melemahkan kesimpulan.
 
 ## tiu.induktif

@@ -28,8 +28,8 @@ Jika lampu taman menyala, ada petugas yang berjaga.
 Malam ini lampu taman tidak menyala.
 Kesimpulan yang tepat adalah ….
 * Tidak dapat dipastikan apakah ada petugas yang berjaga.
-- Malam ini tidak ada petugas yang berjaga.
-- Malam ini ada petugas yang berjaga.
+- Malam ini tidak ada petugas yang berjaga di sekitar taman itu.
+- Malam ini ada petugas yang berjaga walaupun lampunya padam.
 - Lampu taman sedang rusak.
 - Petugas mematikan lampu taman.
 > Mengingkari sebab tidak memastikan akibatnya. Petugas bisa saja tetap berjaga walau lampu padam, sehingga tidak ada kesimpulan pasti.
@@ -48,30 +48,30 @@ Kesimpulan yang tepat adalah ….
 ## tiu.induktif
 Tiga kantor kecamatan yang memasang layar antrean digital mencatat penurunan keluhan tentang antrean, sedangkan kecamatan lain yang belum memasangnya tidak mengalami perubahan.
 Kesimpulan yang paling tepat adalah ….
-* Layar antrean digital cenderung mengurangi keluhan antrean di kantor kecamatan.
+* Layar antrean digital cenderung mengurangi keluhan tentang antrean.
 - Semua keluhan warga disebabkan antrean.
-- Kecamatan yang belum memasang layar pelayanannya buruk.
-- Layar antrean digital pasti menghapus keluhan di mana pun.
+- Kecamatan yang belum memasang layar digital pasti buruk pelayanannya.
+- Layar antrean digital pasti menghapus semua keluhan warga di mana pun.
 - Warga lebih menyukai kantor kecamatan yang modern.
 > Data mendukung kecenderungan yang terbatas pada keluhan antrean, bukan klaim mutlak atau kesimpulan di luar data.
 
 ## tiu.induktif
 Survei kepuasan layanan diisi oleh 50 warga yang datang pada Sabtu pagi, dan 90 persen menyatakan puas.
 Pernyataan yang paling tepat tentang hasil survei tersebut adalah ….
-* Hasil survei menggambarkan kepuasan warga yang datang Sabtu pagi, belum tentu seluruh pengguna layanan.
-- Sembilan puluh persen seluruh warga puas terhadap layanan.
+* Survei itu menggambarkan warga yang datang Sabtu pagi, belum tentu semua warga.
+- Sembilan puluh persen dari seluruh warga di daerah itu puas terhadap layanannya.
 - Layanan tidak memerlukan perbaikan apa pun.
 - Hari Sabtu adalah hari dengan layanan terbaik.
-- Warga yang datang di hari lain tidak puas.
+- Warga yang datang pada hari lain tidak puas karena petugasnya selalu lebih sedikit.
 > Sampel hanya mewakili kelompok yang disurvei. Generalisasi ke semua pengguna memerlukan sampel yang lebih beragam.
 
 ## tiu.induktif
 Kabupaten A dan Kabupaten B memiliki jumlah penduduk, luas lahan pertanian, dan curah hujan yang mirip. Kabupaten A berhasil menaikkan produksi jagung setelah membangun embung di desa-desa.
 Kesimpulan yang paling masuk akal adalah ….
-* Kabupaten B kemungkinan dapat menaikkan produksi jagung bila membangun embung desa.
-- Kabupaten B pasti berhasil menaikkan produksi jagung tahun ini.
+* Kabupaten B kemungkinan dapat menaikkan produksi jagung dengan membangun embung.
+- Kabupaten B pasti berhasil menaikkan produksi jagung tahun ini walaupun tanpa embung.
 - Kabupaten A lebih maju daripada Kabupaten B dalam segala hal.
-- Embung adalah satu-satunya cara menaikkan produksi jagung.
+- Embung adalah satu-satunya cara menaikkan produksi jagung di semua kabupaten lainnya.
 - Kabupaten B tidak memerlukan embung.
 > Analogi induktif: karena kondisi kedua kabupaten mirip, hasil di A mungkin terjadi di B. Kata "kemungkinan" menjaga kesimpulan tetap terukur.
 

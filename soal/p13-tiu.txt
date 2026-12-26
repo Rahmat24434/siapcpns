@@ -52,9 +52,9 @@ Sebuah perpustakaan memperpanjang jam buka sampai pukul 21.00. Selama tiga bulan
 Kesimpulan yang paling didukung adalah ….
 * Banyak calon pengunjung sebelumnya terhalang jam tutup yang terlalu awal.
 - Semua pengunjung malam adalah mahasiswa.
-- Jam buka 24 jam akan melipatgandakan pengunjung.
+- Jam buka 24 jam pasti akan melipatgandakan jumlah pengunjung perpustakaan.
 - Pengunjung pagi pindah ke malam hari.
-- Koleksi buku perpustakaan bertambah banyak.
+- Koleksi buku perpustakaan bertambah banyak sejak jam bukanya diperpanjang.
 > Tambahan pengunjung muncul pada jam yang baru dibuka, jadi jam layanan sebelumnya memang membatasi mereka.
 
 ## tiu.induktif
@@ -62,7 +62,7 @@ Sebuah sekolah menyediakan sarapan gratis. Setahun kemudian nilai matematika sis
 Pernyataan yang paling memperkuat kesimpulan itu adalah ….
 - Siswa menyukai menu sarapannya.
 * Siswa yang jarang ikut sarapan di sekolah itu nilainya hampir tidak berubah.
-- Guru matematika di sekolah itu diganti pada tahun yang sama.
+- Guru matematika di sekolah itu diganti dengan yang lebih baik pada tahun yang sama.
 - Sarapan gratis menambah pengeluaran sekolah.
 - Nilai matematika di semua sekolah lain juga naik 9 poin.
 > Perbandingan dengan siswa yang jarang sarapan menunjukkan kenaikan itu berkaitan dengan sarapan. Pergantian guru atau kenaikan di semua sekolah justru melemahkannya.
@@ -71,9 +71,9 @@ Pernyataan yang paling memperkuat kesimpulan itu adalah ….
 Tiga tahun berturut-turut, petani yang menanam varietas baru memanen 6,1; 6,3; dan 6,2 ton per hektare. Petani dengan varietas lama memanen 5,0; 5,1; dan 5,0 ton per hektare pada lahan, pupuk, dan air yang serupa.
 Kesimpulan yang paling didukung adalah ….
 - Harga jual varietas baru lebih tinggi.
-- Varietas lama tidak layak ditanam di mana pun.
+- Varietas lama tidak layak lagi ditanam oleh petani di daerah mana pun juga.
 - Petani varietas lama kurang berpengalaman.
-- Varietas baru akan menghasilkan 7 ton tahun depan.
+- Varietas baru pasti akan menghasilkan 7 ton per hektare pada tahun depan.
 * Varietas baru memberi hasil lebih tinggi pada kondisi tanam yang serupa.
 > Selisihnya tetap sekitar satu ton selama tiga tahun, sedangkan lahan, pupuk, dan airnya serupa.
 

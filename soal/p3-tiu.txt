@@ -46,31 +46,31 @@ Ingkaran dari pernyataan "Harga beras naik dan pasokan beras berkurang" adalah �
 ## tiu.induktif
 Lima kelurahan yang menerapkan pemilahan sampah dari rumah tangga mengalami penurunan biaya angkut sampah, sedangkan kelurahan yang belum menerapkannya tidak mengalami penurunan.
 Kesimpulan yang paling tepat adalah ….
-* Pemilahan sampah dari rumah tangga cenderung menurunkan biaya angkut sampah kelurahan.
-- Semua kelurahan pasti menghemat anggaran bila memilah sampah.
+* Pemilahan sampah dari rumah tangga cenderung menurunkan biaya angkutnya.
+- Semua kelurahan pasti menghemat anggaran lebih dari separuh bila memilah sampah.
 - Sampah kelurahan hanya berasal dari rumah tangga.
-- Kelurahan yang belum memilah sampah boros anggaran.
+- Kelurahan yang belum memilah sampah selalu boros dalam memakai seluruh anggarannya.
 - Biaya angkut tidak dipengaruhi jumlah sampah.
 > Perbandingan dua kelompok kelurahan mendukung kecenderungan, bukan kepastian atau klaim lain yang tidak diamati.
 
 ## tiu.induktif
 Dalam tiga tahun terakhir, jumlah pendaftar beasiswa daerah selalu meningkat pada tahun ketika pengumuman disebarkan melalui media sosial selain melalui surat ke sekolah.
 Kesimpulan yang paling didukung informasi tersebut adalah ….
-* Pengumuman melalui media sosial cenderung menjangkau lebih banyak calon pendaftar.
-- Surat ke sekolah tidak pernah dibaca siswa.
+* Pengumuman di media sosial cenderung menjangkau lebih banyak pendaftar.
+- Surat yang dikirim ke sekolah tidak pernah dibaca oleh siswa maupun gurunya.
 - Semua siswa menggunakan media sosial.
 - Beasiswa daerah makin mudah diperoleh.
-- Jumlah penerima beasiswa juga ikut meningkat.
+- Jumlah penerima beasiswa daerah juga ikut meningkat setiap tahun sejak saat itu.
 > Data hanya berbicara tentang jumlah pendaftar dan saluran pengumuman, sehingga kesimpulan yang tepat terbatas pada hubungan keduanya.
 
 ## tiu.induktif
 Data puskesmas menunjukkan kasus diare pada anak meningkat setiap musim hujan selama empat tahun terakhir, terutama di desa yang belum memiliki akses air bersih.
 Kesimpulan yang paling tepat adalah ….
-* Musim hujan dan keterbatasan akses air bersih berkaitan dengan meningkatnya kasus diare pada anak.
+* Musim hujan dan kurangnya air bersih berkaitan dengan naiknya kasus diare anak.
 - Air hujan adalah penyebab utama diare.
-- Desa yang memiliki akses air bersih bebas dari diare.
+- Desa yang memiliki akses air bersih pasti bebas dari kasus diare sepanjang tahun.
 - Diare hanya menyerang anak-anak.
-- Puskesmas kekurangan obat setiap musim hujan.
+- Puskesmas selalu kekurangan obat diare setiap kali musim hujan datang di desa itu.
 > Pola berulang menunjukkan keterkaitan dua faktor dengan kenaikan kasus, tanpa menetapkan satu penyebab tunggal atau klaim mutlak.
 
 ## tiu.analitis

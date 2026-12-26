@@ -11,7 +11,7 @@ Manggala Agni adalah satuan yang bertugas dalam bidang ….
 
 ## skb.manggala | Dasar pengendalian kebakaran
 Tiga tahap pengendalian kebakaran hutan dan lahan adalah ….
-- penyelidikan, penyidikan, dan penuntutan
+- penyelidikan, penyidikan, penuntutan, dan persidangan
 - pengumuman, pendaftaran, dan seleksi
 - penanaman, pemeliharaan, dan pemanenan
 * pencegahan, pemadaman, dan penanganan pascakebakaran
@@ -20,10 +20,10 @@ Tiga tahap pengendalian kebakaran hutan dan lahan adalah ….
 
 ## skb.manggala | Dasar pengendalian kebakaran
 Prinsip kerja pemadaman yang menghilangkan unsur panas dari segitiga api adalah ….
-- menutup api dengan tanah
+- menutup api dengan tanah supaya udaranya habis
 * menyiramkan air ke bahan yang terbakar
 - membuat sekat bakar
-- memindahkan bahan bakar ringan
+- memindahkan bahan bakar ringan di sekitarnya
 - menebang pohon di depan api
 > Menutup dengan tanah mengurangi oksigen, sedangkan sekat bakar memutus bahan bakar.
 
@@ -60,7 +60,7 @@ Sistem peringkat bahaya kebakaran dipakai untuk ….
 * memperkirakan tingkat kerawanan berdasarkan cuaca dan bahan bakar
 - mengukur luas hutan
 - memilih jenis tanaman hutan
-- menghitung kerugian setelah kebakaran
+- menghitung kerugian negara dan perusahaan setelah terjadi kebakaran
 > Peringkat bahaya membantu memutuskan kapan patroli ditingkatkan dan kapan pembakaran sama sekali dilarang.
 
 ## skb.manggala | Pencegahan
@@ -83,10 +83,10 @@ Di lahan gambut, sekat kanal dibangun untuk ….
 
 ## skb.manggala | Pencegahan
 Musim kemarau panjang akan datang. Kegiatan pencegahan yang paling tepat dilakukan sekarang adalah ….
-- membagikan korek api kepada petani
+- membagikan korek api kepada petani supaya lahannya cepat bersih
 - mengurangi jadwal patroli
 - mengeringkan kanal
-- menunggu titik panas muncul
+- menunggu titik panas muncul di layar pemantauan
 * memeriksa embung, membersihkan sekat bakar, dan menyuluh warga
 > Sumber air, sekat bakar, dan kesadaran warga disiapkan sebelum musim kering tiba.
 
@@ -94,9 +94,9 @@ Musim kemarau panjang akan datang. Kegiatan pencegahan yang paling tepat dilakuk
 Petani ingin membersihkan lahan tanpa membakar. Saran yang paling sesuai adalah ….
 - membuangnya ke sungai
 - membakarnya pada malam hari
-- menyiramnya dengan bahan bakar
+- menyiramnya dengan bahan bakar minyak bekas
 * mencacah sisa tanaman menjadi kompos atau mulsa
-- membiarkan api kecil tanpa penjagaan
+- membiarkan api kecil menyala tanpa dijaga di tepinya
 > Pembukaan lahan tanpa bakar mengembalikan unsur hara ke tanah dan menghilangkan risiko api menjalar.
 
 ## skb.manggala | Pencegahan
@@ -113,7 +113,7 @@ Pesan penyuluhan yang paling mudah diterima petani adalah ….
 - memakai istilah teknis bahasa Inggris
 - menakut-nakuti dengan hukuman saja
 - membacakan seluruh isi undang-undang
-- menyalahkan petani sebagai penyebab asap
+- menyalahkan petani sebagai satu-satunya penyebab bencana asap
 * menunjukkan contoh lahan tanpa bakar yang hasil panennya baik
 > Contoh nyata dari tetangga sendiri lebih meyakinkan daripada larangan.
 
@@ -141,60 +141,60 @@ Menara pengamat api sebaiknya dibangun di ….
 * tempat tinggi dengan pandangan luas ke daerah rawan
 - tengah permukiman
 - dekat jalan raya yang ramai
-- lembah yang terlindung angin
+- lembah yang terlindung angin dan dekat sumber air
 > Pandangan yang luas membuat asap terlihat sejak awal.
 
 ## skb.manggala | Deteksi dini
 Patroli terpadu pencegahan kebakaran melibatkan Manggala Agni, TNI, Polri, dan masyarakat. Keunggulan utamanya adalah ….
 - biaya kebakaran ditanggung warga
 * jangkauan lebih luas dan pesan kepada warga lebih kuat
-- semua petugas mendapat libur tambahan
+- semua petugas mendapat libur tambahan setelah bertugas
 - pelaku bisa dihukum di tempat
 - tidak memerlukan rencana
 > Kerja bersama memperluas jangkauan, menyatukan pesan, dan mempercepat tindakan bila ada api.
 
 ## skb.manggala | Pemadaman
 Pemadaman langsung dilakukan dengan cara ….
-- menunggu api mencapai sungai
+- menunggu api mencapai sungai atau jalan besar
 - membakar lahan di sekitar pos
-- membuat sekat jauh di depan api
+- membuat sekat bakar jauh di depan jalur api
 - mengungsikan satwa
 * menyerang tepi api memakai air atau alat pemukul
 > Serangan langsung dipilih bila api masih kecil dan aman didekati.
 
 ## skb.manggala | Pemadaman
 Api besar dengan nyala tinggi tidak memungkinkan petugas mendekat. Cara yang paling tepat adalah ….
-* pemadaman tidak langsung dengan membuat sekat di depan jalur api
+* pemadaman tidak langsung dengan sekat di depan jalur api
 - memukul api dari depan
-- menyiram dari arah datangnya api
+- menyiramnya dari arah datangnya api dengan satu selang pendek
 - meninggalkan lokasi tanpa laporan
 - berlari menembus api
 > Sekat bakar atau pembakaran balik oleh tim terlatih memutus bahan bakar dari jarak yang aman.
 
 ## skb.manggala | Pemadaman
 Setelah nyala api padam, regu memeriksa dan menyiram bara yang tersisa. Kegiatan ini disebut ….
-- pemetaan partisipatif
+- pemetaan partisipatif bersama warga
 - pengerahan awal
 - pengarahan regu
 * pembersihan sisa api (mopping up)
-- pembakaran balik
+- pembakaran balik (backfiring)
 > Bara yang tertinggal dapat menyala lagi, terutama di gambut dan batang kayu.
 
 ## skb.manggala | Pemadaman
 Alat yang dipakai untuk memukul api permukaan pada rumput adalah ….
 * gepyok atau pemukul api
 - cangkul gambut
-- gergaji mesin
+- gergaji mesin berbilah panjang
 - meteran
 - kompas
 > Gepyok menekan api dan mengurangi oksigen. Alat ini dipakai pada api rendah dengan bahan bakar halus.
 
 ## skb.manggala | Pemadaman
 Sumber air berada jauh dari lokasi kebakaran. Cara mengalirkan air yang paling tepat adalah ….
-- menggali sumur baru di tengah api
+- menggali sumur baru di tengah daerah yang terbakar
 - menunggu hujan
 * memasang pompa dan selang secara berantai (relay)
-- memakai satu pompa tanpa selang
+- memakai satu pompa besar tanpa selang tambahan
 - membawa air dengan botol minum
 > Pompa berantai menjaga tekanan air pada jarak jauh atau medan yang menanjak.
 
@@ -209,7 +209,7 @@ Water bombing dari helikopter paling efektif bila ….
 
 ## skb.manggala | Keselamatan
 Sebelum memadamkan api, setiap regu harus menetapkan ….
-- jadwal makan siang
+- jadwal makan siang, giliran istirahat, dan tempat berfoto
 * pengamat, komunikasi, jalur penyelamatan, dan daerah aman
 - pemenang regu
 - warna seragam
@@ -218,10 +218,10 @@ Sebelum memadamkan api, setiap regu harus menetapkan ….
 
 ## skb.manggala | Keselamatan
 Pakaian yang paling aman bagi petugas pemadam di hutan adalah ….
-- kaus tipis dan sandal
+- kaus tipis, celana panjang jin, sandal gunung, dan masker kain
 * baju lengan panjang tahan panas, sepatu bot, sarung tangan, dan helm
 - jaket plastik
-- pakaian berbahan nilon
+- pakaian berbahan nilon yang ringan, sepatu kets, dan topi
 - celana pendek
 > Bahan sintetis seperti nilon mudah meleleh dan melekat di kulit saat terkena panas.
 
@@ -237,7 +237,7 @@ Seorang petugas tampak bingung, kulitnya panas, dan berhenti berkeringat. Kemung
 ## skb.manggala | Keselamatan
 Angin tiba-tiba berubah arah menuju regu Anda. Tindakan pertama ketua regu adalah ….
 - mengambil foto untuk laporan
-- meminta regu tetap di tempat
+- meminta regu tetap di tempat sambil menunggu perintah
 - mengejar tepi api
 * memerintahkan regu mundur lewat jalur penyelamatan
 - mengirim satu orang ke depan api
@@ -246,7 +246,7 @@ Angin tiba-tiba berubah arah menuju regu Anda. Tindakan pertama ketua regu adala
 ## skb.manggala | Keselamatan
 Asap tebal paling berbahaya bagi petugas karena mengandung karbon monoksida yang ….
 - mengubah warna rambut
-- menurunkan suhu tubuh
+- menurunkan suhu tubuh sampai petugas menggigil
 - menambah tenaga
 - membuat pakaian kotor
 * mengurangi kemampuan darah membawa oksigen
@@ -254,7 +254,7 @@ Asap tebal paling berbahaya bagi petugas karena mengandung karbon monoksida yang
 
 ## skb.manggala | Pascakebakaran
 Kegiatan pertama setelah kebakaran padam adalah ….
-- langsung menanam seluruh lahan
+- langsung menanam seluruh lahan sebelum musim hujan berikutnya
 - menjual kayu sisa kebakaran
 * memeriksa dan memetakan luas serta tingkat kerusakan areal
 - menutup laporan tanpa data
@@ -266,7 +266,7 @@ Areal bekas kebakaran sering ditandai garis batas oleh petugas karena ….
 - petugas ingin beristirahat di sana
 - warnanya berbeda
 - akan dijadikan tempat parkir
-- lahannya akan segera dijual
+- lahannya akan segera dijual kepada perusahaan yang berminat
 * dapat menjadi tempat kejadian perkara yang diperiksa penyidik
 > Penyebab dan pelakunya perlu diselidiki. Keadaan lokasi dijaga agar buktinya tidak hilang.
 
@@ -276,7 +276,7 @@ Tanaman yang dipilih untuk rehabilitasi lahan bekas terbakar sebaiknya ….
 * jenis setempat yang sesuai tanah dan cepat menutup lahan
 - tanaman yang mudah terbakar
 - jenis asing yang paling mahal
-- jenis yang memerlukan banyak pupuk kimia
+- jenis asing yang memerlukan banyak air dan pupuk kimia
 > Jenis setempat lebih mudah tumbuh, melindungi tanah dari erosi, dan mengembalikan ekosistem.
 
 ## skb.manggala | Hukum
@@ -294,15 +294,15 @@ Perusahaan membiarkan lahannya terbakar dan tidak memiliki sarana pemadaman. Men
 - tidak wajib melapor
 - boleh menyalahkan cuaca
 * dapat dimintai pertanggungjawaban atas kebakaran di areal kerjanya
-- bebas karena api berasal dari luar
+- bebas dari tanggung jawab karena apinya berasal dari luar areal
 > Pemegang izin wajib mencegah dan memadamkan kebakaran di areal kerjanya serta menyediakan sarana dan petugas.
 
 ## skb.manggala | Hukum
 Peraturan daerah mengizinkan pembakaran terbatas oleh peladang tradisional dengan syarat tertentu. Peran petugas di lapangan adalah ….
-* memastikan syaratnya dipenuhi dan membantu pengawasan agar api tidak menjalar
+* memastikan syaratnya dipenuhi dan membantu mengawasi apinya
 - membiarkannya tanpa pengawasan
 - ikut membakar lahan
-- melarangnya tanpa membaca aturan
+- melarangnya tanpa membaca aturan yang berlaku di daerah itu
 - memungut bayaran untuk izin
 > Kearifan lokal dihormati selama syaratnya terpenuhi, misalnya luas terbatas, sekat bakar, dan penjagaan.
 
@@ -312,7 +312,7 @@ Pada lereng, api umumnya merambat lebih cepat ke arah ….
 - samping, karena angin tidak berpengaruh
 - bawah, karena tertarik gravitasi
 * atas, karena bahan bakar di atasnya lebih dulu terpanaskan
-- mana saja dengan kecepatan yang sama
+- mana saja dengan kecepatan yang sama seperti di tanah datar
 > Udara panas naik dan mengeringkan bahan bakar di lereng atas, sehingga rambatannya makin cepat.
 
 ## skb.manggala | Dasar pengendalian kebakaran
@@ -338,7 +338,7 @@ Dalam satu hari, risiko kebakaran biasanya paling tinggi pada ….
 - pagi, ketika tanah masih basah
 - malam, ketika angin tenang
 * siang sampai sore, ketika suhu tinggi dan udara kering
-- waktu mana pun dengan risiko yang sama
+- waktu mana pun, karena risikonya selalu sama sepanjang hari
 - dini hari, ketika embun turun
 > Kelembapan udara paling rendah pada siang sampai sore, sehingga bahan bakar halus cepat mengering.
 
@@ -366,7 +366,7 @@ Operasi modifikasi cuaca pada musim kemarau dilakukan dengan menyemai garam ke a
 - menyuburkan tanah gambut
 - mengurangi kecepatan angin
 * mempercepat turunnya hujan di daerah rawan kebakaran
-- menghilangkan awan supaya cuaca cerah
+- menghilangkan awan supaya cuaca tetap cerah dan kering
 > Butiran garam membantu butir air di awan membesar lalu turun sebagai hujan. Cara ini membutuhkan awan yang cukup.
 
 ## skb.manggala | Pencegahan
@@ -375,7 +375,7 @@ Dalam sistem peringkat bahaya kebakaran, kode kekeringan (drought code) menggamb
 - luas lahan yang sudah terbakar
 - jumlah petugas yang tersedia
 * kekeringan lapisan bahan organik yang dalam, misalnya gambut
-- jumlah titik panas dalam sehari
+- jumlah titik panas yang terpantau satelit dalam satu hari
 > Nilai yang tinggi menandakan potensi asap dan kebakaran bawah. Bahan bakar halus digambarkan oleh kode lain.
 
 ## skb.manggala | Deteksi dini
@@ -393,7 +393,7 @@ Sebuah titik panas memiliki tingkat kepercayaan tinggi. Artinya ….
 - api pasti sudah padam
 - lokasinya selalu berada di hutan lindung
 * kemungkinan besar terjadi kebakaran, dan pengecekan lapangan didahulukan
-- luas kebakarannya pasti lebih dari 100 hektare
+- luas kebakarannya pasti lebih dari 100 hektare dan perlu helikopter
 > Tingkat kepercayaan membantu menentukan urutan pengecekan. Kepastiannya tetap diperoleh di lapangan.
 
 ## skb.manggala | Deteksi dini
@@ -409,17 +409,17 @@ Koordinat 2°30' LS sama dengan … derajat desimal.
 Laporan warga tentang asap paling berguna bila memuat ….
 - foto yang diambil minggu lalu
 - nama semua pemilik lahan
-- pendapat tentang penyebabnya saja
+- pendapat tentang penyebabnya dan siapa yang harus dihukum
 - perkiraan biaya pemadaman
 * lokasi, waktu, arah asap, dan nomor yang dapat dihubungi
 > Keterangan itu cukup untuk mengirim regu ke tempat yang tepat dan menghubungi pelapor kembali.
 
 ## skb.manggala | Pemadaman
 Dua pompa disusun seri pada jalur air yang sangat menanjak. Keuntungan susunan itu adalah ….
-* tekanan air bertambah sehingga dapat mencapai tempat yang lebih tinggi
+* tekanan air bertambah sehingga mencapai tempat lebih tinggi
 - air tidak perlu disaring
 - pompa tidak perlu dijaga
-- diameter selang dapat diperkecil tanpa batas
+- diameter selang dapat diperkecil tanpa batas di sepanjang jalur
 - jumlah bahan bakar pompa berkurang separuh
 > Susunan seri menambah tekanan. Susunan paralel menambah debit air.
 
@@ -429,14 +429,14 @@ Alat semprot punggung (jufa) paling cocok dipakai untuk ….
 - menggali sekat bakar
 * api kecil dan pembersihan bara di tempat yang jauh dari sumber air
 - kebakaran tajuk yang luas
-- mengalirkan air sejauh beberapa kilometer
+- mengalirkan air sejauh beberapa kilometer dari sungai ke lokasi api
 > Isinya sekitar 20 liter dan dibawa seorang petugas, sehingga hemat air dan mudah dipindahkan.
 
 ## skb.manggala | Pemadaman
 Busa pemadam dicampurkan ke air terutama karena ….
 - menaikkan suhu air
 * membuat air lebih meresap dan lebih lama menempel pada bahan bakar
-- membuat air berwarna sehingga mudah difoto
+- membuat air berwarna sehingga mudah difoto dan dilihat dari udara
 - menggantikan semua kebutuhan air
 - membuat selang tidak dapat bocor
 > Air biasa cepat mengalir. Dengan busa, sedikit air dapat mendinginkan bahan bakar lebih lama.
@@ -445,7 +445,7 @@ Busa pemadam dicampurkan ke air terutama karena ….
 Ilaran api yang baik dibuat dengan cara ….
 - menumpuk daun kering di tengah jalur
 * membersihkan bahan bakar sampai tanah mineralnya terlihat
-- membuatnya berbelok tajam di puncak lereng
+- membuatnya berbelok tajam di puncak lereng yang paling curam
 - menanami jalur dengan rumput
 - menyiram jalur satu kali lalu ditinggalkan
 > Api permukaan berhenti bila tidak ada bahan bakar. Sisa tebasan dibuang ke sisi yang tidak terbakar.
@@ -456,7 +456,7 @@ Api di lahan gambut telah padam di permukaan, tetapi asap putih masih keluar dar
 * menyuntikkan air ke dalam gambut sampai lapisan bawahnya dingin
 - menunggu sampai malam hari
 - menyalakan api balik di atasnya
-- meninggalkannya karena apinya sudah tidak terlihat
+- meninggalkannya karena apinya sudah tidak terlihat di permukaan
 > Asap menandakan bara di bawah permukaan. Penyuntikan air dan pengecekan suhu mencegah api menyala kembali.
 
 ## skb.manggala | Keselamatan
@@ -483,7 +483,7 @@ Lengan petugas terkena luka bakar ringan. Pertolongan pertama yang benar adalah 
 * mengalirinya dengan air mengalir bersuhu ruang sekitar 20 menit
 - menempelkan es batu langsung pada luka
 - memecahkan lepuhnya
-- membalutnya dengan kapas kering yang ketat
+- membalutnya dengan kapas kering yang ketat supaya tidak melepuh
 > Air mengalir mendinginkan jaringan tanpa merusaknya. Es dan pasta gigi dapat memperparah luka.
 
 ## skb.manggala | Keselamatan
@@ -543,7 +543,7 @@ Larangan membuka lahan dengan cara membakar dalam UU Nomor 32 Tahun 2009 terdapa
 ## skb.manggala | Hukum
 Selain pidana, perusahaan yang areal kerjanya terbakar karena kelalaian dapat dikenai ….
 - pembebasan pajak
-- perpanjangan izin otomatis
+- perpanjangan izin otomatis sambil menunggu hasil pemeriksaan
 - penghargaan lingkungan
 - kenaikan pangkat pengurusnya
 * sanksi administratif, seperti pembekuan atau pencabutan izin
