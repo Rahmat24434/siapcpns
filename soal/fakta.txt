@@ -1,0 +1,863 @@
+# SiapCPNS — tabel fakta untuk soal hafalan otomatis dan kartu hafalan.
+# Baris @ membuka kelompok: @kunci | materi TWK | judul. Baris lain: kolom dipisah tanda |. Boleh ditambah tanpa build.
+
+@pasal | uud | Pasal UUD 1945
+1 ayat (1) | Negara Indonesia ialah negara kesatuan yang berbentuk republik
+1 ayat (2) | Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar
+1 ayat (3) | Negara Indonesia adalah negara hukum
+2 ayat (1) | MPR terdiri atas anggota DPR dan anggota DPD yang dipilih melalui pemilihan umum
+3 ayat (1) | MPR berwenang mengubah dan menetapkan Undang-Undang Dasar
+3 ayat (2) | MPR melantik Presiden dan/atau Wakil Presiden
+4 ayat (1) | Presiden memegang kekuasaan pemerintahan menurut Undang-Undang Dasar
+4 ayat (2) | Presiden dibantu oleh satu orang Wakil Presiden
+5 ayat (1) | Presiden berhak mengajukan rancangan undang-undang kepada DPR
+5 ayat (2) | Presiden menetapkan peraturan pemerintah untuk menjalankan undang-undang
+6A ayat (1) | Presiden dan Wakil Presiden dipilih dalam satu pasangan secara langsung oleh rakyat
+7 | Presiden dan Wakil Presiden menjabat lima tahun dan dapat dipilih kembali hanya untuk satu kali masa jabatan
+7A | Presiden dapat diberhentikan dalam masa jabatannya oleh MPR atas usul DPR
+7C | Presiden tidak dapat membekukan dan/atau membubarkan DPR
+8 ayat (1) | Wakil Presiden menggantikan Presiden yang mangkat atau berhenti sampai habis masa jabatannya
+10 | Presiden memegang kekuasaan tertinggi atas Angkatan Darat, Angkatan Laut, dan Angkatan Udara
+11 ayat (1) | Presiden dengan persetujuan DPR menyatakan perang, membuat perdamaian, dan perjanjian dengan negara lain
+12 | Presiden menyatakan keadaan bahaya
+13 ayat (1) | Presiden mengangkat duta dan konsul
+14 ayat (1) | Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung
+14 ayat (2) | Presiden memberi amnesti dan abolisi dengan memperhatikan pertimbangan DPR
+15 | Presiden memberi gelar, tanda jasa, dan tanda kehormatan
+16 | Presiden membentuk dewan pertimbangan yang bertugas memberikan nasihat dan pertimbangan
+17 ayat (1) | Presiden dibantu oleh menteri-menteri negara
+18 ayat (1) | NKRI dibagi atas daerah provinsi, dan daerah provinsi dibagi atas kabupaten dan kota
+18 ayat (4) | Gubernur, bupati, dan wali kota dipilih secara demokratis
+18 ayat (5) | Pemerintahan daerah menjalankan otonomi seluas-luasnya
+18B ayat (1) | Negara mengakui dan menghormati satuan pemerintahan daerah yang bersifat khusus atau istimewa
+18B ayat (2) | Negara mengakui dan menghormati kesatuan masyarakat hukum adat beserta hak tradisionalnya
+19 ayat (1) | Anggota DPR dipilih melalui pemilihan umum
+20 ayat (1) | DPR memegang kekuasaan membentuk undang-undang
+20 ayat (5) | RUU yang disetujui bersama tetapi tidak disahkan Presiden dalam 30 hari tetap sah menjadi undang-undang
+20A ayat (1) | DPR memiliki fungsi legislasi, fungsi anggaran, dan fungsi pengawasan
+20A ayat (2) | DPR mempunyai hak interpelasi, hak angket, dan hak menyatakan pendapat
+22 ayat (1) | Presiden berhak menetapkan perpu dalam hal ihwal kegentingan yang memaksa
+22C ayat (1) | Anggota DPD dipilih dari setiap provinsi melalui pemilihan umum
+22E ayat (1) | Pemilu dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali
+22E ayat (5) | Pemilu diselenggarakan oleh komisi pemilihan umum yang bersifat nasional, tetap, dan mandiri
+23 ayat (1) | APBN ditetapkan setiap tahun dengan undang-undang dan dilaksanakan secara terbuka
+23A | Pajak dan pungutan lain yang bersifat memaksa diatur dengan undang-undang
+23B | Macam dan harga mata uang ditetapkan dengan undang-undang
+23D | Negara memiliki suatu bank sentral yang independen
+23E ayat (1) | Pengelolaan keuangan negara diperiksa oleh satu Badan Pemeriksa Keuangan yang bebas dan mandiri
+23F ayat (1) | Anggota BPK dipilih oleh DPR dengan memperhatikan pertimbangan DPD
+24 ayat (1) | Kekuasaan kehakiman merupakan kekuasaan yang merdeka untuk menegakkan hukum dan keadilan
+24A ayat (1) | Mahkamah Agung berwenang mengadili pada tingkat kasasi
+24B ayat (1) | Komisi Yudisial bersifat mandiri dan berwenang mengusulkan pengangkatan hakim agung
+24C ayat (1) | Mahkamah Konstitusi berwenang menguji undang-undang terhadap Undang-Undang Dasar
+25A | NKRI adalah sebuah negara kepulauan yang berciri Nusantara
+26 ayat (1) | Warga negara ialah orang bangsa Indonesia asli dan bangsa lain yang disahkan dengan undang-undang
+27 ayat (1) | Segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan
+27 ayat (2) | Tiap warga negara berhak atas pekerjaan dan penghidupan yang layak bagi kemanusiaan
+27 ayat (3) | Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara
+28 | Kemerdekaan berserikat, berkumpul, dan mengeluarkan pikiran ditetapkan dengan undang-undang
+28A | Setiap orang berhak untuk hidup serta mempertahankan hidup dan kehidupannya
+28B ayat (1) | Setiap orang berhak membentuk keluarga melalui perkawinan yang sah
+28B ayat (2) | Setiap anak berhak atas kelangsungan hidup, tumbuh, dan berkembang serta perlindungan dari kekerasan
+28C ayat (1) | Setiap orang berhak mengembangkan diri dan memperoleh manfaat dari ilmu pengetahuan dan teknologi
+28D ayat (1) | Setiap orang berhak atas pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil
+28D ayat (3) | Setiap warga negara berhak memperoleh kesempatan yang sama dalam pemerintahan
+28E ayat (3) | Setiap orang berhak atas kebebasan berserikat, berkumpul, dan mengeluarkan pendapat
+28F | Setiap orang berhak berkomunikasi dan memperoleh informasi
+28G ayat (1) | Setiap orang berhak atas perlindungan diri pribadi, keluarga, kehormatan, martabat, dan harta benda
+28H ayat (1) | Setiap orang berhak bertempat tinggal, mendapat lingkungan hidup yang sehat, dan pelayanan kesehatan
+28H ayat (3) | Setiap orang berhak atas jaminan sosial
+28H ayat (4) | Setiap orang berhak mempunyai hak milik pribadi yang tidak boleh diambil alih sewenang-wenang
+28I ayat (4) | Perlindungan dan penegakan HAM adalah tanggung jawab negara, terutama pemerintah
+28J ayat (1) | Setiap orang wajib menghormati hak asasi manusia orang lain
+28J ayat (2) | Pelaksanaan hak dan kebebasan tunduk kepada pembatasan yang ditetapkan dengan undang-undang
+29 ayat (1) | Negara berdasar atas Ketuhanan Yang Maha Esa
+29 ayat (2) | Negara menjamin kemerdekaan tiap penduduk untuk memeluk agama dan beribadat
+30 ayat (1) | Tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara
+30 ayat (2) | Pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta
+31 ayat (1) | Setiap warga negara berhak mendapat pendidikan
+31 ayat (2) | Setiap warga negara wajib mengikuti pendidikan dasar dan pemerintah wajib membiayainya
+31 ayat (4) | Negara memprioritaskan anggaran pendidikan sekurang-kurangnya 20 persen dari APBN dan APBD
+32 ayat (1) | Negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia
+32 ayat (2) | Negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional
+33 ayat (1) | Perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan
+33 ayat (2) | Cabang produksi yang menguasai hajat hidup orang banyak dikuasai oleh negara
+33 ayat (3) | Bumi, air, dan kekayaan alam dikuasai negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat
+34 ayat (1) | Fakir miskin dan anak-anak yang telantar dipelihara oleh negara
+34 ayat (2) | Negara mengembangkan sistem jaminan sosial bagi seluruh rakyat
+34 ayat (3) | Negara bertanggung jawab atas penyediaan fasilitas pelayanan kesehatan dan pelayanan umum yang layak
+35 | Bendera negara Indonesia ialah Sang Merah Putih
+36 | Bahasa negara ialah bahasa Indonesia
+36A | Lambang negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika
+36B | Lagu kebangsaan ialah Indonesia Raya
+37 ayat (1) | Usul perubahan pasal UUD diajukan oleh sekurang-kurangnya sepertiga dari jumlah anggota MPR
+37 ayat (3) | Sidang MPR untuk mengubah pasal UUD dihadiri sekurang-kurangnya dua pertiga dari jumlah anggota MPR
+37 ayat (5) | Bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan
+
+@bab | uud | Bab dalam UUD 1945
+I | Bentuk dan Kedaulatan
+II | Majelis Permusyawaratan Rakyat
+III | Kekuasaan Pemerintahan Negara
+V | Kementerian Negara
+VI | Pemerintah Daerah
+VII | Dewan Perwakilan Rakyat
+VIIA | Dewan Perwakilan Daerah
+VIIB | Pemilihan Umum
+VIII | Hal Keuangan
+VIIIA | Badan Pemeriksa Keuangan
+IX | Kekuasaan Kehakiman
+IXA | Wilayah Negara
+X | Warga Negara dan Penduduk
+XA | Hak Asasi Manusia
+XI | Agama
+XII | Pertahanan dan Keamanan Negara
+XIII | Pendidikan dan Kebudayaan
+XIV | Perekonomian Nasional dan Kesejahteraan Sosial
+XV | Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan
+XVI | Perubahan Undang-Undang Dasar
+
+@lembaga | uud | Wewenang lembaga negara
+Majelis Permusyawaratan Rakyat | mengubah dan menetapkan Undang-Undang Dasar
+Majelis Permusyawaratan Rakyat | melantik Presiden dan Wakil Presiden
+Majelis Permusyawaratan Rakyat | memutus usul pemberhentian Presiden dalam masa jabatannya
+Dewan Perwakilan Rakyat | menggunakan hak interpelasi, hak angket, dan hak menyatakan pendapat
+Dewan Perwakilan Rakyat | memilih anggota Badan Pemeriksa Keuangan
+Dewan Perwakilan Daerah | mengajukan dan ikut membahas RUU yang berkaitan dengan otonomi daerah
+Presiden | menetapkan peraturan pemerintah pengganti undang-undang
+Presiden | mengangkat duta dan konsul
+Presiden | memberi grasi dengan memperhatikan pertimbangan Mahkamah Agung
+Mahkamah Agung | mengadili perkara pada tingkat kasasi
+Mahkamah Agung | menguji peraturan di bawah undang-undang terhadap undang-undang
+Mahkamah Konstitusi | menguji undang-undang terhadap Undang-Undang Dasar
+Mahkamah Konstitusi | memutus pembubaran partai politik
+Mahkamah Konstitusi | memutus sengketa kewenangan antarlembaga negara
+Mahkamah Konstitusi | memutus perselisihan tentang hasil pemilihan umum
+Komisi Yudisial | mengusulkan pengangkatan hakim agung
+Komisi Yudisial | menjaga kehormatan, keluhuran martabat, dan perilaku hakim
+Badan Pemeriksa Keuangan | memeriksa pengelolaan dan tanggung jawab keuangan negara
+Komisi Pemilihan Umum | menyelenggarakan pemilihan umum
+Bank Indonesia | menetapkan kebijakan moneter dan menjaga stabilitas nilai rupiah
+Ombudsman Republik Indonesia | mengawasi pelayanan publik dan menerima laporan maladministrasi
+Arsip Nasional Republik Indonesia | menyelenggarakan pembinaan kearsipan nasional
+Badan Pembinaan Ideologi Pancasila | membantu Presiden merumuskan arah kebijakan pembinaan ideologi Pancasila
+Badan Siber dan Sandi Negara | menyelenggarakan tugas pemerintahan di bidang keamanan siber dan sandi
+Badan Nasional Penanggulangan Terorisme | mengoordinasikan pencegahan dan penanggulangan terorisme
+Badan Nasional Penanggulangan Bencana | mengoordinasikan pelaksanaan penanggulangan bencana secara nasional
+Badan Kepegawaian Negara | menyelenggarakan CAT dan pembinaan manajemen kepegawaian ASN secara nasional
+Lembaga Administrasi Negara | melaksanakan pengkajian administrasi negara dan pembinaan pelatihan ASN
+
+@alinea | uud | Makna alinea Pembukaan UUD 1945
+pertama | kemerdekaan ialah hak segala bangsa dan penjajahan di atas dunia harus dihapuskan
+kedua | perjuangan kemerdekaan telah sampai ke depan pintu gerbang negara yang merdeka, bersatu, berdaulat, adil, dan makmur
+ketiga | kemerdekaan dinyatakan atas berkat rahmat Allah Yang Maha Kuasa dan didorong keinginan luhur
+keempat | tujuan negara, ketentuan adanya undang-undang dasar, bentuk negara, dan rumusan dasar negara
+
+@amendemen | uud | Empat perubahan UUD 1945
+19 Oktober 1999 | perubahan pertama UUD 1945
+18 Agustus 2000 | perubahan kedua UUD 1945
+9 November 2001 | perubahan ketiga UUD 1945
+10 Agustus 2002 | perubahan keempat UUD 1945
+
+@uu | uud | Undang-undang penting
+UU Nomor 12 Tahun 2011 | Pembentukan Peraturan Perundang-undangan
+UU Nomor 20 Tahun 2023 | Aparatur Sipil Negara
+UU Nomor 23 Tahun 2014 | Pemerintahan Daerah
+UU Nomor 6 Tahun 2014 | Desa
+UU Nomor 25 Tahun 2009 | Pelayanan Publik
+UU Nomor 30 Tahun 2014 | Administrasi Pemerintahan
+UU Nomor 37 Tahun 2008 | Ombudsman Republik Indonesia
+UU Nomor 14 Tahun 2008 | Keterbukaan Informasi Publik
+UU Nomor 43 Tahun 2009 | Kearsipan
+UU Nomor 24 Tahun 2009 | Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan
+UU Nomor 3 Tahun 2002 | Pertahanan Negara
+UU Nomor 23 Tahun 2019 | Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara
+UU Nomor 2 Tahun 2002 | Kepolisian Negara Republik Indonesia
+UU Nomor 34 Tahun 2004 | Tentara Nasional Indonesia
+UU Nomor 12 Tahun 2006 | Kewarganegaraan Republik Indonesia
+UU Nomor 39 Tahun 1999 | Hak Asasi Manusia
+UU Nomor 26 Tahun 2000 | Pengadilan Hak Asasi Manusia
+UU Nomor 28 Tahun 1999 | Penyelenggara Negara yang Bersih dan Bebas dari KKN
+UU Nomor 31 Tahun 1999 | Pemberantasan Tindak Pidana Korupsi
+UU Nomor 30 Tahun 2002 | Komisi Pemberantasan Tindak Pidana Korupsi
+UU Nomor 27 Tahun 2022 | Pelindungan Data Pribadi
+UU Nomor 11 Tahun 2008 | Informasi dan Transaksi Elektronik
+UU Nomor 40 Tahun 2008 | Penghapusan Diskriminasi Ras dan Etnis
+UU Nomor 7 Tahun 2017 | Pemilihan Umum
+UU Nomor 17 Tahun 2013 | Organisasi Kemasyarakatan
+UU Nomor 7 Tahun 2012 | Penanganan Konflik Sosial
+UU Nomor 24 Tahun 2007 | Penanggulangan Bencana
+UU Nomor 43 Tahun 2008 | Wilayah Negara
+UU Nomor 32 Tahun 2014 | Kelautan
+UU Nomor 3 Tahun 2022 | Ibu Kota Negara
+UU Nomor 59 Tahun 2024 | RPJPN Tahun 2025–2045
+UU Nomor 17 Tahun 2003 | Keuangan Negara
+UU Nomor 1 Tahun 2004 | Perbendaharaan Negara
+UU Nomor 8 Tahun 2016 | Penyandang Disabilitas
+UU Nomor 5 Tahun 2017 | Pemajuan Kebudayaan
+UU Nomor 11 Tahun 2010 | Cagar Budaya
+UU Nomor 5 Tahun 1960 | Peraturan Dasar Pokok-Pokok Agraria
+UU Nomor 9 Tahun 1998 | Kemerdekaan Menyampaikan Pendapat di Muka Umum
+UU Nomor 1 Tahun 2023 | Kitab Undang-Undang Hukum Pidana
+
+@sila | pancasila | Lambang dan pengamalan sila
+pertama | lambang bintang tunggal
+kedua | lambang rantai
+ketiga | lambang pohon beringin
+keempat | lambang kepala banteng
+kelima | lambang padi dan kapas
+pertama | percaya dan takwa kepada Tuhan sesuai dengan agama dan kepercayaan masing-masing
+pertama | membina kerukunan hidup di antara sesama umat beragama
+pertama | tidak memaksakan suatu agama dan kepercayaan kepada orang lain
+pertama | saling menghormati kebebasan menjalankan ibadah
+pertama | hormat-menghormati dan bekerja sama antara pemeluk agama yang berbeda
+kedua | mengakui persamaan derajat, hak, dan kewajiban asasi setiap manusia
+kedua | mengembangkan sikap tenggang rasa dan tepa selira
+kedua | tidak bersikap semena-mena terhadap orang lain
+kedua | gemar melakukan kegiatan kemanusiaan
+kedua | berani membela kebenaran dan keadilan
+kedua | saling mencintai sesama manusia
+kedua | hormat-menghormati dan bekerja sama dengan bangsa lain
+ketiga | menempatkan kepentingan dan keselamatan bangsa di atas kepentingan pribadi atau golongan
+ketiga | rela berkorban untuk kepentingan negara dan bangsa
+ketiga | mengembangkan rasa cinta kepada tanah air dan bangsa
+ketiga | bangga berkebangsaan dan bertanah air Indonesia
+ketiga | memajukan pergaulan demi persatuan dan kesatuan bangsa
+ketiga | mengembangkan persatuan Indonesia atas dasar Bhinneka Tunggal Ika
+keempat | tidak memaksakan kehendak kepada orang lain dalam rapat
+keempat | mengutamakan musyawarah dalam mengambil keputusan untuk kepentingan bersama
+keempat | menghormati dan menjunjung tinggi setiap keputusan musyawarah
+keempat | melaksanakan hasil keputusan musyawarah dengan iktikad baik dan rasa tanggung jawab
+keempat | memberi kepercayaan kepada wakil yang dipercayai untuk melaksanakan permusyawaratan
+keempat | musyawarah untuk mencapai mufakat diliputi semangat kekeluargaan
+kelima | mengembangkan sikap adil terhadap sesama
+kelima | menjaga keseimbangan antara hak dan kewajiban
+kelima | suka memberi pertolongan agar orang lain dapat berdiri sendiri
+kelima | tidak menggunakan hak milik untuk pemerasan terhadap orang lain
+kelima | tidak bergaya hidup mewah dan tidak bersifat boros
+kelima | suka bekerja keras
+kelima | menghargai hasil karya orang lain yang bermanfaat bagi kemajuan bersama
+kelima | mengembangkan sikap kekeluargaan dan kegotongroyongan demi kesejahteraan yang merata
+
+@rumusan | pancasila | Tonggak perumusan Pancasila
+28 Mei 1945 | pelantikan anggota BPUPKI
+29 Mei 1945 | Muhammad Yamin berpidato tentang dasar negara dalam sidang BPUPKI
+31 Mei 1945 | Soepomo menyampaikan gagasan negara integralistik dalam sidang BPUPKI
+1 Juni 1945 | Soekarno berpidato dan memperkenalkan istilah Pancasila
+22 Juni 1945 | Panitia Sembilan menandatangani Piagam Jakarta
+10 Juli 1945 | sidang kedua BPUPKI dimulai untuk membahas rancangan undang-undang dasar
+7 Agustus 1945 | BPUPKI dibubarkan dan PPKI dibentuk
+18 Agustus 1945 | PPKI mengesahkan UUD 1945 serta memilih presiden dan wakil presiden
+19 Agustus 1945 | PPKI membagi wilayah Indonesia menjadi delapan provinsi
+22 Agustus 1945 | PPKI membentuk Komite Nasional Indonesia dan Badan Keamanan Rakyat
+
+@tanggal | nasionalisme | Tanggal peristiwa sejarah
+20 Mei 1908 | berdirinya Budi Utomo
+18 November 1912 | berdirinya Muhammadiyah
+25 Desember 1912 | berdirinya Indische Partij
+3 Juli 1922 | berdirinya Taman Siswa
+31 Januari 1926 | berdirinya Nahdlatul Ulama
+4 Juli 1927 | berdirinya Perserikatan Nasional Indonesia di Bandung
+28 Oktober 1928 | pengucapan Sumpah Pemuda
+8 Maret 1942 | Belanda menyerah tanpa syarat kepada Jepang di Kalijati
+3 Oktober 1943 | pembentukan tentara Pembela Tanah Air (Peta)
+14 Februari 1945 | perlawanan Peta di Blitar yang dipimpin Supriyadi
+16 Agustus 1945 | peristiwa Rengasdengklok
+17 Agustus 1945 | pembacaan Proklamasi Kemerdekaan
+5 Oktober 1945 | pembentukan Tentara Keamanan Rakyat
+10 November 1945 | pertempuran besar rakyat Surabaya melawan pasukan Sekutu
+15 Desember 1945 | kemenangan dalam Palagan Ambarawa
+23 Maret 1946 | peristiwa Bandung Lautan Api
+20 November 1946 | Puputan Margarana di Bali
+25 Maret 1947 | penandatanganan Perjanjian Linggarjati
+21 Juli 1947 | dimulainya Agresi Militer Belanda I
+17 Januari 1948 | penandatanganan Perjanjian Renville
+19 Desember 1948 | dimulainya Agresi Militer Belanda II
+1 Maret 1949 | Serangan Umum di Yogyakarta
+7 Mei 1949 | tercapainya Perjanjian Roem–Royen
+23 Agustus 1949 | pembukaan Konferensi Meja Bundar di Den Haag
+27 Desember 1949 | pengakuan kedaulatan Indonesia oleh Belanda
+17 Agustus 1950 | Indonesia kembali menjadi negara kesatuan
+28 September 1950 | Indonesia diterima sebagai anggota PBB
+18 April 1955 | pembukaan Konferensi Asia Afrika di Bandung
+29 September 1955 | pemilihan umum pertama untuk memilih anggota DPR
+13 Desember 1957 | Deklarasi Djuanda
+5 Juli 1959 | Dekrit Presiden yang memberlakukan kembali UUD 1945
+19 Desember 1961 | Tri Komando Rakyat (Trikora) untuk pembebasan Irian Barat
+15 Januari 1962 | pertempuran Laut Aru
+15 Agustus 1962 | Perjanjian New York tentang Irian Barat
+1 Mei 1963 | penyerahan Irian Barat dari UNTEA kepada Indonesia
+3 Mei 1964 | Dwi Komando Rakyat (Dwikora)
+11 Maret 1966 | terbitnya Surat Perintah Sebelas Maret
+8 Agustus 1967 | Deklarasi Bangkok yang mendirikan ASEAN
+21 Mei 1998 | Presiden Soeharto menyatakan berhenti
+5 Juli 2004 | pemilihan presiden secara langsung yang pertama
+15 Agustus 2005 | penandatanganan nota kesepahaman damai Aceh di Helsinki
+
+@tokoh | nasionalisme | Tokoh dan perannya
+Radjiman Wedyodiningrat | ketua BPUPKI
+Sayuti Melik | pengetik naskah proklamasi
+Fatmawati | penjahit bendera pusaka Merah Putih
+Wage Rudolf Supratman | pencipta lagu Indonesia Raya
+Tadashi Maeda | perwira Jepang yang rumahnya dipakai menyusun naskah proklamasi
+Latief Hendraningrat | pengibar bendera pada saat proklamasi 17 Agustus 1945
+Mohammad Hatta | Bapak Koperasi Indonesia
+Mohammad Hatta | ketua delegasi Indonesia pada Konferensi Meja Bundar
+Ki Hadjar Dewantara | pendiri Taman Siswa
+Raden Ajeng Kartini | penulis surat-surat yang dibukukan menjadi Habis Gelap Terbitlah Terang
+Sutan Sjahrir | perdana menteri pertama Republik Indonesia
+Sutan Sjahrir | ketua delegasi Indonesia pada perundingan Linggarjati
+Amir Sjarifuddin | ketua delegasi Indonesia pada perundingan Renville
+Mohammad Roem | ketua delegasi Indonesia dalam perjanjian dengan van Royen
+Djuanda Kartawidjaja | perdana menteri yang mengumumkan konsep laut sebagai penghubung pulau pada 1957
+Mohammad Natsir | pengusul Mosi Integral untuk kembali ke negara kesatuan
+Sjafruddin Prawiranegara | ketua Pemerintahan Darurat Republik Indonesia
+Soedirman | panglima besar pertama Tentara Keamanan Rakyat
+Bung Tomo | pembakar semangat rakyat lewat pidato radio pada pertempuran Surabaya
+I Gusti Ngurah Rai | pemimpin Puputan Margarana
+Wahidin Soedirohoesodo | penggagas dana belajar yang mengilhami berdirinya Budi Utomo
+K.H. Ahmad Dahlan | pendiri Muhammadiyah
+K.H. Hasyim Asy'ari | pendiri Nahdlatul Ulama
+Haji Samanhudi | pendiri Sarekat Dagang Islam di Surakarta
+H.O.S. Tjokroaminoto | pemimpin Sarekat Islam yang menjadi guru banyak tokoh pergerakan
+Muhammad Yamin | perumus naskah Sumpah Pemuda
+Soegondo Djojopoespito | ketua Kongres Pemuda II
+Ali Sastroamidjojo | ketua Konferensi Asia Afrika 1955
+Adam Malik | wakil Indonesia yang menandatangani pendirian ASEAN
+Mochtar Kusumaatmadja | ahli hukum laut yang memperjuangkan konsep negara kepulauan
+Sri Sultan Hamengkubuwana IX | Bapak Pramuka Indonesia
+Mpu Tantular | penulis Kakawin Sutasoma
+Mpu Prapanca | penulis Kakawin Nagarakretagama
+Gajah Mada | mahapatih Majapahit yang mengucapkan Sumpah Palapa
+Soepomo | pengusul paham negara integralistik dalam sidang BPUPKI
+Otto Iskandar di Nata | pengusul pemilihan presiden secara aklamasi dalam sidang PPKI
+Yos Sudarso | perwira TNI AL yang gugur di Laut Aru
+Frans Kaisiepo | tokoh Papua yang mengusulkan nama Irian
+Dewi Sartika | pendiri Sakola Istri di Bandung
+Maria Walanda Maramis | pendiri organisasi PIKAT di Manado
+Rohana Kudus | pendiri surat kabar perempuan Soenting Melajoe
+Rasuna Said | orator perempuan dari Sumatra Barat yang dipenjara karena pidatonya
+
+@pahlawan | nasionalisme | Perlawanan di daerah
+Pangeran Diponegoro | Perang Jawa tahun 1825–1830
+Tuanku Imam Bonjol | Perang Padri di Sumatra Barat
+Cut Nyak Dien | perlawanan rakyat Aceh setelah gugurnya Teuku Umar
+Sisingamangaraja XII | perlawanan rakyat Batak di Tapanuli
+Kapitan Pattimura | perebutan Benteng Duurstede di Saparua
+Martha Christina Tiahahu | perlawanan di Pulau Nusalaut, Maluku
+Sultan Hasanuddin | perlawanan Kerajaan Gowa melawan VOC
+Pangeran Antasari | Perang Banjar di Kalimantan Selatan
+Sultan Ageng Tirtayasa | perlawanan Kesultanan Banten melawan VOC
+Sultan Agung | penyerangan Mataram ke Batavia tahun 1628 dan 1629
+I Gusti Ketut Jelantik | Perang Jagaraga di Bali
+Sultan Baabullah | pengusiran Portugis dari Ternate
+Sultan Nuku | perlawanan Kesultanan Tidore melawan Belanda
+Fatahillah | perebutan Sunda Kelapa dari Portugis tahun 1527
+Raja Haji Fisabilillah | perlawanan di Kepulauan Riau dan Malaka tahun 1784
+Sultan Mahmud Badaruddin II | perlawanan Kesultanan Palembang
+Radin Inten II | perlawanan rakyat Lampung
+Sultan Thaha Syaifuddin | perlawanan rakyat Jambi
+Nani Wartabone | pengambilalihan kekuasaan dari Belanda di Gorontalo pada 23 Januari 1942
+Hasan Basry | gerilya mempertahankan kemerdekaan di Kalimantan Selatan
+Tjilik Riwut | perjuangan kemerdekaan di Kalimantan Tengah
+Robert Wolter Mongisidi | perlawanan terhadap NICA di Makassar
+
+@organisasi | nasionalisme | Tahun berdirinya organisasi
+1908 | Budi Utomo
+1912 | Indische Partij
+1915 | Tri Koro Dharmo, cikal bakal Jong Java
+1917 | Jong Sumatranen Bond
+1922 | Taman Siswa
+1926 | Nahdlatul Ulama
+1927 | Partai Nasional Indonesia
+1931 | Partai Indonesia (Partindo)
+1935 | Partai Indonesia Raya (Parindra)
+1937 | Gerakan Rakyat Indonesia (Gerindo)
+1939 | Gabungan Politik Indonesia (GAPI)
+1943 | Pusat Tenaga Rakyat (Putera)
+
+@kerajaan | nasionalisme | Kerajaan Nusantara
+Kutai | kerajaan Hindu tertua di Nusantara yang meninggalkan tujuh prasasti yupa
+Tarumanagara | kerajaan Raja Purnawarman yang meninggalkan Prasasti Ciaruteun
+Kalingga | kerajaan yang dikenal adil di bawah Ratu Shima
+Sriwijaya | kerajaan maritim yang menjadi pusat pengajaran agama Buddha
+Mataram Kuno | kerajaan yang berkaitan dengan pembangunan Candi Borobudur dan Prambanan
+Kediri | kerajaan yang mencapai kejayaan pada masa Raja Jayabaya
+Singasari | kerajaan Raja Kertanegara yang mengirim Ekspedisi Pamalayu
+Majapahit | kerajaan yang mencapai puncak kejayaan pada masa Hayam Wuruk
+Pajajaran | kerajaan Sunda yang dipimpin Sri Baduga Maharaja
+Samudera Pasai | kerajaan Islam yang dipimpin Sultan Malik as-Saleh
+Demak | kerajaan Islam pertama di Pulau Jawa
+Aceh Darussalam | kerajaan yang mencapai kejayaan pada masa Sultan Iskandar Muda
+Gowa-Tallo | kerajaan Islam di Makassar yang dipimpin Sultan Hasanuddin
+
+@hari | nasionalisme | Hari penting nasional
+9 Februari | Hari Pers Nasional
+1 Maret | Hari Penegakan Kedaulatan Negara
+30 Maret | Hari Film Nasional
+9 April | Hari TNI Angkatan Udara
+21 April | Hari Kartini
+22 April | Hari Bumi
+2 Mei | Hari Pendidikan Nasional
+17 Mei | Hari Buku Nasional
+20 Mei | Hari Kebangkitan Nasional
+29 Mei | Hari Lanjut Usia Nasional
+1 Juni | Hari Lahir Pancasila
+5 Juni | Hari Lingkungan Hidup Sedunia
+29 Juni | Hari Keluarga Nasional
+1 Juli | Hari Bhayangkara
+12 Juli | Hari Koperasi Indonesia
+22 Juli | Hari Bhakti Adhyaksa
+23 Juli | Hari Anak Nasional
+10 Agustus | Hari Kebangkitan Teknologi Nasional
+14 Agustus | Hari Pramuka
+18 Agustus | Hari Konstitusi
+8 September | Hari Aksara Internasional
+9 September | Hari Olahraga Nasional
+24 September | Hari Tani Nasional
+1 Oktober | Hari Kesaktian Pancasila
+2 Oktober | Hari Batik Nasional
+5 Oktober | Hari Tentara Nasional Indonesia
+22 Oktober | Hari Santri
+24 Oktober | Hari Perserikatan Bangsa-Bangsa
+28 Oktober | Hari Sumpah Pemuda
+5 November | Hari Cinta Puspa dan Satwa Nasional
+10 November | Hari Pahlawan
+12 November | Hari Kesehatan Nasional
+25 November | Hari Guru Nasional
+29 November | Hari KORPRI
+9 Desember | Hari Antikorupsi Sedunia
+10 Desember | Hari Hak Asasi Manusia
+13 Desember | Hari Nusantara
+15 Desember | Hari Juang TNI Angkatan Darat
+19 Desember | Hari Bela Negara
+22 Desember | Hari Ibu
+
+@provinsi | nkri | Ibu kota provinsi
+Aceh | Banda Aceh
+Sumatera Utara | Medan
+Sumatera Barat | Padang
+Riau | Pekanbaru
+Kepulauan Riau | Tanjungpinang
+Sumatera Selatan | Palembang
+Kepulauan Bangka Belitung | Pangkalpinang
+Lampung | Bandar Lampung
+Banten | Serang
+Jawa Barat | Bandung
+Jawa Tengah | Semarang
+Jawa Timur | Surabaya
+Bali | Denpasar
+Nusa Tenggara Barat | Mataram
+Nusa Tenggara Timur | Kupang
+Kalimantan Barat | Pontianak
+Kalimantan Tengah | Palangka Raya
+Kalimantan Selatan | Banjarbaru
+Kalimantan Timur | Samarinda
+Kalimantan Utara | Tanjung Selor
+Sulawesi Utara | Manado
+Sulawesi Tengah | Palu
+Sulawesi Barat | Mamuju
+Sulawesi Selatan | Makassar
+Sulawesi Tenggara | Kendari
+Maluku | Ambon
+Maluku Utara | Sofifi
+Papua | Jayapura
+Papua Barat | Manokwari
+Papua Barat Daya | Sorong
+Papua Selatan | Merauke
+Papua Tengah | Nabire
+Papua Pegunungan | Wamena
+
+@wilayah | nkri | Istilah ketatanegaraan dan wilayah
+desentralisasi | penyerahan urusan pemerintahan oleh pemerintah pusat kepada daerah otonom
+dekonsentrasi | pelimpahan urusan pemerintahan kepada gubernur sebagai wakil pemerintah pusat atau kepada instansi vertikal
+tugas pembantuan | penugasan dari pemerintah pusat kepada daerah otonom untuk melaksanakan sebagian urusan pusat
+otonomi daerah | hak, wewenang, dan kewajiban daerah untuk mengatur dan mengurus sendiri urusan pemerintahannya
+urusan pemerintahan absolut | urusan yang sepenuhnya menjadi kewenangan pemerintah pusat, misalnya politik luar negeri dan pertahanan
+urusan pemerintahan konkuren | urusan yang dibagi antara pemerintah pusat, provinsi, dan kabupaten/kota
+urusan pemerintahan umum | urusan yang menjadi kewenangan presiden sebagai kepala pemerintahan
+laut teritorial | jalur laut selebar 12 mil laut yang diukur dari garis pangkal kepulauan
+zona tambahan | jalur laut sampai 24 mil laut dari garis pangkal untuk pencegahan pelanggaran bea cukai dan imigrasi
+zona ekonomi eksklusif | jalur laut sampai 200 mil laut dari garis pangkal dengan hak berdaulat atas kekayaan alam
+landas kontinen | dasar laut dan tanah di bawahnya yang merupakan kelanjutan alamiah wilayah daratan
+wawasan nusantara | cara pandang bangsa tentang diri dan lingkungannya sebagai satu kesatuan wilayah
+ketahanan nasional | kondisi dinamis bangsa yang berisi keuletan dan ketangguhan menghadapi ancaman
+trigatra | aspek alamiah ketahanan nasional, yaitu geografi, kekayaan alam, dan kependudukan
+pancagatra | aspek ideologi, politik, ekonomi, sosial budaya, serta pertahanan dan keamanan
+ius sanguinis | asas kewarganegaraan berdasarkan keturunan
+ius soli | asas kewarganegaraan berdasarkan tempat kelahiran
+naturalisasi | cara orang asing memperoleh kewarganegaraan melalui permohonan
+apatride | keadaan seseorang yang tidak memiliki kewarganegaraan
+bipatride | keadaan seseorang yang memiliki dua kewarganegaraan
+
+@keragaman | bhinneka | Istilah keberagaman
+etnosentrisme | menilai budaya lain dengan ukuran budaya sendiri yang dianggap paling unggul
+primordialisme | mengutamakan ikatan kesukuan, kedaerahan, atau kekerabatan secara berlebihan
+multikulturalisme | mengakui dan menghargai kesetaraan berbagai budaya dalam satu masyarakat
+akulturasi | percampuran dua kebudayaan tanpa menghilangkan unsur kebudayaan asli
+asimilasi | peleburan dua kebudayaan sehingga terbentuk kebudayaan baru dan ciri aslinya hilang
+toleransi | menghargai perbedaan keyakinan, pendapat, dan kebiasaan orang lain
+diskriminasi | perlakuan yang tidak adil karena perbedaan suku, agama, ras, atau golongan
+stereotip | penilaian yang menyamaratakan sifat semua anggota suatu kelompok
+prasangka | anggapan negatif terhadap orang atau kelompok tanpa bukti yang cukup
+xenofobia | rasa takut atau benci yang berlebihan terhadap orang asing
+chauvinisme | cinta tanah air berlebihan yang merendahkan bangsa lain
+integrasi nasional | proses penyatuan berbagai unsur masyarakat menjadi satu kesatuan bangsa
+konsensus | kesepakatan bersama yang dicapai melalui kebulatan pendapat
+eksklusivisme | sikap memisahkan diri dari masyarakat karena menganggap kelompoknya istimewa
+
+@budaya | bhinneka | Budaya daerah
+Sumatera Barat | rumah adat | Rumah Gadang
+Aceh | rumah adat | Krong Bade
+Sumatera Utara | rumah adat | Rumah Bolon
+Riau | rumah adat | Selaso Jatuh Kembar
+Lampung | rumah adat | Nuwo Sesat
+Bengkulu | rumah adat | Bubungan Lima
+Jawa Tengah | rumah adat | Joglo
+Kalimantan Tengah | rumah adat | Rumah Betang
+Kalimantan Barat | rumah adat | Rumah Radakng
+Kalimantan Timur | rumah adat | Rumah Lamin
+Kalimantan Selatan | rumah adat | Bubungan Tinggi
+Sulawesi Selatan | rumah adat | Tongkonan
+Sulawesi Tengah | rumah adat | Tambi
+Gorontalo | rumah adat | Dulohupa
+Maluku | rumah adat | Baileo
+Maluku Utara | rumah adat | Sasadu
+Papua | rumah adat | Honai
+Aceh | tarian | Tari Saman
+Sumatera Utara | tarian | Tari Tor-Tor
+Sumatera Barat | tarian | Tari Piring
+Riau | tarian | Tari Zapin
+Jambi | tarian | Tari Sekapur Sirih
+Sumatera Selatan | tarian | Tari Gending Sriwijaya
+Lampung | tarian | Tari Melinting
+Jawa Barat | tarian | Tari Jaipong
+Jawa Tengah | tarian | Tari Gambyong
+Jawa Timur | tarian | Reog Ponorogo
+Bali | tarian | Tari Kecak
+Nusa Tenggara Timur | tarian | Tari Caci
+Kalimantan Selatan | tarian | Tari Baksa Kembang
+Kalimantan Timur | tarian | Tari Hudoq
+Sulawesi Utara | tarian | Tari Maengket
+Sulawesi Selatan | tarian | Tari Pakarena
+Gorontalo | tarian | Tari Saronde
+Maluku | tarian | Tari Cakalele
+Papua | tarian | Tari Yospan
+Aceh | senjata tradisional | rencong
+Jawa Barat | senjata tradisional | kujang
+Sulawesi Selatan | senjata tradisional | badik
+Madura, Jawa Timur | senjata tradisional | celurit
+Maluku | senjata tradisional | parang salawaku
+Sulawesi Tengah | senjata tradisional | pasatimpo
+suku Dayak di Kalimantan | senjata tradisional | mandau
+Jawa Barat | alat musik | angklung
+Nusa Tenggara Timur | alat musik | sasando
+Sulawesi Utara | alat musik | kolintang
+Kalimantan Selatan | alat musik | panting
+Sumatera Barat | alat musik | talempong
+Sumatera Utara | alat musik | gordang sambilan
+Bali | alat musik | ceng-ceng
+Aceh | alat musik | serune kalee
+Papua dan Maluku | alat musik | tifa
+Aceh | lagu daerah | Bungong Jeumpa
+Sumatera Barat | lagu daerah | Kampuang Nan Jauh di Mato
+Riau | lagu daerah | Soleram
+Jambi | lagu daerah | Injit-Injit Semut
+Bengkulu | lagu daerah | Lalan Belek
+Jawa Barat | lagu daerah | Manuk Dadali
+Jawa Tengah | lagu daerah | Gundul-Gundul Pacul
+Bali | lagu daerah | Janger
+Kalimantan Barat | lagu daerah | Cik-Cik Periuk
+Kalimantan Selatan | lagu daerah | Ampar-Ampar Pisang
+Kalimantan Timur | lagu daerah | Indung-Indung
+Sulawesi Utara | lagu daerah | O Ina Ni Keke
+Sulawesi Selatan | lagu daerah | Anging Mammiri
+Maluku | lagu daerah | Rasa Sayange
+Papua | lagu daerah | Apuse
+Bali | tradisi | Ngaben
+Toraja, Sulawesi Selatan | tradisi | Rambu Solo
+Pariaman, Sumatera Barat | tradisi | Tabuik
+Bengkulu | tradisi | Tabot
+suku Tengger, Jawa Timur | tradisi | Yadnya Kasada
+Nias, Sumatera Utara | tradisi | lompat batu
+Sumba, Nusa Tenggara Timur | tradisi | Pasola
+Lombok, Nusa Tenggara Barat | tradisi | Bau Nyale
+Kutai, Kalimantan Timur | tradisi | Erau
+Papua | tradisi | bakar batu
+Semarang, Jawa Tengah | tradisi | Dugderan
+suku Dayak Ngaju, Kalimantan Tengah | tradisi | Tiwah
+Banten | suku | suku Baduy
+Jawa Timur | suku | suku Tengger
+Papua | suku | suku Asmat
+Jambi | suku | Suku Anak Dalam
+Nusa Tenggara Barat | suku | suku Sasak
+Sulawesi Utara | suku | suku Minahasa
+Kalimantan Selatan | suku | suku Banjar
+Bengkulu | suku | suku Rejang
+Aceh | suku | suku Gayo
+Sumatera Barat | suku | suku Mentawai
+Sulawesi Barat | suku | suku Mandar
+Sulawesi Tengah | suku | suku Kaili
+Sulawesi Tenggara | suku | suku Tolaki
+
+@integritas | integritas | Istilah antikorupsi dan integritas
+gratifikasi | pemberian dalam arti luas kepada pegawai negeri, meliputi uang, barang, diskon, komisi, tiket, dan fasilitas lain
+suap | pemberian atau janji agar pejabat berbuat atau tidak berbuat sesuatu yang bertentangan dengan kewajibannya
+pemerasan | memaksa seseorang memberikan sesuatu dengan menyalahgunakan kekuasaan
+penggelapan dalam jabatan | mengambil atau membiarkan diambil uang atau surat berharga yang disimpan karena jabatannya
+konflik kepentingan | keadaan pejabat memiliki kepentingan pribadi yang dapat memengaruhi keputusan atau tindakannya
+kolusi | permufakatan melawan hukum antara penyelenggara negara dan pihak lain yang merugikan masyarakat atau negara
+nepotisme | tindakan penyelenggara negara yang menguntungkan keluarga atau kroninya di atas kepentingan masyarakat
+pungutan liar | permintaan uang di luar ketentuan oleh petugas kepada pengguna layanan
+maladministrasi | perilaku melawan hukum, melampaui wewenang, atau kelalaian dalam pelayanan publik
+LHKPN | laporan harta kekayaan yang wajib disampaikan penyelenggara negara kepada KPK
+whistleblowing system | saluran pelaporan dugaan pelanggaran yang melindungi identitas pelapornya
+zona integritas | predikat bagi instansi yang berkomitmen mewujudkan wilayah bebas dari korupsi dan birokrasi bersih melayani
+SPIP | sistem pengendalian intern yang diselenggarakan menyeluruh di lingkungan pemerintah
+akuntabilitas | kewajiban mempertanggungjawabkan pelaksanaan tugas dan penggunaan sumber daya
+transparansi | keterbukaan informasi mengenai kebijakan, proses, dan hasil pelaksanaan tugas
+sistem merit | manajemen ASN berdasarkan kualifikasi, kompetensi, potensi, dan kinerja secara adil dan wajar
+
+@akhlak | integritas | Perilaku nilai dasar BerAKHLAK
+berorientasi pelayanan | memahami dan memenuhi kebutuhan masyarakat
+berorientasi pelayanan | ramah, cekatan, solutif, dan dapat diandalkan
+berorientasi pelayanan | melakukan perbaikan tiada henti
+akuntabel | melaksanakan tugas dengan jujur, bertanggung jawab, cermat, disiplin, dan berintegritas tinggi
+akuntabel | menggunakan kekayaan dan barang milik negara secara bertanggung jawab, efektif, dan efisien
+akuntabel | tidak menyalahgunakan kewenangan jabatan
+kompeten | meningkatkan kompetensi diri untuk menjawab tantangan yang selalu berubah
+kompeten | membantu orang lain belajar
+kompeten | melaksanakan tugas dengan kualitas terbaik
+harmonis | menghargai setiap orang apa pun latar belakangnya
+harmonis | suka menolong orang lain
+harmonis | membangun lingkungan kerja yang kondusif
+loyal | memegang teguh ideologi Pancasila dan setia kepada NKRI serta pemerintahan yang sah
+loyal | menjaga nama baik sesama ASN, pimpinan, instansi, dan negara
+loyal | menjaga rahasia jabatan dan negara
+adaptif | cepat menyesuaikan diri menghadapi perubahan
+adaptif | terus berinovasi dan mengembangkan kreativitas
+adaptif | bertindak proaktif
+kolaboratif | memberi kesempatan kepada berbagai pihak untuk berkontribusi
+kolaboratif | terbuka dalam bekerja sama untuk menghasilkan nilai tambah
+kolaboratif | menggerakkan pemanfaatan berbagai sumber daya untuk tujuan bersama
+
+@belanegara | belanegara | Nilai dasar bela negara
+cinta tanah air | bangga memakai dan mempromosikan produk dalam negeri
+cinta tanah air | menjaga kebersihan dan kelestarian lingkungan di wilayah Indonesia
+cinta tanah air | melestarikan budaya daerah agar tidak punah
+cinta tanah air | menjaga nama baik bangsa saat berada di luar negeri
+sadar berbangsa dan bernegara | menaati peraturan lalu lintas dan peraturan lainnya
+sadar berbangsa dan bernegara | menggunakan hak pilih dalam pemilihan umum
+sadar berbangsa dan bernegara | membayar pajak tepat waktu
+sadar berbangsa dan bernegara | menjalankan hak dan kewajiban sebagai warga negara
+setia pada Pancasila sebagai ideologi negara | menolak paham yang ingin mengganti dasar negara
+setia pada Pancasila sebagai ideologi negara | mengamalkan nilai-nilai sila dalam kehidupan sehari-hari
+setia pada Pancasila sebagai ideologi negara | meyakini Pancasila sebagai dasar dan pemersatu bangsa
+rela berkorban untuk bangsa dan negara | mendahulukan kepentingan umum di atas kepentingan pribadi
+rela berkorban untuk bangsa dan negara | menyumbangkan tenaga, pikiran, dan waktu untuk korban bencana
+rela berkorban untuk bangsa dan negara | bersedia ditugaskan di daerah terpencil demi kepentingan negara
+kemampuan awal bela negara | menjaga kesehatan jasmani dan rohani agar siap menghadapi tantangan
+kemampuan awal bela negara | melatih kedisiplinan, keuletan, dan kerja keras
+kemampuan awal bela negara | mengembangkan keterampilan dan kecerdasan untuk membantu negara saat dibutuhkan
+
+@baku | bahasa | Kata baku dan tidak baku
+aktivitas | aktifitas
+ambulans | ambulan
+amendemen | amandemen
+analisis | analisa
+andal | handal
+antre | antri
+apotek | apotik
+asas | azas
+atlet | atlit
+atmosfer | atmosfir
+autentik | otentik
+azan | adzan
+baterai | baterei
+bus | bis
+cabai | cabe
+cedera | cidera
+cendekiawan | cendikiawan
+cenderamata | cinderamata
+dekret | dekrit
+detail | detil
+diagnosis | diagnosa
+efektivitas | efektifitas
+ekspor | eksport
+ekstrakurikuler | ekstrakulikuler
+ekstrem | ekstrim
+embus | hembus
+Februari | Pebruari
+fondasi | pondasi
+formal | formil
+fotokopi | foto copy
+frekuensi | frekwensi
+gaib | ghaib
+genius | jenius
+gubuk | gubug
+hafal | hapal
+hakikat | hakekat
+hierarki | hirarki
+hipotesis | hipotesa
+ijazah | ijasah
+imbau | himbau
+impor | import
+indra | indera
+insaf | insyaf
+intelijen | intelejen
+isap | hisap
+istri | isteri
+izin | ijin
+jadwal | jadual
+jagat | jagad
+jenazah | jenasah
+jenderal | jendral
+kacamata | kaca mata
+kaidah | kaedah
+karier | karir
+karisma | kharisma
+kategori | katagori
+kedaluwarsa | kadaluarsa
+kedelai | kedele
+kerja sama | kerjasama
+khawatir | kuatir
+komoditas | komoditi
+kompleks | komplek
+komplet | komplit
+konferensi | konperensi
+kongres | konggres
+konkret | konkrit
+konsekuensi | konsekwensi
+kreativitas | kreatifitas
+kualitas | kwalitas
+kuitansi | kwitansi
+lembap | lembab
+lubang | lobang
+makhluk | mahluk
+mancanegara | manca negara
+manajemen | managemen
+manajer | manager
+masjid | mesjid
+mengubah | merubah
+menyontek | mencontek
+merek | merk
+meterai | materai
+metode | metoda
+miliar | milyar
+museum | musium
+musala | mushola
+nakhoda | nahkoda
+napas | nafas
+nasihat | nasehat
+nomor | nomer
+nonaktif | non aktif
+November | Nopember
+objek | obyek
+olahraga | olah raga
+omzet | omset
+orisinal | orisinil
+paham | faham
+pascapanen | pasca panen
+paspor | pasport
+penasihat | penasehat
+perajin | pengrajin
+persentase | prosentase
+pikir | fikir
+praktik | praktek
+prangko | perangko
+prasejarah | pra sejarah
+produktivitas | produktifitas
+provinsi | propinsi
+proyek | projek
+Ramadan | Ramadhan
+rapor | raport
+respons | respon
+rezeki | rejeki
+risiko | resiko
+saksama | seksama
+salat | sholat
+samudra | samudera
+saraf | syaraf
+sekadar | sekedar
+sekretaris | sekertaris
+semringah | sumringah
+silakan | silahkan
+sintesis | sintesa
+sistem | sistim
+standar | standard
+standardisasi | standarisasi
+stoples | toples
+subjek | subyek
+survei | survey
+swadaya | swa daya
+takhta | tahta
+takwa | taqwa
+teknik | tehnik
+telanjur | terlanjur
+telantar | terlantar
+telepon | telpon
+telur | telor
+tenteram | tentram
+teoretis | teoritis
+terampil | trampil
+terima kasih | terimakasih
+triliun | trilyun
+umrah | umroh
+ustaz | ustad
+utang | hutang
+varietas | varitas
+wali kota | walikota
+wudu | wudhu
+zaman | jaman
+zikir | dzikir
+
+@padanan | bahasa | Padanan istilah asing
+daring | online
+luring | offline
+unduh | download
+unggah | upload
+pranala | hyperlink
+tautan | link
+swafoto | selfie
+gawai | gadget
+pelantang | microphone
+peladen | server
+peramban | browser
+surel | e-mail
+laman | website
+peretas | hacker
+pemutakhiran | update
+pindai | scan
+papan ketik | keyboard
+tetikus | mouse
+warganet | netizen
+galat | error
+pratayang | preview
+narahubung | contact person
+salindia | slide
+tenggat | deadline
+curah pendapat | brainstorming
+umpan balik | feedback
+lokakarya | workshop
+waralaba | franchise
+kudapan | snack
+pramusaji | waiter
+pesohor | celebrity
+jenama | brand
+takarir | caption
+siniar | podcast
+tagar | hashtag
+kata sandi | password
+gerai | outlet
+lini masa | timeline
+layanan mandiri | self-service
+pewara | master of ceremony
+penyintas | survivor
+derau | noise
+juru bicara | spokesperson
+pemangku kepentingan | stakeholder
+praktik baik | best practice
+seminar web | webinar
+rekam jejak | track record
+kartu nama | business card
+uji coba | trial
+pengembang | developer

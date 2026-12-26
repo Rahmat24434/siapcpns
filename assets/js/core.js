@@ -26,15 +26,24 @@
     kategori: {
       umum: { label: 'Kebutuhan umum', twk: 65, tiu: 80, tkp: 166 },
       cumlaude: { label: 'Cum laude dan diaspora', total: 311, tiu: 85 },
-      khusus: { label: 'Penyandang disabilitas dan putra/putri Papua', total: 286, tiu: 60 }
+      khusus: { label: 'Penyandang disabilitas dan putra/putri Papua', total: 286, tiu: 60 },
+      kedinasan: { label: 'Sekolah kedinasan', twk: 65, tiu: 80, tkp: 156, ref: 'KepmenPANRB No. 406 Tahun 2026' }
     }
   };
-  SC.SUBTES = { twk: 'Tes Wawasan Kebangsaan', tiu: 'Tes Intelegensia Umum', tkp: 'Tes Karakteristik Pribadi' };
+  SC.SUBTES = { twk: 'Tes Wawasan Kebangsaan', tiu: 'Tes Intelegensia Umum', tkp: 'Tes Karakteristik Pribadi', skb: 'Seleksi Kompetensi Bidang' };
   SC.MATERI = {
     twk: { pancasila: 'Pancasila', uud: 'UUD 1945', nkri: 'NKRI', bhinneka: 'Bhinneka Tunggal Ika', nasionalisme: 'Nasionalisme', integritas: 'Integritas', belanegara: 'Bela negara', bahasa: 'Bahasa Indonesia' },
     tiu: { silogisme: 'Silogisme', induktif: 'Penalaran induktif', analitis: 'Analitis', berhitung: 'Berhitung', deret: 'Deret angka', perbandingan: 'Perbandingan kuantitatif', cerita: 'Soal cerita', serial: 'Serial gambar', analogi: 'Analogi gambar', matriks: 'Penalaran matriks' },
+    skb: { asn: 'Pengetahuan umum ASN', polhut: 'Polisi Kehutanan', manggala: 'Manggala Agni', statistisi: 'Statistisi', prakom: 'Pranata Komputer', auditor: 'Auditor', pemasyarakatan: 'Pengaman Pemasyarakatan', dosen: 'Dosen', penyuluh: 'Penyuluh Kehutanan', guru: 'Guru' },
     tkp: { pelayanan: 'Pelayanan publik', jejaring: 'Jejaring kerja', sosbud: 'Sosial budaya', tik: 'Adaptasi TIK', profesionalisme: 'Profesionalisme', antiradikalisme: 'Anti radikalisme' }
   };
+  /* Latihan SKB: kunci bank soal, alamat halaman, dan bagian soal pengetahuan umum ASN yang dicampurkan. */
+  SC.SKB = {
+    polhut: { slug: 'polisi-kehutanan', umum: 8 }, statistisi: { slug: 'statistisi', umum: 6 }, manggala: { slug: 'manggala-agni', umum: 6 }, dosen: { slug: 'dosen', umum: 5 },
+    pemasyarakatan: { slug: 'pengaman-pemasyarakatan', umum: 6 }, auditor: { slug: 'auditor', umum: 6 }, guru: { slug: 'guru', umum: 5 }, penyuluh: { slug: 'penyuluh-kehutanan', umum: 6 }, prakom: { slug: 'pranata-komputer', umum: 6 }, asn: { slug: 'pengetahuan-umum-asn', umum: 0 }
+  };
+  /* Nama materi untuk tabel hasil: soal SKB memakai topik, soal SKD memakai materi. */
+  SC.namaMateri = function (s, m, tp) { return tp || (SC.MATERI[s] && SC.MATERI[s][m]) || ''; };
   SC.KELOMPOK_TIU = { verbal: ['silogisme', 'induktif', 'analitis'], numerik: ['berhitung', 'deret', 'perbandingan', 'cerita'], figural: ['serial', 'analogi', 'matriks'] };
   SC.GEN_MATERI = ['berhitung', 'deret', 'perbandingan', 'cerita', 'serial', 'analogi', 'matriks'];
   /* Komposisi satu paket tryout (30 + 35 + 45 = 110 soal) */
@@ -103,7 +112,7 @@
         flush();
         var parts = line.slice(2).split('|').map(function (s) { return s.trim(); });
         var sm = parts[0].toLowerCase().split('.');
-        cur = { s: sm[0], m: sm[1], flags: parts.slice(1).map(function (x) { return x.toLowerCase(); }), q: [], o: [], p: [], line: i + 1, paket: paket };
+        cur = { s: sm[0], m: sm[1], flags: parts.slice(1).map(function (x) { return x.toLowerCase(); }), tp: parts.slice(1).filter(function (x) { return x.toLowerCase() !== 'tetap'; })[0] || '', q: [], o: [], p: [], line: i + 1, paket: paket };
         continue;
       }
       if (line.charAt(0) === '#') continue;
@@ -121,7 +130,7 @@
     if (c.o.length !== 5) return { err: 'jumlah opsi harus 5 (tertulis ' + c.o.length + ')' };
     var stem = c.q.join('\n').replace(/^\n+|\n+$/g, '');
     if (!stem.trim()) return { err: 'teks soal kosong' };
-    var it = { s: c.s, m: c.m, q: SC.md(stem), o: [], p: SC.md(c.p.join('\n')), pk: c.paket, fix: c.flags.indexOf('tetap') >= 0, raw: stem };
+    var it = { s: c.s, m: c.m, q: SC.md(stem), o: [], p: SC.md(c.p.join('\n')), tp: c.tp, pk: c.paket, fix: c.flags.indexOf('tetap') >= 0, raw: stem };
     if (c.s === 'tkp') {
       var sc = [];
       for (var i = 0; i < 5; i++) {
@@ -141,37 +150,38 @@
     return it;
   }
 
-  var bankPromise = null;
+  /* Bank soal SKD dibaca dari satu berkas gabungan (dibuat _src/build.py dari soal/p*.txt). */
+  function ambilTeks(u) { return fetch(SC.BASE + u).then(function (r) { if (!r.ok) throw new Error(u + ' ' + r.status); return r.text(); }); }
+  SC.susunBank = function (teks, nama) {
+    var p = SC.parseSoal(teks, nama), bank = { items: [], byId: {}, paket: {}, warn: p.warn.slice() };
+    p.items.forEach(function (it) {
+      if (bank.byId[it.id]) { bank.warn.push('soal ganda dilewati: ' + it.raw.slice(0, 60)); return; }
+      bank.byId[it.id] = it; bank.items.push(it);
+      if (it.pk) { var P = bank.paket[it.pk] = bank.paket[it.pk] || {}; (P[it.s] = P[it.s] || []).push(it); }
+    });
+    if (bank.warn.length && w.console) console.warn('[SiapCPNS] catatan bank soal:', bank.warn);
+    return bank;
+  };
+  var bankPromise = null, faktaPromise = null, skbPromise = {};
+  SC.muatFakta = function () {
+    if (!SC.FAKTA) return Promise.resolve(null);
+    if (!faktaPromise) faktaPromise = ambilTeks('soal/fakta.txt').then(function (t) { SC.FAKTA.muat(t); return SC.FAKTA; }).catch(function (e) { faktaPromise = null; throw e; });
+    return faktaPromise;
+  };
   SC.loadBank = function () {
-    if (bankPromise) return bankPromise;
-    bankPromise = fetch(SC.BASE + 'soal/index.json', { cache: 'no-cache' })
-      .then(function (r) { if (!r.ok) throw new Error('index.json ' + r.status); return r.json(); })
-      .then(function (idx) {
-        return Promise.all(idx.files.map(function (f) {
-          return fetch(SC.BASE + 'soal/' + f).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) { return SC.parseSoal(t, f); });
-        }));
-      })
-      .then(function (parts) {
-        var bank = { items: [], byId: {}, paket: {}, warn: [] };
-        parts.forEach(function (p) {
-          bank.warn = bank.warn.concat(p.warn);
-          p.items.forEach(function (it) {
-            if (bank.byId[it.id]) { bank.warn.push('soal ganda dilewati: ' + it.raw.slice(0, 60)); return; }
-            bank.byId[it.id] = it; bank.items.push(it);
-            if (it.pk) {
-              var P = bank.paket[it.pk] = bank.paket[it.pk] || { twk: [], tiu: [], tkp: [] };
-              P[it.s].push(it);
-            }
-          });
-        });
-        if (bank.warn.length && w.console) console.warn('[SiapCPNS] catatan bank soal:', bank.warn);
-        return bank;
-      })
+    if (!bankPromise) bankPromise = Promise.all([ambilTeks('soal/bank.txt'), SC.muatFakta()])
+      .then(function (r) { return SC.susunBank(r[0], 'bank.txt'); })
       .catch(function (e) { bankPromise = null; throw e; });
     return bankPromise;
   };
+  /* Bank SKB per jabatan dimuat hanya bila dibuka. */
+  SC.muatSkb = function (j) {
+    if (!skbPromise[j]) skbPromise[j] = ambilTeks('soal/skb-' + j + '.txt').then(function (t) { return SC.susunBank(t, 'skb-' + j + '.txt'); }).catch(function (e) { delete skbPromise[j]; throw e; });
+    return skbPromise[j];
+  };
   SC.resolve = function (bank, ref) {
     if (!ref) return null;
+    if (ref.indexOf('f1:') === 0) return SC.FAKTA ? SC.FAKTA.dariRef(ref) : null;
     if (ref.indexOf(':') > 0) return SC.GEN ? SC.GEN.fromRef(ref) : null;
     return bank.byId[ref] || null;
   };

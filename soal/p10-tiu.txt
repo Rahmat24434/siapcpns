@@ -1,0 +1,118 @@
+# SiapCPNS — Paket 10, TIU verbal (10 soal). Format: lihat soal/README.md
+@paket 10
+
+## tiu.silogisme
+Semua pelamar yang berkasnya lengkap dipanggil wawancara.
+Sebagian pelamar dari luar kota berkasnya lengkap.
+Tidak ada yang dipanggil wawancara tanpa surat undangan.
+Kesimpulan yang tepat adalah ….
+- Pelamar tanpa undangan pasti dari luar kota.
+- Semua yang mendapat surat undangan berasal dari luar kota.
+- Pelamar dalam kota tidak mendapat surat undangan.
+* Sebagian pelamar dari luar kota mendapat surat undangan.
+- Semua pelamar dari luar kota mendapat surat undangan.
+> Pelamar luar kota yang berkasnya lengkap dipanggil, dan setiap yang dipanggil mendapat undangan.
+
+## tiu.silogisme
+Jika suhu gudang naik, vaksin rusak.
+Vaksin tidak rusak atau petugas lalai.
+Petugas tidak lalai.
+Kesimpulan yang tepat adalah ….
+- Petugas memeriksa suhu setiap jam.
+* Suhu gudang tidak naik.
+- Vaksin belum datang.
+- Vaksin rusak karena petugas lalai.
+- Suhu gudang naik sebentar.
+> Petugas tidak lalai, jadi vaksin tidak rusak. Vaksin tidak rusak, jadi suhu gudang tidak naik.
+
+## tiu.silogisme
+Semua rumah di Blok A sudah berlistrik.
+Tidak ada rumah berlistrik yang memakai lampu minyak.
+Rumah Pak Hadi memakai lampu minyak.
+Kesimpulan yang tepat adalah ….
+- Pak Hadi tidak mau memasang listrik.
+- Semua rumah di luar Blok A memakai lampu minyak.
+- Rumah Pak Hadi akan segera berlistrik.
+- Rumah Pak Hadi berada di Blok B.
+* Rumah Pak Hadi tidak berada di Blok A.
+> Rumah berlampu minyak pasti tidak berlistrik, sedangkan semua rumah di Blok A berlistrik. Jadi rumah Pak Hadi bukan di Blok A.
+
+## tiu.silogisme
+Ayu lebih teliti daripada Bima atau sama telitinya.
+Bima lebih teliti daripada Cici.
+Kesimpulan yang tepat adalah ….
+- Cici paling tidak disukai.
+* Ayu lebih teliti daripada Cici.
+- Ayu dan Cici sama telitinya.
+- Bima paling teliti di antara ketiganya.
+- Ayu lebih teliti daripada Bima.
+> Ayu setidaknya sama teliti dengan Bima, sedangkan Bima lebih teliti daripada Cici. Jadi Ayu pasti lebih teliti daripada Cici.
+
+## tiu.induktif
+Di tiga kota yang menaikkan tarif parkir di pusat kota, jumlah penumpang bus kota naik dalam tiga bulan. Di dua kota yang tarif parkirnya tetap, jumlah penumpang bus tidak berubah.
+Kesimpulan yang paling didukung adalah ….
+- Semua orang akan meninggalkan kendaraan pribadi.
+- Tarif parkir harus dinaikkan di seluruh Indonesia.
+* Kenaikan tarif parkir kemungkinan mendorong orang beralih ke bus.
+- Bus di kota lain tidak nyaman.
+- Pendapatan kota dari parkir pasti turun.
+> Perubahan terjadi di kota yang tarifnya naik, sedangkan di kota pembanding tidak berubah. Kesimpulan lain melampaui data.
+
+## tiu.induktif
+Setiap Jumat selama dua bulan, kantin kehabisan nasi kuning sebelum pukul delapan. Pada hari lain, nasi kuning selalu tersisa. Pengelola ingin mengurangi sisa makanan.
+Langkah yang paling tepat berdasarkan pola itu adalah ….
+- menyediakan jumlah yang sama setiap hari
+- menghapus nasi kuning dari menu
+- membuka kantin hanya pada Jumat
+* menambah nasi kuning pada Jumat dan menguranginya pada hari lain
+- menaikkan harga nasi kuning setiap hari
+> Permintaan tinggi pada Jumat dan rendah pada hari lain, jadi jumlahnya disesuaikan menurut hari.
+
+## tiu.induktif
+Seorang peneliti menyimpulkan bahwa minum kopi meningkatkan ketelitian karena pegawai yang minum kopi lebih jarang salah mengisi formulir. Fakta yang paling melemahkan kesimpulan itu adalah ….
+- Sebagian pegawai lebih suka teh.
+- Kopi yang diminum berasal dari daerah setempat.
+- Pegawai minum kopi pada pagi hari.
+- Formulir yang diisi terdiri atas dua halaman.
+* Pegawai yang minum kopi rata-rata sudah bekerja jauh lebih lama.
+> Pengalaman kerja bisa menjadi penyebab sebenarnya dari ketelitian mereka, bukan kopinya.
+
+## tiu.analitis
+Empat bus (P, Q, R, dan S) berangkat pukul 07.00, 08.00, 09.00, dan 10.00.
+• Bus Q berangkat dua jam setelah bus P.
+• Bus S tidak berangkat pertama.
+• Bus R berangkat sebelum bus P.
+Bus yang berangkat pukul 09.00 adalah ….
+- Q
+* S
+- R
+- P
+- tidak dapat ditentukan
+> R sebelum P, dan Q dua jam setelah P. P tidak bisa pukul 07.00 karena R lebih awal, jadi P pukul 08.00, Q pukul 10.00, R pukul 07.00, dan S pukul 09.00.
+
+## tiu.analitis
+Pegawai A, B, C, D, dan E duduk sebaris menghadap ke depan.
+• C duduk tepat di tengah.
+• B duduk di ujung kanan.
+• D tidak duduk di sebelah C.
+• A duduk di antara C dan B.
+Pegawai yang duduk di antara D dan C adalah ….
+- B
+* E
+- A dan E
+- tidak ada
+- A
+> C di urutan 3, B di 5, dan A di 4. D tidak di sebelah C, jadi D di urutan 1 dan E di urutan 2.
+
+## tiu.analitis
+Sebuah tim memilih jadwal rapat dari Senin sampai Jumat.
+• Rina hanya bisa pada Selasa, Rabu, dan Jumat.
+• Soni tidak bisa pada Rabu.
+• Tari hanya bisa sebelum Kamis.
+Hari yang bisa dihadiri ketiganya adalah ….
+- Rabu
+- Kamis
+* Selasa
+- Senin
+- Jumat
+> Tari bisa Senin sampai Rabu. Rina bisa Selasa dan Rabu di antara hari itu. Soni tidak bisa Rabu, jadi tersisa Selasa.

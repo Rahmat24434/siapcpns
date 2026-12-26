@@ -10,12 +10,12 @@
   function shuffle(rng, arr) { return rng.shuffle(arr); }
 
   /* ================= penyusunan soal ================= */
-  function refOf(rng, it) { return { ref: it.id, s: it.s, m: it.m, perm: it.fix ? ID5.slice() : shuffle(rng, ID5.slice()) }; }
-  function genN(m, n, base, used) {
-    var out = [];
+  function refOf(rng, it) { return { ref: it.id, s: it.s, m: it.m, tp: it.tp || undefined, perm: it.fix ? ID5.slice() : shuffle(rng, ID5.slice()) }; }
+  function genN(m, n, base, used, lama) {
+    var out = [], buat = function (sd) { return lama || !SC.GEN.baru ? SC.GEN.make(m, sd) : SC.GEN.baru(m, sd); };
     for (var i = 0; i < n; i++) {
-      var seed = base != null ? base + i * 101 : SC.GEN.seed(), it = SC.GEN.make(m, seed), tries = 0;
-      while (used[it.q] && tries++ < 8) { seed += 7919; it = SC.GEN.make(m, seed); }
+      var seed = base != null ? base + i * 101 : SC.GEN.seed(), it = buat(seed), tries = 0;
+      while (used[it.q] && tries++ < 8) { seed += 7919; it = buat(seed); }
       used[it.q] = 1; out.push({ ref: it.id, s: 'tiu', m: m, perm: ID5.slice() });
     }
     return out;
@@ -27,7 +27,9 @@
       var part = [], bp = SC.BLUEPRINT[s], keys = Object.keys(bp);
       keys.forEach(function (m, mi) {
         var n = bp[m];
-        if (s === 'tiu' && SC.GEN_MATERI.indexOf(m) >= 0) { part = part.concat(genN(m, n, paket ? paket * 100000 + mi * 1000 + 17 : genBase != null ? (genBase + mi * 1000 + 17) >>> 0 : null, used)); return; }
+        if (s === 'tiu' && SC.GEN_MATERI.indexOf(m) >= 0) { part = part.concat(genN(m, n, paket ? paket * 100000 + mi * 1000 + 17 : genBase != null ? (genBase + mi * 1000 + 17) >>> 0 : null, used, paket && paket <= 6)); return; }
+        /* Tryout acak dan harian: satu soal analitis dan satu soal tabel data dibuat otomatis. */
+        if (!paket && s === 'tiu' && (m === 'analitis' || m === 'induktif') && SC.GEN.punya2) { n -= 1; part = part.concat(genN(m, 1, genBase != null ? (genBase + mi * 1000 + 53) >>> 0 : null, used)); }
         var P = paket && bank.paket[paket] ? bank.paket[paket][s].filter(function (it) { return it.m === m; }) : [];
         var chosen = paket ? P.slice(0, n) : [];
         if (chosen.length < n) {
@@ -36,7 +38,7 @@
           chosen = chosen.concat(shuffle(rng, pool).slice(0, n - chosen.length));
         }
         chosen.forEach(function (it) { used[it.id] = 1; part.push(refOf(rng, it)); });
-        if (chosen.length < n && s === 'tiu' && m === 'silogisme') part = part.concat(genN('silogisme', n - chosen.length, paket ? paket * 100000 + 999 : genBase != null ? (genBase + 999) >>> 0 : null, used));
+        if (chosen.length < n && s === 'tiu' && m === 'silogisme') part = part.concat(genN('silogisme', n - chosen.length, paket ? paket * 100000 + 999 : genBase != null ? (genBase + 999) >>> 0 : null, used, true));
       });
       var need = SC.RULES.jumlah[s] - part.length;
       if (need > 0) {
@@ -47,27 +49,34 @@
     });
     return out;
   };
-  SC.susunLatihan = function (bank, s, materi, n) {
-    var rng = SC.Rng(SC.GEN.seed()), used = {}, out = [], per = {};
+  /* jenis (khusus TWK): 'bank' = soal tertulis, 'campur' = seperempatnya hafalan otomatis, 'hafal' = semua hafalan otomatis */
+  SC.susunLatihan = function (bank, s, materi, n, jenis) {
+    var rng = SC.Rng(SC.GEN ? SC.GEN.seed() : Date.now()), used = {}, out = [], per = {}, inti = {};
     materi.forEach(function (m, i) { per[m] = Math.floor(n / materi.length) + (i < n % materi.length ? 1 : 0); });
+    var hafal = function (m, k) { SC.FAKTA.materi(rng, m, k, inti).forEach(function (ref) { var it = SC.FAKTA.dariRef(ref); out.push(refOf(rng, it)); }); };
     materi.forEach(function (m) {
       var k = per[m]; if (!k) return;
       if (s === 'tiu' && SC.GEN_MATERI.indexOf(m) >= 0) { out = out.concat(genN(m, k, null, used)); return; }
       var pool = shuffle(rng, bank.items.filter(function (it) { return it.s === s && it.m === m; }));
-      var g = s === 'tiu' && m === 'silogisme' ? Math.min(k, Math.round(k / 2)) : 0;
+      var otomatis = s === 'tiu' && (m === 'silogisme' || (SC.GEN.punya2 && SC.GEN.punya2(m)));
+      var g = otomatis ? Math.min(k, Math.round(k / 2)) : s === 'twk' && SC.FAKTA ? (jenis === 'hafal' ? k : jenis === 'campur' ? Math.round(k / 4) : 0) : 0;
       pool.slice(0, k - g).forEach(function (it) { out.push(refOf(rng, it)); });
       var kurang = k - Math.min(pool.length, k - g);
-      if (kurang > 0 && s === 'tiu' && m === 'silogisme') out = out.concat(genN('silogisme', kurang, null, used));
+      if (kurang > 0 && otomatis) out = out.concat(genN(m, kurang, null, used));
+      else if (kurang > 0 && s === 'twk' && SC.FAKTA) hafal(m, kurang);
     });
     return shuffle(rng, out);
   };
+  /* Tryout satu subtes: susunan sama dengan satu paket SKD, soalnya acak dari seluruh bank. */
+  SC.susunSubtes = function (bank, s) { return SC.susunSimulasi(bank, null, SC.GEN.seed(), null).filter(function (x) { return x.s === s; }); };
+  SC.menitSubtes = function (s) { return Math.round(SC.RULES.jumlah[s] * SC.RULES.durasi / 110); };
 
   /* Soal yang jawaban terakhirnya masih salah (TWK, TIU) atau bernilai 1-3 (TKP), dibaca dari riwayat di perangkat. */
-  SC.soalSalah = function (bank) {
+  SC.soalSalah = function (bank, jab) {
     var lihat = {}, out = [];
     SC.history.all().forEach(function (a) {
       (a.items || []).forEach(function (x, i) {
-        var ref = x[0], pick = a.ans && a.ans[i]; if (pick == null || lihat[ref]) return;
+        var ref = x[0], pick = a.ans && a.ans[i]; if (pick == null || lihat[ref] || (x[1] === 'skb') !== !!jab || (jab && a.jab !== jab)) return;
         lihat[ref] = 1;
         var it = SC.resolve(bank, ref); if (!it) return;
         var asli = +String(x[3])[pick], ok = x[1] === 'tkp' ? it.sc[asli] >= 4 : asli === it.a;
@@ -85,10 +94,10 @@
 
   /* ================= penilaian ================= */
   SC.hitung = function (bank, att) {
-    var skor = { twk: 0, tiu: 0, tkp: 0, total: 0 }, per = {}, kosong = 0, benar = 0, salah = 0;
+    var skor = { twk: 0, tiu: 0, tkp: 0, skb: 0, total: 0 }, per = {}, kosong = 0, benar = 0, salah = 0;
     att.items.forEach(function (x, i) {
-      var it = SC.resolve(bank, x.ref), pick = att.ans[i], key = x.s + '.' + x.m;
-      var st = per[key] = per[key] || { s: x.s, m: x.m, n: 0, ok: 0, poin: 0 };
+      var it = SC.resolve(bank, x.ref), pick = att.ans[i], tp = x.s === 'skb' && it ? it.tp : '', key = x.s + '.' + x.m + (tp ? '.' + tp : '');
+      var st = per[key] = per[key] || { s: x.s, m: x.m, n: 0, ok: 0, poin: 0 }; if (tp) st.tp = tp;
       st.n++;
       if (pick == null) { kosong++; return; }
       if (!it) return;
@@ -97,7 +106,7 @@
       else if (orig === it.a) { skor[x.s] += 5; st.ok++; st.poin += 5; benar++; }
       else salah++;
     });
-    skor.total = skor.twk + skor.tiu + skor.tkp;
+    skor.total = skor.twk + skor.tiu + skor.tkp + skor.skb; if (!skor.skb) delete skor.skb;
     return { skor: skor, per: per, kosong: kosong, benar: benar, salah: salah };
   };
 
@@ -161,7 +170,7 @@
     var x = ex.items[i], it = this.item(i), r = this.root;
     $('.no', r).textContent = i + 1;
     $('.soal-tag', r).textContent = x.s.toUpperCase();
-    $('.soal-materi', r).textContent = SC.MATERI[x.s][x.m] || '';
+    $('.soal-materi', r).textContent = SC.namaMateri(x.s, x.m, it && it.tp);
     if (!it) { $('.soal-q', r).innerHTML = '<p>Soal ini tidak lagi tersedia di bank soal.</p>'; $('.opsi-list', r).innerHTML = ''; return; }
     $('.soal-q', r).innerHTML = it.q;
     var locked = ex.instant && ex.ans[i] != null;
@@ -240,7 +249,7 @@
     this.destroy();
     var res = SC.hitung(this.bank, ex), now = Date.now();
     var att = {
-      id: ex.id, mode: ex.mode, title: ex.title, paket: ex.paket || null, tanggal: ex.tanggal || null, kategori: ex.kategori || 'umum', nama: ex.nama || '',
+      id: ex.id, mode: ex.mode, title: ex.title, paket: ex.paket || null, tanggal: ex.tanggal || null, kategori: ex.kategori || 'umum', nama: ex.nama || '', jab: ex.jab || undefined,
       date: now, used: now - ex.start, dur: ex.ends ? ex.ends - ex.start : 0,
       items: ex.items.map(function (x) { return [x.ref, x.s, x.m, x.perm.join('')]; }), ans: ex.ans, ragu: ex.ragu,
       skor: res.skor, per: res.per, kosong: res.kosong, benar: res.benar, salah: res.salah, subtes: ex.subtes
@@ -261,15 +270,15 @@
   SC.Ujian = Ujian;
 
   function attItems(att) { return att.items.map(function (a) { return { ref: a[0], s: a[1], m: a[2], perm: a[3].split('').map(Number) }; }); }
-  SC.attItems = attItems;
+  SC.attItems = attItems; SC.refOf = refOf;
 
   /* ================= hasil ================= */
   SC.renderHasil = function (root, att, bank, base) {
-    var sim = att.mode === 'simulasi', sk = att.skor, ev = sim ? SC.evaluasi(sk, att.kategori) : null;
-    var per = Object.keys(att.per).map(function (k) { return att.per[k]; }).sort(function (a, b) { return a.s === b.s ? (a.ok / a.n) - (b.ok / b.n) : ['twk', 'tiu', 'tkp'].indexOf(a.s) - ['twk', 'tiu', 'tkp'].indexOf(b.s); });
+    var sim = att.mode === 'simulasi', skb = att.mode === 'skb', sk = att.skor, ev = sim ? SC.evaluasi(sk, att.kategori) : null;
+    var per = Object.keys(att.per).map(function (k) { return att.per[k]; }).sort(function (a, b) { return a.s === b.s ? (a.ok / a.n) - (b.ok / b.n) : ['twk', 'tiu', 'tkp', 'skb'].indexOf(a.s) - ['twk', 'tiu', 'tkp', 'skb'].indexOf(b.s); });
     var rows = per.map(function (p) {
       var pct = Math.round(p.ok / p.n * 100);
-      return '<tr><td>' + p.s.toUpperCase() + '</td><td>' + esc(SC.MATERI[p.s][p.m]) + '</td><td>' + (p.s === 'tkp' ? p.poin + ' poin dari ' + p.n * 5 : p.ok + ' dari ' + p.n + ' benar') + '</td><td><span class="mini"><span style="width:' + (p.s === 'tkp' ? Math.round(p.poin / (p.n * 5) * 100) : pct) + '%"></span></span></td></tr>';
+      return '<tr><td>' + p.s.toUpperCase() + '</td><td>' + esc(SC.namaMateri(p.s, p.m, p.tp)) + '</td><td>' + (p.s === 'tkp' ? p.poin + ' poin dari ' + p.n * 5 : p.ok + ' dari ' + p.n + ' benar') + '</td><td><span class="mini"><span style="width:' + (p.s === 'tkp' ? Math.round(p.poin / (p.n * 5) * 100) : pct) + '%"></span></span></td></tr>';
     }).join('');
     var K = SC.RULES.kategori[att.kategori || 'umum'];
     var tabel = sim ? '<table class="cat-score"><thead><tr><th>Subtes</th><th>Nilai</th><th>Ambang batas</th><th>Keterangan</th></tr></thead><tbody>' +
@@ -277,12 +286,12 @@
       '<tr class="tot"><td>Total</td><td><b>' + sk.total + '</b></td><td>' + (K.total != null ? K.total : '–') + '</td><td>' + (ev.lulus ? '<span class="ok">Memenuhi ambang batas</span>' : '<span class="no">Belum memenuhi</span>') + '</td></tr></tbody></table>' : '';
     var nSoal = att.items.length, dijawab = nSoal - att.kosong, nTkp = att.items.filter(function (x) { return x[1] === 'tkp'; }).length, nPg = nSoal - nTkp;
     root.innerHTML = '<section class="hasil wrap">' +
-      '<p class="crumb-in"><a href="' + base + '">' + (sim ? 'Simulasi' : 'Latihan') + '</a></p>' +
+      '<p class="crumb-in"><a href="' + base + '">' + (sim ? 'Simulasi' : skb ? 'Latihan SKB' : 'Latihan') + '</a></p>' +
       '<h1 class="h-hasil">' + (sim ? 'Hasil ' + esc(att.title) : 'Hasil ' + esc(att.title)) + '</h1>' +
       '<p class="hasil-meta">' + SC.tanggal(att.date, true) + '. Dijawab ' + dijawab + ' dari ' + nSoal + ' soal dalam ' + SC.durasi(att.used) + '.</p>' +
-      (sim ? '<div class="hasil-grid"><div class="papan-wrap">' + SC.renderPapan(sk, att.kategori) + '<p class="papan-cap">Garis tegak menandai ambang batas ' + esc(K.label.toLowerCase()) + ' (' + esc(SC.RULES.ref) + ').</p></div><div>' + tabel +
+      (sim ? '<div class="hasil-grid"><div class="papan-wrap">' + SC.renderPapan(sk, att.kategori) + '<p class="papan-cap">Garis tegak menandai ambang batas ' + esc(K.label.toLowerCase()) + ' (' + esc(K.ref || SC.RULES.ref) + ').</p></div><div>' + tabel +
         (ev.lulus ? '<p class="verdict ok">Nilaimu memenuhi semua ambang batas. Pertahankan, lalu kejar nilai total setinggi mungkin karena kelulusan SKD juga ditentukan peringkat.</p>' : '<p class="verdict no">Belum memenuhi: ' + ev.kurang.join(', ') + '. Fokuskan latihan pada materi dengan bar terpendek di bawah.</p>') + '</div></div>'
-        : '<div class="lat-sum">' + (nPg ? '<div><b>' + att.benar + '</b><span>benar dari ' + nPg + (nTkp ? ' soal TWK dan TIU' : '') + '</span></div>' : '') + (nTkp ? '<div><b>' + sk.tkp + '</b><span>poin TKP dari ' + nTkp * 5 + '</span></div>' : '') + '<div><b>' + att.kosong + '</b><span>tidak dijawab</span></div></div>') +
+        : '<div class="lat-sum">' + (skb ? '<div><b>' + att.benar * 5 + '</b><span>nilai dari ' + nPg * 5 + ' (benar × 5)</span></div>' : '') + (nPg ? '<div><b>' + att.benar + '</b><span>benar dari ' + nPg + (nTkp ? ' soal TWK dan TIU' : ' soal') + '</span></div>' : '') + (nTkp ? '<div><b>' + sk.tkp + '</b><span>poin TKP dari ' + nTkp * 5 + '</span></div>' : '') + '<div><b>' + att.kosong + '</b><span>tidak dijawab</span></div></div>') +
       '<h2>Rincian per materi</h2><div class="tbl-wrap"><table class="per-materi"><thead><tr><th>Subtes</th><th>Materi</th><th>Hasil</th><th><span class="sr">Grafik</span></th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
       '<div class="hasil-act"><a class="btn btn-ink" href="#/bahas/' + att.id + '">Lihat pembahasan</a><button type="button" class="btn btn-line ulang">Ulangi</button><button type="button" class="btn btn-line bagikan" data-bagikan>Bagikan hasil</button><a class="btn btn-line" href="' + SC.BASE + 'riwayat/">Riwayat nilai</a></div>' +
       '<aside class="dukung-card"><p>SiapCPNS gratis, tanpa iklan, dan tanpa login. Kalau latihan ini membantu, dukung pengembangannya lewat Saweria agar bank soal terus bertambah.</p><a class="btn btn-ink" href="' + SC.LINK.saweria + '" target="_blank" rel="noopener">Dukung di Saweria</a></aside></section>';
@@ -290,7 +299,8 @@
     var poinTkp = sk.tkp + ' poin TKP dari ' + nTkp * 5;
     var txt = sim ? 'Nilai simulasi CAT SKD saya di SiapCPNS: TWK ' + sk.twk + ', TIU ' + sk.tiu + ', TKP ' + sk.tkp + ', total ' + sk.total + (ev.lulus ? ' (memenuhi ambang batas)' : '') + '. Coba juga:'
       : 'Hasil ' + att.title + ' saya di SiapCPNS: ' + (nPg ? att.benar + ' dari ' + nPg + ' soal benar' + (nTkp ? ' dan ' + poinTkp : '') : poinTkp) + '. Coba juga:';
-    var url = location.origin + location.pathname;
+    var url = location.origin + location.pathname, kb = String(att.paket || '').indexOf('b:') === 0 ? att.paket.slice(2) : '';
+    if (kb) { url += '#/bareng/' + kb; txt = txt.replace(/ Coba juga:$/, ' Kerjakan soal yang sama (kode ' + kb + '), lalu bandingkan nilai kita:'); }
     SC.pasangBagikan($('.bagikan', root), $('.hasil-act', root), {
       teks: txt, url: url, judul: att.title, namaBerkas: 'hasil-' + (sim ? 'simulasi-skd' : 'latihan') + '-siapcpns.png',
       gambar: function () {
@@ -437,13 +447,30 @@
           return '<li class="' + cls + '"><span class="bub">' + LET[k] + '</span><span class="ot">' + it.o[orig] + (x.s === 'tkp' ? '<span class="poin">' + it.sc[orig] + ' poin</span>' : '') + '</span>' + (k === r.pick ? '<span class="tagpick">Jawabanmu</span>' : '') + '</li>';
         }).join('');
         var stTxt = { benar: x.s === 'tkp' ? '5 poin' : 'Benar', salah: 'Salah', kurang: x.s === 'tkp' && r.pick != null ? it.sc[x.perm[r.pick]] + ' poin' : '', kosong: 'Tidak dijawab' }[r.st];
-        return '<li class="bh st-' + r.st + '" value="' + (r.i + 1) + '"><div class="bh-head"><span class="soal-tag">' + x.s.toUpperCase() + '</span><span class="soal-materi">' + esc(SC.MATERI[x.s][x.m]) + '</span><span class="bh-st">' + stTxt + (att.ragu[r.i] ? ', ditandai ragu-ragu' : '') + '</span></div>' +
+        return '<li class="bh st-' + r.st + '" value="' + (r.i + 1) + '"><div class="bh-head"><span class="soal-tag">' + x.s.toUpperCase() + '</span><span class="soal-materi">' + esc(SC.namaMateri(x.s, x.m, it.tp)) + '</span><span class="bh-st">' + stTxt + (att.ragu[r.i] ? ', ditandai ragu-ragu' : '') + '</span></div>' +
           '<div class="soal-q">' + it.q + '</div><ul class="bo-list' + (it.fig ? ' fig-opts' : '') + '">' + opts + '</ul><div class="bahas"><h3>Pembahasan</h3>' + it.p + '</div>' +
           '<p class="lapor"><a href="https://github.com/Rahmat24434/siapcpns/issues/new?title=' + encodeURIComponent('Koreksi soal ' + x.ref) + '" target="_blank" rel="noopener">Laporkan kesalahan soal</a></p></li>';
       }).join('') || '<li class="kosong-list">Tidak ada soal pada filter ini.</li>';
     }
     $$('.chip', root).forEach(function (c) { c.onclick = function () { filt = c.getAttribute('data-f'); $$('.chip', root).forEach(function (o) { o.setAttribute('aria-pressed', String(o === c)); }); draw(); }; });
     draw(); w.scrollTo(0, 0);
+  };
+
+  /* ================= kode tryout bareng ================= */
+  // Kode 6 huruf: lima huruf menentukan soal, satu huruf memastikan bank soalnya sama. Tidak ada data yang dikirim ke server.
+  var HURUF_KODE = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
+  function cekKode(n, bank) { return HURUF_KODE.charAt((n * 7 + (n >>> 9) + bank.items.length * 13) % 32); }
+  SC.buatKode = function (bank) {
+    var n = SC.GEN.seed() >>> 7, t = '', x = n; for (var i = 0; i < 5; i++) { t = HURUF_KODE.charAt(x % 32) + t; x = Math.floor(x / 32); }
+    return t + cekKode(n, bank);
+  };
+  /* Hasil: {n: benih} bila sah, {salah: alasan} bila tidak. */
+  SC.bacaKode = function (kode, bank) {
+    var k = String(kode || '').toUpperCase().replace(/[^0-9A-Z]/g, '').replace(/O/g, 'Q').replace(/[I1]/g, 'L').replace(/0/g, 'Q'), n = 0;
+    if (k.length !== 6) return { salah: 'Kode terdiri atas 6 huruf dan angka.' };
+    for (var i = 0; i < 5; i++) { var j = HURUF_KODE.indexOf(k.charAt(i)); if (j < 0) return { salah: 'Kode tidak dikenali. Periksa lagi hurufnya.' }; n = n * 32 + j; }
+    if (cekKode(n, bank) !== k.charAt(5)) return { salah: 'Kode ini salah ketik atau dibuat sebelum bank soal diperbarui. Minta temanmu membuat kode baru.' };
+    return { n: n, kode: k };
   };
 
   /* ================= halaman simulasi ================= */
@@ -485,6 +512,11 @@
           if (ex && ex.mode === 'simulasi' && !ex.selesai) { setIntro(false); return mulai(ex); }
           location.hash = '#/'; return;
         }
+        if (hsh[0] === 'bareng' && hsh[1]) {
+          var kd = SC.bacaKode(hsh[1], bank);
+          if (kd.salah) { SC.toast(kd.salah); setIntro(true); setup(); return; }
+          konfirmasi('b:' + kd.kode); return;
+        }
         setIntro(true); setup();
       }
       function best(p) {
@@ -505,11 +537,14 @@
               '<div class="pk-best">' + (b ? 'Nilaimu hari ini <b>' + b.skor.total + '</b>' : 'Belum dicoba hari ini') + (r > 1 ? '<span class="runtun">' + r + ' hari berturut-turut</span>' : '') + '</div>' +
               '<button type="button" class="btn btn-ink mulai" data-p="harian">Mulai</button></li>';
           })() +
-          pk.map(function (p) {
+          '<li class="pk-acak"><div class="pk-name"><b>Tryout acak</b><span>Soal diambil acak dari ' + SC.num(bank.items.length) + ' soal di bank, soal hitungan dan gambar dibuat baru</span></div><div class="pk-best">' + (best(0) ? 'Terbaik <b>' + best(0).skor.total + '</b>' : 'Belum dicoba') + '</div><button type="button" class="btn btn-ink mulai" data-p="0">Mulai</button></li></ul>' +
+          '<h3 class="pk-judul">' + pk.length + ' paket tetap, 110 soal per paket</h3><ul class="pk-kisi">' + pk.map(function (p) {
             var b = best(p);
-            return '<li><div class="pk-name"><b>Paket ' + p + '</b><span>110 soal, ' + set.durasi + ' menit</span></div><div class="pk-best">' + (b ? 'Terbaik <b>' + b.skor.total + '</b>' + (b.lulus ? ' <span class="ok">memenuhi PG</span>' : ' <span class="no">belum PG</span>') : 'Belum dicoba') + '</div><button type="button" class="btn btn-ink mulai" data-p="' + p + '">Mulai</button></li>';
-          }).join('') +
-          '<li class="pk-acak"><div class="pk-name"><b>Tryout acak</b><span>Soal diambil acak dari seluruh bank, soal hitungan dan gambar dibuat baru</span></div><div class="pk-best">' + (best(0) ? 'Terbaik <b>' + best(0).skor.total + '</b>' : 'Belum dicoba') + '</div><button type="button" class="btn btn-ink mulai" data-p="0">Mulai</button></li></ul>' +
+            return '<li><button type="button" class="mulai pk-kotak' + (b ? b.lulus ? ' lulus' : ' belum' : '') + '" data-p="' + p + '"><b>Paket ' + p + '</b><span>' + (b ? 'Terbaik ' + b.skor.total + (b.lulus ? ', memenuhi PG' : ', belum PG') : 'Belum dicoba') + '</span></button></li>';
+          }).join('') + '</ul>' +
+          '<div class="bareng"><div><h3>Tryout bareng teman</h3><p>Buat kode, lalu kirim ke teman. Semua yang memakai kode itu mendapat 110 soal yang sama, jadi nilainya bisa dibandingkan.</p><button type="button" class="btn btn-line" id="buat-kode">Buat kode baru</button><div id="kode-baru" hidden></div></div>' +
+          '<div><h3>Punya kode?</h3><form id="f-kode"><label for="i-kode">Kode dari teman</label><div class="baris-kode"><input type="text" id="i-kode" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Contoh: K7Q2M9"><button class="btn btn-ink">Kerjakan</button></div><p class="salah-kode" role="alert"></p></form></div></div>' +
+          '<p class="muted">Waktumu terbatas? Kerjakan <a href="' + SC.BASE + 'latihan/">tryout satu subtes</a> sekitar setengah jam. Setelah lulus SKD, lanjut ke <a href="' + SC.BASE + 'skb/">latihan SKB per jabatan</a>.</p>' +
           '<details class="sim-opt"><summary>Pengaturan peserta</summary><div class="form-grid">' +
           '<label>Nama di layar ujian<input type="text" id="f-nama" maxlength="40" value="' + esc(set.nama) + '" placeholder="Opsional"></label>' +
           '<label>Jenis kebutuhan (untuk ambang batas)<select id="f-kat">' + Object.keys(SC.RULES.kategori).map(function (k) { return '<option value="' + k + '"' + (set.kategori === k ? ' selected' : '') + '>' + esc(SC.RULES.kategori[k].label) + '</option>'; }).join('') + '</select></label>' +
@@ -517,23 +552,36 @@
         var simpan = function () { set = { nama: $('#f-nama').value.trim(), kategori: $('#f-kat').value, durasi: +$('#f-dur').value }; SC.store.set('simset', set); };
         $$('#f-nama,#f-kat,#f-dur', root).forEach(function (el) { el.onchange = simpan; });
         $$('.mulai', root).forEach(function (b) { b.onclick = function () { simpan(); var v = b.getAttribute('data-p'); konfirmasi(v === 'harian' ? 'harian' : +v); }; });
+        $('#buat-kode').onclick = function () {
+          var k = SC.buatKode(bank), url = location.origin + location.pathname + '#/bareng/' + k, pesan = 'Ayo tryout SKD bareng. Buka ' + url + ' atau masukkan kode ' + k + ' di SiapCPNS. Soal kita sama, nanti bandingkan nilainya.';
+          var kot = $('#kode-baru'); kot.hidden = false;
+          kot.innerHTML = '<p class="kode-besar">' + k + '</p><div class="kode-aksi"><button type="button" class="btn btn-line" data-salin>Salin tautan</button><a class="btn btn-line" href="https://wa.me/?text=' + encodeURIComponent(pesan) + '" target="_blank" rel="noopener">Kirim ke WhatsApp</a><button type="button" class="btn btn-ink" data-kerja>Kerjakan sekarang</button></div>';
+          $('[data-salin]', kot).onclick = function () { if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { SC.toast('Tautan disalin.'); }); };
+          $('[data-kerja]', kot).onclick = function () { simpan(); location.hash = '#/bareng/' + k; };
+        };
+        $('#f-kode').onsubmit = function (e) {
+          e.preventDefault(); var kd = SC.bacaKode($('#i-kode').value, bank);
+          if (kd.salah) { $('.salah-kode', root).textContent = kd.salah; return; }
+          simpan(); if (location.hash === '#/bareng/' + kd.kode) route(); else location.hash = '#/bareng/' + kd.kode;
+        };
         var bb = $('.buang', root); if (bb) bb.onclick = function () { if (w.confirm('Ujian yang belum selesai akan dihapus. Lanjutkan?')) { SC.store.del('active'); setup(); } };
       }
       function konfirmasi(p) {
         var set = SC.store.get('simset', { nama: '', kategori: 'umum', durasi: 100 }), act = SC.store.get('active', null);
-        if (act && !act.selesai && !w.confirm('Masih ada ujian yang belum selesai. Mulai ujian baru dan buang ujian itu?')) return;
+        var kode = String(p).indexOf('b:') === 0 ? String(p).slice(2) : '';
+        if (act && !act.selesai && !w.confirm('Masih ada ujian yang belum selesai. Mulai ujian baru dan buang ujian itu?')) { if (kode) { location.hash = '#/'; } return; }
         setIntro(false); w.scrollTo(0, 0);
         root.innerHTML = '<section class="wrap konfirm"><h1>Konfirmasi data peserta</h1><table class="data-peserta"><tbody>' +
-          '<tr><th>Nama</th><td>' + esc(set.nama || 'Peserta') + '</td></tr><tr><th>Jenis tes</th><td>Seleksi Kompetensi Dasar (SKD), ' + (p === 'harian' ? 'tryout harian ' + SC.labelTanggal(SC.hariIni()) : p ? 'Paket ' + p : 'tryout acak') + '</td></tr>' +
+          '<tr><th>Nama</th><td>' + esc(set.nama || 'Peserta') + '</td></tr><tr><th>Jenis tes</th><td>Seleksi Kompetensi Dasar (SKD), ' + (p === 'harian' ? 'tryout harian ' + SC.labelTanggal(SC.hariIni()) : kode ? 'tryout bareng, kode ' + kode : p ? 'Paket ' + p : 'tryout acak') + '</td></tr>' +
           '<tr><th>Jumlah soal</th><td>110 (TWK 30, TIU 35, TKP 45)</td></tr><tr><th>Waktu</th><td>' + set.durasi + ' menit</td></tr><tr><th>Ambang batas</th><td>' + esc(SC.RULES.kategori[set.kategori].label) + '</td></tr></tbody></table>' +
           '<h2>Petunjuk</h2><ul class="petunjuk"><li>Pilih satu jawaban. Jawaban bisa diubah selama waktu masih berjalan.</li><li>Tandai <b>Ragu-ragu</b> untuk soal yang ingin dicek ulang. Nomor soal berwarna kuning.</li><li>TWK dan TIU: benar 5, salah atau kosong 0. TKP: setiap pilihan bernilai 1 sampai 5, kosong 0.</li><li>Ujian berakhir saat waktu habis atau kamu menekan <b>Selesai ujian</b>. Pintasan papan ketik: A–E memilih, panah kiri/kanan pindah soal, R ragu-ragu.</li></ul>' +
           '<label class="cek"><input type="checkbox" id="siap"> Saya sudah membaca petunjuk dan siap mengerjakan.</label><div class="konfirm-act"><a class="btn btn-line" href="#/">Kembali</a><button type="button" class="btn btn-ink" id="go" disabled>Mulai ujian</button></div></section>';
         $('#siap').onchange = function () { $('#go').disabled = !this.checked; };
         $('#go').onclick = function () {
-          var harian = p === 'harian', tgl = SC.hariIni(), h = hashStr('siapcpns-harian-' + tgl);
-          var seed = harian ? h : p ? 0x5C0000 + p : SC.GEN.seed();
-          var items = SC.susunSimulasi(bank, harian ? null : p || null, seed, harian ? (h ^ 0x9E3779B9) >>> 0 : null), now = Date.now();
-          var ex = { v: 1, id: 's' + now.toString(36), mode: 'simulasi', title: harian ? 'Tryout SKD harian ' + SC.labelTanggal(tgl) : p ? 'Tryout SKD Paket ' + p : 'Tryout SKD acak', paket: harian ? 'harian' : p || 0, tanggal: harian ? tgl : null, kategori: set.kategori, nama: set.nama, noPeserta: noPeserta(),
+          var harian = p === 'harian', tgl = SC.hariIni(), h = hashStr(kode ? 'siapcpns-bareng-' + kode : 'siapcpns-harian-' + tgl), sama = harian || kode;
+          var seed = sama ? h : p ? 0x5C0000 + p : SC.GEN.seed();
+          var items = SC.susunSimulasi(bank, sama ? null : p || null, seed, sama ? (h ^ 0x9E3779B9) >>> 0 : null), now = Date.now();
+          var ex = { v: 1, id: 's' + now.toString(36), mode: 'simulasi', title: harian ? 'Tryout SKD harian ' + SC.labelTanggal(tgl) : kode ? 'Tryout bareng ' + kode : p ? 'Tryout SKD Paket ' + p : 'Tryout SKD acak', paket: harian ? 'harian' : p || 0, tanggal: harian ? tgl : null, kategori: set.kategori, nama: set.nama, noPeserta: noPeserta(),
             items: items, ans: items.map(function () { return null; }), ragu: items.map(function () { return false; }), cur: 0, start: now, ends: now + set.durasi * 60000, subtes: ['twk', 'tiu', 'tkp'] };
           SC.store.set('active', ex);
           if (location.hash === '#/ujian') route(); else location.hash = '#/ujian';
@@ -554,8 +602,8 @@
     root.innerHTML = '<p class="loading wrap">Memuat bank soal…</p>';
     SC.loadBank().then(function (bank) {
       function setIntro(v) { if (intro) intro.hidden = !v; }
-      var qs = new URLSearchParams(location.search), st = SC.store.get('latset', { s: 'twk', m: {}, n: 10, instant: true, waktu: false });
-      if (qs.get('s') && SC.MATERI[qs.get('s')]) { st.s = qs.get('s'); if (qs.get('m')) { st.m[st.s] = [qs.get('m')]; } }
+      var qs = new URLSearchParams(location.search), st = SC.store.get('latset', { s: 'twk', m: {}, n: 10, instant: true, waktu: false, jenis: 'campur' });
+      if (qs.get('s') && SC.MATERI[qs.get('s')]) { st.s = qs.get('s'); if (qs.get('m')) { st.m[st.s] = [qs.get('m')]; } if (/^(campur|bank|hafal)$/.test(qs.get('jenis') || '')) st.jenis = qs.get('jenis'); }
       function route() {
         if (ujian && !(ujian.ex && ujian.ex.selesai)) return;
         var hsh = location.hash.replace(/^#\/?/, '').split('/');
@@ -571,7 +619,7 @@
         }
         setIntro(true); setup();
       }
-      function hitungMateri(s, m) { return SC.GEN_MATERI.indexOf(m) >= 0 ? '∞' : bank.items.filter(function (it) { return it.s === s && it.m === m; }).length + (m === 'silogisme' ? '+' : ''); }
+      function hitungMateri(s, m) { return SC.GEN_MATERI.indexOf(m) >= 0 ? '∞' : bank.items.filter(function (it) { return it.s === s && it.m === m; }).length + (m === 'silogisme' || m === 'analitis' || m === 'induktif' || (s === 'twk' && SC.FAKTA) ? '+' : ''); }
       function setup() {
         var act = SC.store.get('active', null);
         var tabs = ['twk', 'tiu', 'tkp'].map(function (s) { return '<button type="button" class="tab" data-s="' + s + '" aria-selected="' + (st.s === s) + '">' + s.toUpperCase() + '<span>' + esc(SC.SUBTES[s]) + '</span></button>'; }).join('');
@@ -589,11 +637,13 @@
             return '<div class="lat-cepat"><div><h2>Latihan kilat</h2><p>12 soal campuran TWK, TIU, dan TKP dalam 10 menit. Pas untuk sela waktu.</p><button type="button" class="btn btn-line" id="go-kilat">Mulai latihan kilat</button></div>' +
               '<div><h2>Ulangi yang salah</h2>' + (sl.length ? '<p>' + sl.length + ' soal yang terakhir kamu jawab masih salah, atau nilai TKP-nya di bawah 4: ' + ['twk', 'tiu', 'tkp'].filter(function (s) { return c[s]; }).map(function (s) { return s.toUpperCase() + ' ' + c[s]; }).join(', ') + '.</p><button type="button" class="btn btn-line" id="go-salah">Ulangi ' + Math.min(20, sl.length) + ' soal</button>' : '<p>Soal yang salah dari latihan dan simulasi akan terkumpul di sini supaya bisa diulang.</p>') + '</div></div>';
           })() +
+          '<h2>Tryout satu subtes</h2><div class="sub-tryout">' + ['twk', 'tiu', 'tkp'].map(function (s) { return '<button type="button" class="pk-kotak" data-sub="' + s + '"><b>' + s.toUpperCase() + '</b><span>' + SC.RULES.jumlah[s] + ' soal, ' + SC.menitSubtes(s) + ' menit</span></button>'; }).join('') + '</div>' +
           '<h2>Atur latihan</h2><div class="tabs" role="tablist">' + tabs + '</div>' +
           '<fieldset class="fs-mat"><legend>Materi <button type="button" class="link-btn semua">Pilih semua</button></legend>' + mats + '</fieldset>' +
-          '<div class="form-grid"><label>Jumlah soal<select id="f-n">' + [5, 10, 20, 30, 45].map(function (n) { return '<option' + (st.n === n ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select></label>' +
+          '<div class="form-grid"><label>Jumlah soal<select id="f-n">' + [5, 10, 20, 30, 45, 60, 100].map(function (n) { return '<option' + (st.n === n ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select></label>' +
           '<label>Pembahasan<select id="f-mode"><option value="1"' + (st.instant ? ' selected' : '') + '>Langsung setelah menjawab</option><option value="0"' + (!st.instant ? ' selected' : '') + '>Di akhir latihan</option></select></label>' +
-          '<label>Batas waktu<select id="f-w"><option value="0"' + (!st.waktu ? ' selected' : '') + '>Tanpa batas waktu</option><option value="1"' + (st.waktu ? ' selected' : '') + '>Seperti CAT (±54 detik per soal)</option></select></label></div>' +
+          '<label>Batas waktu<select id="f-w"><option value="0"' + (!st.waktu ? ' selected' : '') + '>Tanpa batas waktu</option><option value="1"' + (st.waktu ? ' selected' : '') + '>Seperti CAT (±54 detik per soal)</option></select></label>' +
+          (st.s === 'twk' ? '<label>Jenis soal TWK<select id="f-jenis">' + [['campur', 'Kasus dan sedikit hafalan'], ['bank', 'Kasus dan pemahaman saja'], ['hafal', 'Hafalan saja, tanpa batas']].map(function (x) { return '<option value="' + x[0] + '"' + ((st.jenis || 'campur') === x[0] ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select></label>' : '') + '</div>' +
           '<button type="button" class="btn btn-ink btn-big" id="go-lat">Mulai latihan</button></section>';
         $$('.tab', root).forEach(function (t) { t.onclick = function () { st.s = t.getAttribute('data-s'); SC.store.set('latset', st); setup(); }; });
         function mulaiSet(judul, items, instant, menit) {
@@ -603,14 +653,15 @@
           w.scrollTo(0, 0); if (location.hash === '#/ujian') route(); else location.hash = '#/ujian';
         }
         $('#go-kilat').onclick = function () { mulaiSet('Latihan kilat 12 soal', SC.susunKilat(bank), false, 10); };
+        $$('[data-sub]', root).forEach(function (b) { b.onclick = function () { var s = b.getAttribute('data-sub'); mulaiSet('Tryout ' + s.toUpperCase() + ' ' + SC.RULES.jumlah[s] + ' soal', SC.susunSubtes(bank, s), false, SC.menitSubtes(s)); }; });
         if ($('#go-salah')) $('#go-salah').onclick = function () { mulaiSet('Ulangi soal yang salah', SC.susunUlang(SC.soalSalah(bank), 20), true, 0); };
         $('.semua', root).onclick = function () { $$('.mchip input', root).forEach(function (c) { c.checked = true; }); };
         var bb = $('.buang', root); if (bb) bb.onclick = function () { SC.store.del('active'); setup(); };
         $('#go-lat').onclick = function () {
           var mats = $$('.mchip input', root).filter(function (c) { return c.checked; }).map(function (c) { return c.value; });
           if (!mats.length) { SC.toast('Pilih minimal satu materi.'); return; }
-          st.m[st.s] = mats; st.n = +$('#f-n').value; st.instant = $('#f-mode').value === '1'; st.waktu = $('#f-w').value === '1'; SC.store.set('latset', st);
-          var items = SC.susunLatihan(bank, st.s, mats, st.n); if (!items.length) { SC.toast('Soal untuk materi ini belum tersedia.'); return; }
+          st.m[st.s] = mats; st.n = +$('#f-n').value; st.instant = $('#f-mode').value === '1'; st.waktu = $('#f-w').value === '1'; if ($('#f-jenis')) st.jenis = $('#f-jenis').value; SC.store.set('latset', st);
+          var items = SC.susunLatihan(bank, st.s, mats, st.n, st.jenis || 'campur'); if (!items.length) { SC.toast('Soal untuk materi ini belum tersedia.'); return; }
           var now = Date.now(), judul = 'Latihan ' + st.s.toUpperCase() + (mats.length === 1 ? ': ' + SC.MATERI[st.s][mats[0]] : '');
           var ex = { v: 1, id: 'l' + now.toString(36), mode: 'latihan', title: judul, items: items, ans: items.map(function () { return null; }), ragu: items.map(function () { return false; }), cur: 0, start: now, ends: st.waktu ? now + Math.round(items.length * 100 / 110 * 60000) : null, instant: st.instant, subtes: [st.s] };
           var cur = SC.store.get('active', null); if (cur && !cur.selesai && !w.confirm('Ada ujian/latihan yang belum selesai. Buang dan mulai latihan baru?')) return;

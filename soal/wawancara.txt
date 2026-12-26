@@ -1,0 +1,172 @@
+// Bank pertanyaan latihan wawancara SKB, disusun sendiri untuk SiapCPNS.
+// # topik, + pertanyaan, > yang dinilai, = kerangka jawaban
+# Motivasi dan diri
++ Ceritakan tentang diri Anda.
+> Kemampuan memilih hal yang relevan dan menyampaikannya dengan runtut.
+= Pendidikan dan pengalaman yang berkaitan dengan jabatan, satu pencapaian, lalu alasan melamar. Cukup satu sampai satu setengah menit.
++ Mengapa Anda ingin menjadi PNS?
+> Motivasi melayani, bukan sekadar mencari pekerjaan yang aman.
+= Sebutkan masalah masyarakat yang ingin Anda bantu selesaikan, hubungkan dengan keahlian Anda, lalu jelaskan mengapa jalurnya lewat pemerintahan.
++ Apa kelebihan utama Anda untuk jabatan ini?
+> Kesesuaian kemampuan dengan tugas jabatan dan bukti yang mendukung.
+= Satu kelebihan, satu contoh nyata saat kelebihan itu dipakai, hasilnya, lalu kaitannya dengan uraian tugas jabatan.
++ Apa kekurangan Anda dan bagaimana mengatasinya?
+> Kejujuran, kesadaran diri, dan usaha memperbaiki.
+= Sebutkan kekurangan yang nyata tetapi tidak mengganggu inti pekerjaan, langkah yang sudah dilakukan, dan perubahan yang terlihat.
++ Apa pencapaian yang paling Anda banggakan?
+> Dorongan berprestasi dan peran pribadi dalam hasil.
+= Jelaskan keadaan awal, tugas Anda, tindakan Anda, dan hasil yang bisa diukur. Akui peran orang lain bila dikerjakan bersama.
++ Ceritakan kegagalan yang pernah Anda alami.
+> Tanggung jawab, kemampuan belajar, dan daya tahan.
+= Ceritakan bagian yang menjadi tanggung jawab Anda tanpa menyalahkan orang lain, pelajaran yang diambil, dan bukti Anda melakukannya dengan lebih baik setelah itu.
++ Di mana Anda melihat diri Anda lima tahun lagi?
+> Rencana pengembangan yang sejalan dengan jabatan.
+= Sebutkan kemampuan yang ingin dikuasai, pelatihan atau jenjang jabatan yang dituju, dan manfaatnya bagi unit kerja.
++ Mengapa kami harus memilih Anda dibanding pelamar lain?
+> Kepercayaan diri yang terukur dan tidak merendahkan orang lain.
+= Sebutkan dua kemampuan yang paling dibutuhkan jabatan, buktinya, dan kesiapan Anda bekerja sejak hari pertama. Hindari membandingkan diri dengan pelamar tertentu.
++ Bagaimana Anda belajar hal baru dalam waktu singkat?
+> Kemauan belajar dan cara belajar yang teratur.
+= Beri contoh satu hal yang pernah Anda pelajari cepat, sumber belajarnya, cara menguji pemahaman, dan hasilnya.
+# Instansi dan jabatan
++ Apa yang Anda ketahui tentang instansi ini?
+> Kesungguhan mempelajari tempat melamar.
+= Sebutkan tugas utama instansi, satu program yang sedang berjalan, dan bagian yang berkaitan dengan jabatan Anda. Pelajari situs resminya sebelum ujian.
++ Apa tugas jabatan yang Anda lamar?
+> Pemahaman uraian tugas.
+= Jelaskan tiga tugas pokok dengan bahasa sendiri dan satu contoh hasil kerjanya. Bacaannya ada di pengumuman dan peraturan jabatan fungsional terkait.
++ Apa tantangan terbesar instansi ini menurut Anda?
+> Wawasan dan cara berpikir yang membangun.
+= Pilih satu tantangan yang nyata, sebutkan dampaknya bagi masyarakat, lalu usulkan langkah kecil yang bisa dilakukan dari jabatan Anda.
++ Bagaimana latar belakang pendidikan Anda membantu pekerjaan ini?
+> Hubungan ilmu dengan praktik.
+= Ambil dua mata kuliah, praktik, atau tugas akhir, lalu jelaskan pemakaiannya dalam tugas jabatan.
++ Inovasi apa yang ingin Anda usulkan di tempat kerja?
+> Kreativitas yang realistis dan memperhatikan aturan.
+= Mulai dari masalah pengguna layanan, usulkan perbaikan sederhana, sebutkan cara menguji dan mengukur hasilnya.
++ Teknologi apa yang bisa membantu pekerjaan Anda nanti?
+> Kemampuan beradaptasi dengan sistem digital.
+= Sebutkan alat yang sudah Anda kuasai, contoh pemakaiannya, dan perhatian pada keamanan data.
++ Apa yang akan Anda lakukan pada tiga bulan pertama bekerja?
+> Kesiapan dan cara menyusun prioritas.
+= Bulan pertama mempelajari tugas dan aturan, bulan kedua mengerjakan tugas dengan pendampingan, bulan ketiga mengusulkan satu perbaikan kecil.
+# Integritas
++ Apa yang Anda lakukan bila atasan meminta Anda memalsukan data?
+> Keteguhan pada aturan dan cara menyampaikan penolakan.
+= Pastikan maksud perintahnya, jelaskan risikonya, tawarkan cara yang benar, dan gunakan saluran pengaduan bila tetap dipaksa.
++ Seorang warga memberi Anda uang sebagai ucapan terima kasih. Apa tindakan Anda?
+> Pemahaman tentang gratifikasi.
+= Tolak dengan sopan dan jelaskan bahwa pelayanan tidak dipungut biaya. Bila tidak bisa ditolak, laporkan ke unit pengendalian gratifikasi.
++ Ceritakan pengalaman ketika Anda harus jujur walaupun merugikan diri sendiri.
+> Konsistensi antara nilai dan perbuatan.
+= Jelaskan pilihan yang dihadapi, akibat yang Anda terima, dan alasan Anda tetap jujur.
++ Rekan dekat Anda sering menitip absen. Apa yang Anda lakukan?
+> Keberanian menegakkan aturan tanpa merusak hubungan kerja.
+= Ajak bicara secara pribadi, sampaikan akibatnya, tolak bila Anda diminta membantu, dan laporkan bila terus berulang.
++ Keluarga meminta Anda mempercepat pengurusan berkasnya. Bagaimana sikap Anda?
+> Objektivitas dan kemampuan mengelola benturan kepentingan.
+= Jelaskan prosedur yang sama untuk semua orang, bantu dengan informasi, dan serahkan pemeriksaannya kepada petugas lain.
++ Menurut Anda, apa penyebab korupsi dan bagaimana mencegahnya?
+> Wawasan antikorupsi dan peran diri sendiri.
+= Sebutkan tekanan, kesempatan, dan pembenaran. Tekankan perbaikan sistem, keterbukaan, dan teladan dari diri sendiri.
++ Anda menemukan kesalahan sendiri dalam laporan yang sudah dikirim. Apa langkah Anda?
+> Tanggung jawab dan kecepatan memperbaiki.
+= Segera beri tahu atasan, kirim perbaikan dengan penjelasan, dan periksa bagian lain agar kesalahan serupa tidak ada.
++ Bagaimana Anda menjaga data pribadi warga yang Anda kelola?
+> Kesadaran keamanan informasi.
+= Akses hanya sesuai tugas, tidak menyalin ke perangkat pribadi, tidak membicarakannya di luar pekerjaan, dan melapor bila terjadi kebocoran.
+# Wawasan kebangsaan
++ Bagaimana Anda menerapkan nilai Pancasila di tempat kerja?
+> Pemahaman yang bisa diwujudkan dalam tindakan.
+= Pilih satu atau dua sila dan beri contoh tindakan sehari-hari, misalnya musyawarah sebelum mengambil keputusan tim.
++ Bagaimana sikap Anda bila rekan kerja menyebarkan paham yang menolak Pancasila?
+> Kesetiaan pada negara dan cara bertindak yang benar.
+= Tidak ikut menyebarkan, mengingatkan dengan tenang, menyimpan bukti, dan melaporkannya kepada pimpinan atau unit yang berwenang.
++ Apa arti Bhinneka Tunggal Ika dalam pelayanan publik?
+> Sikap adil terhadap perbedaan.
+= Semua warga dilayani dengan standar yang sama. Beri contoh penyesuaian bagi warga yang berbeda bahasa atau kebutuhan.
++ Bagaimana Anda menyikapi berita bohong yang ramai di grup keluarga?
+> Literasi digital dan kedewasaan berkomunikasi.
+= Periksa sumbernya, sampaikan fakta secara pribadi dengan sopan, dan tidak ikut meneruskan.
++ Bagaimana Anda menjaga netralitas saat pemilu?
+> Pemahaman kewajiban ASN.
+= Tidak berkampanye, tidak memberi dukungan di media sosial, tidak memakai fasilitas negara, dan menggunakan hak pilih secara pribadi.
++ Apa bentuk bela negara yang bisa Anda lakukan sebagai ASN?
+> Kecintaan pada tanah air dalam pekerjaan.
+= Bekerja jujur dan disiplin, melayani tanpa membedakan, menjaga nama baik negara, dan memakai produk dalam negeri.
++ Sebutkan nilai dasar ASN dan contoh penerapannya.
+> Penguasaan nilai BerAKHLAK.
+= Berorientasi pelayanan, akuntabel, kompeten, harmonis, loyal, adaptif, dan kolaboratif. Pilih dua nilai dan beri contoh nyata.
+# Pelayanan publik
++ Seorang warga marah karena antreannya lama. Bagaimana Anda menanganinya?
+> Pengendalian emosi dan arah pada penyelesaian.
+= Dengarkan tanpa membantah, minta maaf atas ketidaknyamanannya, jelaskan keadaannya, dan beri kepastian waktu.
++ Berkas warga tidak lengkap, padahal rumahnya jauh. Apa yang Anda lakukan?
+> Kepedulian yang tetap mengikuti prosedur.
+= Jelaskan kekurangannya sekaligus, periksa apakah bisa dikirim secara daring, dan catat agar ia tidak mengulang dari awal.
++ Bagaimana Anda melayani penyandang disabilitas?
+> Empati dan kesetaraan.
+= Tanyakan bantuan yang dibutuhkan, bicara langsung kepada orangnya, dan sesuaikan cara atau tempat pelayanan.
++ Apa arti pelayanan yang baik menurut Anda?
+> Pemahaman ukuran pelayanan.
+= Jelas syaratnya, tepat waktunya, adil, ramah, dan ada tempat menyampaikan keluhan. Beri contoh dari pengalaman Anda sebagai pengguna layanan.
++ Bagaimana Anda menjelaskan aturan yang rumit kepada warga lanjut usia?
+> Kemampuan berkomunikasi sederhana.
+= Gunakan kalimat pendek dan contoh, tuliskan langkahnya, lalu minta ia mengulang untuk memastikan paham.
++ Sistem pelayanan mati saat antrean penuh. Apa langkah Anda?
+> Ketenangan dan inisiatif.
+= Beri tahu warga, lapor ke tim teknis, jalankan prosedur manual bila tersedia, dan catat antrean agar urutannya tetap adil.
++ Bagaimana Anda menanggapi kritik warga di media sosial?
+> Sikap terbuka dan pemahaman kewenangan.
+= Teruskan kepada pengelola akun resmi, pakai data, jawab sopan lewat saluran resmi, dan jadikan bahan perbaikan.
+# Kerja tim dan tekanan
++ Ceritakan konflik dengan rekan kerja dan cara Anda menyelesaikannya.
+> Kedewasaan dan kemampuan bekerja sama.
+= Jelaskan masalahnya tanpa menjelekkan orang, cara Anda membuka pembicaraan, kesepakatan yang dicapai, dan hasilnya.
++ Anda mendapat tiga tugas mendesak bersamaan. Bagaimana mengaturnya?
+> Kemampuan menyusun prioritas.
+= Urutkan menurut tenggat dan dampak, sampaikan rencana kepada atasan, bagi tugas bila bisa, dan laporkan kemajuannya.
++ Bagaimana bila pendapat Anda berbeda dengan atasan?
+> Kesantunan dan kesetiaan pada keputusan bersama.
+= Sampaikan pendapat beserta data secara pribadi. Setelah keputusan diambil dan tidak melanggar aturan, jalankan dengan baik.
++ Ceritakan saat Anda memimpin sebuah kelompok.
+> Kepemimpinan dan pembagian peran.
+= Tujuan kelompok, cara membagi tugas, masalah yang muncul, tindakan Anda, dan hasil akhirnya.
++ Seorang anggota tim tidak mengerjakan bagiannya. Apa yang Anda lakukan?
+> Ketegasan yang tetap menghargai.
+= Tanyakan kendalanya, sepakati ulang tugas dan waktunya, bantu bila perlu, dan sampaikan kepada ketua bila tidak berubah.
++ Bagaimana cara Anda bekerja di bawah tekanan?
+> Pengendalian diri dan cara kerja teratur.
+= Beri contoh nyata: pecah pekerjaan menjadi bagian kecil, komunikasikan risiko lebih awal, dan jaga istirahat.
++ Ceritakan pengalaman bekerja dengan orang yang sangat berbeda dengan Anda.
+> Kemampuan menghargai perbedaan.
+= Jelaskan perbedaannya, kebiasaan yang Anda sesuaikan, dan manfaat kerja sama itu.
++ Kebijakan baru membuat cara kerja lama tidak dipakai lagi. Bagaimana sikap Anda?
+> Kemampuan beradaptasi.
+= Pelajari alasannya, ikuti pelatihannya, bantu rekan yang kesulitan, dan beri masukan setelah mencobanya.
+# Penempatan dan komitmen
++ Bersediakah Anda ditempatkan di daerah terpencil?
+> Kesungguhan memenuhi pernyataan yang ditandatangani saat melamar.
+= Nyatakan kesediaan, jelaskan persiapan Anda dan keluarga, dan sebutkan hal yang ingin Anda lakukan di sana.
++ Bagaimana bila keluarga keberatan dengan penempatan Anda?
+> Kesiapan yang sudah dibicarakan.
+= Jelaskan bahwa hal itu sudah dibahas sebelum melamar, cara menjaga hubungan, dan komitmen menyelesaikan masa kerja.
++ Apakah Anda sedang melamar di tempat lain?
+> Kejujuran dan kesungguhan memilih.
+= Jawab jujur dengan singkat, lalu jelaskan mengapa jabatan ini paling sesuai dengan tujuan Anda.
++ Bersediakah Anda bekerja di luar jam kerja saat keadaan darurat?
+> Dedikasi yang realistis.
+= Nyatakan kesiapan, beri contoh pengalaman serupa, dan jelaskan cara menjaga kesehatan agar tetap bekerja baik.
++ Gaji di sektor swasta bisa lebih tinggi. Mengapa tetap memilih jalur ini?
+> Kekuatan motivasi.
+= Akui bahwa kebutuhan hidup penting, lalu jelaskan nilai yang Anda cari, misalnya dampak luas bagi masyarakat.
++ Apa yang akan Anda lakukan bila tidak lulus seleksi?
+> Kematangan dan ketekunan.
+= Terima hasilnya, pelajari kekurangan, terus berkarya di bidang yang sama, dan coba lagi bila memungkinkan.
+# Penutup
++ Apakah ada yang ingin Anda tanyakan kepada kami?
+> Minat dan persiapan.
+= Siapkan satu atau dua pertanyaan tentang tugas, pembinaan pegawai baru, atau ukuran keberhasilan jabatan. Hindari pertanyaan yang jawabannya sudah ada di pengumuman.
++ Apa hal terakhir yang ingin Anda sampaikan?
+> Kemampuan menutup dengan kuat.
+= Rangkum dalam dua kalimat: kemampuan yang paling sesuai dan kesiapan mengabdi. Tutup dengan ucapan terima kasih.

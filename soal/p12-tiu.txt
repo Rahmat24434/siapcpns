@@ -1,0 +1,120 @@
+# SiapCPNS — Paket 12, TIU verbal (10 soal). Format: lihat soal/README.md
+@paket 12
+
+## tiu.silogisme
+Sebagian dokter adalah peneliti.
+Semua peneliti menerbitkan tulisan.
+Tidak ada yang menerbitkan tulisan tanpa menyebut sumber.
+Kesimpulan yang tepat adalah ….
+* Sebagian dokter menyebut sumber dalam tulisannya.
+- Dokter yang bukan peneliti tidak pernah menulis.
+- Semua dokter menerbitkan tulisan.
+- Semua yang menyebut sumber adalah peneliti.
+- Sebagian dokter tidak menyebut sumber.
+> Dokter yang juga peneliti pasti menerbitkan tulisan, dan setiap penulis menyebut sumber.
+
+## tiu.silogisme
+Jika anggaran cukup dan izin terbit, pembangunan dimulai.
+Pembangunan belum dimulai, padahal anggaran cukup.
+Kesimpulan yang tepat adalah ….
+* Izin belum terbit.
+- Izin sudah terbit.
+- Anggaran tidak cukup.
+- Izin tidak diperlukan.
+- Pembangunan dibatalkan.
+> Bila anggaran cukup dan izin terbit, pembangunan pasti dimulai. Karena belum dimulai sedangkan anggaran cukup, berarti izin belum terbit.
+
+## tiu.silogisme
+Semua kereta yang berangkat pagi berhenti di Stasiun A.
+Kereta Senja tidak berhenti di Stasiun A.
+Semua kereta yang tidak berangkat pagi memiliki gerbong tidur.
+Kesimpulan yang tepat adalah ….
+- Kereta pagi tidak memiliki gerbong tidur.
+- Kereta Senja berangkat pagi.
+- Semua kereta yang memiliki gerbong tidur berangkat malam.
+* Kereta Senja memiliki gerbong tidur.
+- Kereta Senja berhenti di stasiun lain.
+> Kereta Senja tidak berhenti di Stasiun A, jadi tidak berangkat pagi. Semua kereta yang tidak berangkat pagi memiliki gerbong tidur.
+
+## tiu.silogisme
+Tidak ada karyawan yang datang terlambat memperoleh bonus kehadiran.
+Beberapa karyawan bagian produksi memperoleh bonus kehadiran.
+Kesimpulan yang tepat adalah ….
+* Beberapa karyawan bagian produksi tidak datang terlambat.
+- Beberapa karyawan bagian produksi datang terlambat.
+- Semua karyawan bagian produksi tidak datang terlambat.
+- Hanya bagian produksi yang memperoleh bonus.
+- Karyawan yang tidak memperoleh bonus pasti datang terlambat.
+> Yang memperoleh bonus pasti tidak terlambat, dan di antaranya ada karyawan bagian produksi.
+
+## tiu.induktif
+Sebuah perusahaan memberi pilihan bekerja dari rumah dua hari sepekan. Setelah enam bulan, jumlah pegawai yang mengundurkan diri turun dari sembilan menjadi tiga orang. Tidak ada perubahan gaji maupun pimpinan selama masa itu.
+Kesimpulan yang paling didukung adalah ….
+- Tidak akan ada lagi pegawai yang mengundurkan diri.
+* Pilihan bekerja dari rumah kemungkinan membuat pegawai lebih betah.
+- Gaji di perusahaan itu sudah tinggi.
+- Semua pegawai ingin bekerja dari rumah setiap hari.
+- Bekerja dari rumah meningkatkan keuntungan perusahaan.
+> Faktor lain seperti gaji dan pimpinan tetap, jadi pilihan bekerja dari rumah menjadi penjelasan yang masuk akal.
+
+## tiu.induktif
+Toko A dan Toko B menjual barang yang sama. Dalam enam bulan, Toko A memasang ulasan pelanggan di situsnya dan penjualannya naik 25 persen. Toko B tidak memasang ulasan dan penjualannya naik 4 persen.
+Pernyataan yang paling melemahkan kesimpulan bahwa ulasan menaikkan penjualan adalah ….
+* Toko A juga memberi ongkos kirim gratis selama enam bulan itu.
+- Ulasan di Toko A ditulis oleh pelanggan yang membeli.
+- Kedua toko memakai jasa pengiriman yang sama.
+- Toko B sudah berdiri lebih lama.
+- Banyak orang membaca ulasan sebelum membeli.
+> Ongkos kirim gratis bisa menjadi penyebab kenaikan penjualan, sehingga pengaruh ulasan belum terbukti.
+
+## tiu.induktif
+Tahun ini 9 dari 10 desa yang memiliki posko siaga menyelesaikan evakuasi banjir dalam satu jam. Dari 10 desa tanpa posko, hanya dua yang mencapai waktu itu.
+Usulan yang paling sesuai adalah ….
+* membentuk posko siaga di desa yang belum memilikinya
+- memindahkan semua desa dari tepi sungai
+- menunggu banjir berikutnya untuk membandingkan lagi
+- meniadakan latihan evakuasi
+- mengurangi jumlah posko karena sudah cukup
+> Perbedaan hasil yang besar mendukung perluasan posko. Usulan lain tidak didukung atau bertentangan dengan data.
+
+## tiu.analitis
+Seorang kurir mengantar paket ke lima alamat: A, B, C, D, dan E.
+• Alamat C diantar pertama atau terakhir.
+• Alamat B diantar tepat sebelum alamat E.
+• Alamat D diantar ketiga.
+• Alamat A diantar sebelum alamat D.
+Jika alamat C diantar pertama, alamat yang diantar terakhir adalah ….
+- C
+* E
+- B
+- D
+- A
+> C pertama, D ketiga, dan A sebelum D sehingga A kedua. Sisa urutan 4 dan 5 untuk B lalu E, karena B tepat sebelum E.
+
+## tiu.analitis
+Empat pegawai (Rio, Sari, Tomi, dan Uli) masing-masing menguasai satu bahasa asing: Inggris, Arab, Jepang, dan Mandarin.
+• Rio tidak menguasai Inggris dan tidak menguasai Mandarin.
+• Sari menguasai Arab.
+• Tomi tidak menguasai Mandarin.
+Bahasa yang dikuasai Uli adalah ….
+* Mandarin
+- Arab
+- Jepang
+- Inggris atau Mandarin
+- Inggris
+> Sari menguasai Arab, jadi Rio pasti Jepang. Tomi tidak menguasai Mandarin, jadi Tomi Inggris. Uli menguasai Mandarin.
+
+## tiu.analitis
+Di sebuah rak, enam map berwarna disusun dari atas ke bawah.
+• Map hijau berada tepat di atas map biru.
+• Map merah berada paling atas.
+• Map putih berada di bawah map biru.
+• Map kuning berada paling bawah.
+• Map hitam berada tepat di bawah map merah.
+Map yang berada di urutan keempat dari atas adalah ….
+- hitam
+* biru
+- putih
+- hijau
+- kuning
+> Urutannya merah, hitam, hijau, biru, putih, kuning. Yang keempat adalah biru.

@@ -1,0 +1,118 @@
+# SiapCPNS — Paket 11, TIU verbal (10 soal). Format: lihat soal/README.md
+@paket 11
+
+## tiu.silogisme
+Semua pegawai yang bertugas malam mendapat makan malam.
+Sebagian satpam bertugas malam.
+Semua yang mendapat makan malam menandatangani daftar.
+Kesimpulan yang tepat adalah ….
+- Satpam yang bertugas siang tidak mendapat makan.
+- Sebagian satpam tidak menandatangani daftar.
+* Sebagian satpam menandatangani daftar.
+- Semua satpam menandatangani daftar.
+- Semua yang menandatangani daftar adalah satpam.
+> Satpam yang bertugas malam mendapat makan malam dan karena itu menandatangani daftar. Satpam lainnya tidak diketahui.
+
+## tiu.silogisme
+Jika Rani menang lomba, ia mendapat beasiswa.
+Rani tidak mendapat beasiswa atau ia pindah sekolah.
+Rani tidak pindah sekolah.
+Kesimpulan yang tepat adalah ….
+- Rani akan pindah sekolah tahun depan.
+* Rani tidak menang lomba.
+- Rani tidak ikut lomba.
+- Rani mendapat beasiswa.
+- Rani menang lomba tetapi menolak beasiswa.
+> Rani tidak pindah sekolah, jadi ia tidak mendapat beasiswa. Karena tidak mendapat beasiswa, ia tidak menang lomba. Ikut atau tidaknya tidak diketahui.
+
+## tiu.silogisme
+Tidak ada burung di kebun itu yang bisa berbicara.
+Sebagian hewan di kebun itu adalah burung.
+Kesimpulan yang tepat adalah ….
+- Semua hewan di kebun itu tidak bisa berbicara.
+* Sebagian hewan di kebun itu tidak bisa berbicara.
+- Burung di tempat lain bisa berbicara.
+- Hewan yang bukan burung bisa berbicara.
+- Sebagian burung di kebun itu bisa berbicara.
+> Hewan yang berupa burung pasti tidak bisa berbicara, jadi ada sebagian hewan yang tidak bisa berbicara.
+
+## tiu.silogisme
+Jika semua anggota hadir, rapat sah.
+Rapat tidak sah.
+Kesimpulan yang tepat adalah ….
+- Rapat dibatalkan oleh ketua.
+- Rapat berikutnya pasti sah.
+- Semua anggota tidak hadir.
+- Hanya satu anggota yang tidak hadir.
+* Ada anggota yang tidak hadir.
+> Ingkaran dari “semua anggota hadir” adalah “ada anggota yang tidak hadir”, bukan “semua tidak hadir”.
+
+## tiu.induktif
+Dua kelompok tanaman mendapat tanah, air, dan cahaya yang sama. Kelompok pertama diberi pupuk kompos dan tumbuh rata-rata 32 cm. Kelompok kedua tanpa pupuk tumbuh rata-rata 21 cm.
+Kesimpulan yang paling tepat adalah ….
+- Pupuk kompos lebih baik daripada semua pupuk lain.
+- Semakin banyak kompos, semakin tinggi tanaman tanpa batas.
+* Pupuk kompos kemungkinan membantu pertumbuhan tanaman tersebut.
+- Cahaya tidak diperlukan tanaman.
+- Tanaman tanpa pupuk pasti mati.
+> Hanya pupuk yang berbeda antara kedua kelompok. Data tidak membandingkan kompos dengan pupuk lain.
+
+## tiu.induktif
+Catatan sebuah klinik menunjukkan pasien flu paling banyak datang pada minggu kedua musim hujan selama lima tahun berturut-turut. Tahun ini musim hujan mulai pekan depan.
+Tindakan yang paling sesuai adalah ….
+- menutup klinik pada musim hujan
+- menunggu sampai pasien datang
+* menambah petugas dan obat flu mulai dua pekan lagi
+- menambah petugas sepanjang tahun
+- mewajibkan semua warga memakai masker mulai hari ini
+> Pola lima tahun menunjukkan puncaknya pada minggu kedua. Persiapan pada waktu itu paling tepat dan hemat.
+
+## tiu.induktif
+Sebuah toko mencatat bahwa pelanggan yang memegang keranjang membeli lebih banyak barang. Pemilik toko lalu memberi keranjang kepada semua pengunjung.
+Anggapan yang mendasari keputusan itu adalah ….
+- semua pelanggan menyukai keranjang
+- harga barang sudah cukup murah
+- pelanggan tanpa keranjang tidak membeli apa pun
+- toko lain juga memakai keranjang
+* keranjang mendorong pelanggan membeli lebih banyak
+> Pemilik toko menganggap keranjang sebagai penyebab. Bisa jadi sebaliknya: orang yang berniat belanja banyak yang mengambil keranjang.
+
+## tiu.analitis
+Lima negara (V, W, X, Y, dan Z) memaparkan makalah dalam lima sesi.
+• X memaparkan pada sesi kedua.
+• V memaparkan tepat setelah Z.
+• W tidak pada sesi pertama dan tidak pada sesi terakhir.
+• Y memaparkan sebelum X.
+Negara yang memaparkan pada sesi ketiga adalah ….
+- X
+- Z
+- Y
+- V
+* W
+> Y sebelum X, jadi Y di sesi 1 dan X di sesi 2. V tepat setelah Z, jadi mereka menempati sesi 3 dan 4 atau 4 dan 5. W tidak di sesi terakhir, jadi W di sesi 3, Z di 4, dan V di 5.
+
+## tiu.analitis
+Sebuah kotak berisi kartu merah, biru, dan kuning. Setiap kartu bernomor 1, 2, atau 3 tanpa ada nomor yang sama.
+• Kartu merah bernomor ganjil.
+• Kartu biru bernomor lebih besar daripada kartu merah.
+• Kartu kuning bernomor 3.
+Nomor kartu biru adalah ….
+- 1 atau 2
+- tidak dapat ditentukan
+* 2
+- 3
+- 1
+> Kuning bernomor 3, jadi merah yang ganjil bernomor 1. Sisanya biru bernomor 2, dan memang lebih besar daripada merah.
+
+## tiu.analitis
+Enam orang (F, G, H, I, J, dan K) dibagi menjadi dua tim beranggotakan tiga orang.
+• F dan G harus berada dalam tim yang berbeda.
+• H berada dalam tim yang sama dengan F.
+• I dan J berada dalam tim yang sama.
+Anggota tim yang memuat G adalah ….
+- G, I, dan K
+- G, J, dan K
+* G, I, dan J
+- G, H, dan K
+- G, H, dan I
+> Tim pertama berisi F dan H, tinggal satu tempat. I dan J harus bersama, jadi keduanya masuk tim G. K bergabung dengan F dan H.

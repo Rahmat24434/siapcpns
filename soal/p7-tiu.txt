@@ -1,0 +1,119 @@
+# SiapCPNS — Paket 7, TIU verbal (10 soal). Format: lihat soal/README.md
+@paket 7
+
+## tiu.silogisme
+Semua kendaraan dinas wajib diperiksa setiap enam bulan.
+Mobil X tidak wajib diperiksa setiap enam bulan.
+Kesimpulan yang tepat adalah ….
+- Semua mobil adalah kendaraan dinas.
+- Mobil X kendaraan dinas yang masih baru.
+- Mobil X diperiksa setiap tahun.
+* Mobil X bukan kendaraan dinas.
+- Sebagian kendaraan dinas tidak diperiksa.
+> Jika mobil X kendaraan dinas, ia pasti wajib diperiksa. Karena tidak wajib, mobil X bukan kendaraan dinas (modus tollens).
+
+## tiu.silogisme
+Sebagian pegawai baru berasal dari luar pulau.
+Semua pegawai baru mengikuti pelatihan dasar.
+Kesimpulan yang tepat adalah ….
+* Sebagian yang mengikuti pelatihan dasar berasal dari luar pulau.
+- Pegawai lama tidak mengikuti pelatihan dasar.
+- Sebagian pegawai baru tidak mengikuti pelatihan dasar.
+- Semua yang berasal dari luar pulau mengikuti pelatihan dasar.
+- Semua peserta pelatihan dasar berasal dari luar pulau.
+> Pegawai baru yang dari luar pulau pasti mengikuti pelatihan. Jadi di antara peserta pelatihan ada yang berasal dari luar pulau.
+
+## tiu.silogisme
+Jika air sungai melewati batas siaga, sirene dibunyikan.
+Jika sirene dibunyikan, warga menuju titik kumpul.
+Malam ini air sungai melewati batas siaga.
+Kesimpulan yang tepat adalah ….
+- Jika warga di titik kumpul, air pasti melewati batas.
+- Warga hanya menuju titik kumpul bila air melewati batas.
+* Malam ini warga menuju titik kumpul.
+- Malam ini sirene rusak.
+- Malam ini air sungai mulai surut.
+> Dua kali modus ponens: air melewati batas, maka sirene berbunyi; sirene berbunyi, maka warga menuju titik kumpul.
+
+## tiu.silogisme
+Tidak satu pun peserta yang curang dinyatakan lulus.
+Sebagian peserta dari kelas malam dinyatakan lulus.
+Kesimpulan yang tepat adalah ….
+- Semua peserta dari kelas malam tidak curang.
+- Sebagian peserta dari kelas malam curang.
+* Sebagian peserta dari kelas malam tidak curang.
+- Peserta yang tidak lulus pasti curang.
+- Semua yang lulus berasal dari kelas malam.
+> Peserta kelas malam yang lulus pasti tidak curang, karena yang curang tidak ada yang lulus. Untuk peserta lainnya tidak ada kepastian.
+
+## tiu.induktif
+Kelas yang jadwalnya dipindah dari pukul 13.00 ke pukul 08.00 menunjukkan kenaikan kehadiran dari 70 persen menjadi 88 persen. Kelas lain dengan guru dan materi yang sama tetap pukul 13.00, dan kehadirannya tetap sekitar 70 persen.
+Kesimpulan yang paling didukung keterangan tersebut adalah ….
+- Guru kelas pagi mengajar lebih baik.
+* Jadwal pagi kemungkinan berpengaruh terhadap kenaikan kehadiran.
+- Semua kelas sebaiknya diadakan pukul 08.00.
+- Peserta tidak menyukai materi pada siang hari.
+- Kehadiran akan mencapai 100 persen tahun depan.
+> Guru dan materinya sama, yang berbeda hanya jadwal. Jadi jadwal pagi adalah penjelasan yang paling masuk akal, tanpa memastikan berlaku untuk semua kelas.
+
+## tiu.induktif
+Setiap kali harga cabai naik lebih dari 50 persen dalam empat tahun terakhir, penjualan bibit cabai rumahan di sebuah toko meningkat pada bulan berikutnya. Bulan ini harga cabai naik 60 persen.
+Perkiraan yang paling masuk akal adalah ….
+- Harga cabai akan turun bulan depan.
+* Penjualan bibit cabai di toko itu kemungkinan meningkat bulan depan.
+- Penjualan bibit tidak ada hubungannya dengan harga cabai.
+- Toko itu akan menaikkan harga bibit.
+- Semua warga akan menanam cabai sendiri.
+> Pola yang berulang selama empat tahun mendukung perkiraan itu, tetapi tetap berupa kemungkinan.
+
+## tiu.induktif
+Hasil survei pada 500 pengunjung perpustakaan kota menunjukkan 8 dari 10 responden datang untuk memakai internet gratis. Survei dilakukan pada hari kerja pukul 09.00 sampai 12.00.
+Pernyataan yang paling melemahkan kesimpulan bahwa sebagian besar pengunjung perpustakaan datang karena internet adalah ….
+- Perpustakaan memiliki lebih dari 20.000 buku.
+* Pengunjung pada sore hari dan akhir pekan umumnya datang untuk meminjam buku.
+- Internet di perpustakaan kota tergolong cepat.
+- Responden menjawab survei secara sukarela.
+- Jumlah pengunjung naik dibanding tahun lalu.
+> Survei hanya menjangkau pengunjung pagi hari kerja. Bila pengunjung di waktu lain datang untuk meminjam buku, hasil survei tidak mewakili seluruh pengunjung.
+
+## tiu.analitis
+Lima buku, yaitu A, B, C, D, dan E, disusun berjajar dari kiri ke kanan.
+• Buku C berada tepat di tengah.
+• Buku A berada di sebelah kiri C.
+• Buku E berada di ujung kanan.
+• Buku B tidak bersebelahan dengan C.
+• Buku D bersebelahan dengan E.
+Buku yang berada di ujung kiri adalah ….
+- C
+- E
+* B
+- A
+- D
+> C di urutan 3, E di urutan 5, dan D di urutan 4. Sisa urutan 1 dan 2 untuk A dan B. B tidak bersebelahan dengan C, jadi B di urutan 1 dan A di urutan 2.
+
+## tiu.analitis
+Empat pegawai (Lutfi, Mira, Niko, dan Olga) mendapat giliran dinas luar pada Januari, Februari, Maret, dan April, masing-masing satu bulan.
+• Mira berangkat sebelum Niko.
+• Olga berangkat tepat setelah Lutfi.
+• Niko tidak berangkat pada April.
+Urutan keberangkatan yang mungkin adalah ….
+- Mira, Lutfi, Olga, Niko
+- Olga, Lutfi, Mira, Niko
+- Niko, Mira, Lutfi, Olga
+- Lutfi, Mira, Olga, Niko
+* Mira, Niko, Lutfi, Olga
+> Hanya urutan Mira, Niko, Lutfi, Olga yang memenuhi semua syarat: Mira sebelum Niko, Olga tepat setelah Lutfi, dan Niko bukan pada April.
+
+## tiu.analitis
+Panitia menyusun lima acara: sambutan, doa, laporan, diskusi, dan penutup.
+• Sambutan harus sebelum laporan.
+• Doa menjadi acara pertama atau terakhir.
+• Penutup tepat setelah diskusi.
+• Laporan menjadi acara ketiga.
+Jika doa menjadi acara pertama, urutan yang benar adalah ….
+- doa, diskusi, laporan, penutup, sambutan
+- doa, sambutan, diskusi, laporan, penutup
+- doa, laporan, sambutan, diskusi, penutup
+* doa, sambutan, laporan, diskusi, penutup
+- sambutan, doa, laporan, diskusi, penutup
+> Doa pertama, laporan ketiga, dan sambutan harus sebelum laporan sehingga menempati urutan kedua. Diskusi dan penutup berurutan di posisi keempat dan kelima.

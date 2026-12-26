@@ -1,0 +1,119 @@
+# SiapCPNS — Paket 8, TIU verbal (10 soal). Format: lihat soal/README.md
+@paket 8
+
+## tiu.silogisme
+Jika laporan disetujui, maka anggaran dicairkan.
+Jika anggaran dicairkan, maka pekerjaan dimulai.
+Pekerjaan belum dimulai.
+Kesimpulan yang tepat adalah ….
+- Laporan sudah disetujui, tetapi anggaran belum cair.
+* Laporan belum disetujui.
+- Anggaran sudah dicairkan.
+- Laporan ditolak karena salah.
+- Pekerjaan akan dimulai besok.
+> Pekerjaan belum dimulai, jadi anggaran belum dicairkan, dan karena itu laporan belum disetujui. Alasan ditolak tidak disebutkan.
+
+## tiu.silogisme
+Semua pengawas ujian membawa tanda pengenal.
+Tidak ada peserta ujian yang membawa tanda pengenal.
+Kesimpulan yang tepat adalah ….
+- Semua yang tidak membawa tanda pengenal adalah peserta.
+- Sebagian peserta ujian adalah pengawas.
+- Sebagian pengawas tidak membawa tanda pengenal.
+- Semua yang membawa tanda pengenal adalah pengawas.
+* Tidak ada peserta ujian yang menjadi pengawas.
+> Setiap pengawas membawa tanda pengenal, sedangkan peserta tidak satu pun membawanya. Jadi peserta tidak mungkin pengawas.
+
+## tiu.silogisme
+Setiap berkas harus disimpan di arsip digital atau di lemari arsip.
+Berkas perjanjian tidak disimpan di lemari arsip.
+Semua yang disimpan di arsip digital memiliki cadangan.
+Kesimpulan yang tepat adalah ….
+- Berkas perjanjian disimpan di kedua tempat.
+- Berkas di lemari arsip tidak memiliki cadangan.
+- Berkas perjanjian belum disimpan.
+* Berkas perjanjian memiliki cadangan.
+- Semua berkas memiliki cadangan.
+> Karena tidak di lemari, berkas perjanjian pasti di arsip digital. Semua yang ada di arsip digital memiliki cadangan.
+
+## tiu.silogisme
+Semua buah di keranjang A manis.
+Sebagian buah di keranjang A adalah jeruk.
+Kesimpulan yang tepat adalah ….
+- Jeruk di luar keranjang A tidak manis.
+* Sebagian jeruk manis.
+- Sebagian buah di keranjang A tidak manis.
+- Semua jeruk manis.
+- Semua yang manis ada di keranjang A.
+> Jeruk yang ada di keranjang A pasti manis, jadi ada jeruk yang manis. Jeruk di tempat lain tidak diketahui.
+
+## tiu.induktif
+Setelah sebuah kantor mengganti gelas plastik dengan gelas kaca, sampah hariannya turun dari 12 kg menjadi 7 kg. Pada bulan yang sama, jumlah pegawai yang masuk juga berkurang karena libur panjang.
+Pernyataan yang paling tepat adalah ….
+* Penurunan sampah belum tentu seluruhnya disebabkan penggantian gelas.
+- Gelas kaca lebih murah daripada gelas plastik.
+- Sampah akan habis bila semua plastik diganti.
+- Penggantian gelas pasti tidak berpengaruh.
+- Pegawai yang libur membawa sampahnya pulang.
+> Ada dua hal yang berubah bersamaan: jenis gelas dan jumlah pegawai. Data itu belum bisa memisahkan pengaruh masing-masing.
+
+## tiu.induktif
+Dalam sepuluh tahun terakhir, tahun dengan El Nino kuat selalu diikuti penurunan produksi padi di Kabupaten Maju. Badan meteorologi memperkirakan tahun depan terjadi El Nino kuat.
+Langkah yang paling didukung informasi itu adalah ….
+- memindahkan seluruh petani ke kabupaten lain
+- menunggu sampai produksi benar-benar turun
+- menaikkan harga beras mulai hari ini
+* menyiapkan cadangan air dan benih tahan kering di Kabupaten Maju
+- menghentikan penanaman padi untuk selamanya
+> Pola masa lalu cukup kuat untuk bersiap, tetapi tidak membenarkan tindakan yang berlebihan.
+
+## tiu.induktif
+Dari 40 usaha kecil yang mengikuti pelatihan pembukuan, 34 di antaranya masih bertahan setelah dua tahun. Dari 40 usaha serupa yang tidak ikut, 22 masih bertahan.
+Keterangan tambahan yang paling memperkuat kesimpulan bahwa pelatihan membantu usaha bertahan adalah ….
+- Peserta pelatihan mendapat sertifikat.
+- Pelatihan diadakan di hotel yang nyaman.
+- Pelatihnya berasal dari luar kota.
+- Beberapa peserta tidak hadir pada hari terakhir.
+* Kedua kelompok memiliki ukuran, jenis usaha, dan modal awal yang hampir sama.
+> Bila kedua kelompok setara sejak awal, perbedaan hasilnya lebih mungkin disebabkan pelatihan.
+
+## tiu.analitis
+Enam loket diberi nomor 1 sampai 6 dari kiri ke kanan. Loket pajak, KTP, izin usaha, akta, pengaduan, dan informasi masing-masing menempati satu loket.
+• Loket informasi berada di ujung kiri.
+• Loket pengaduan berada di ujung kanan.
+• Loket KTP bersebelahan dengan loket akta.
+• Loket pajak berada tepat di sebelah kiri loket pengaduan.
+• Loket izin usaha berada tepat di sebelah kanan loket informasi.
+Loket nomor 5 ditempati ….
+- izin usaha
+- informasi
+- akta
+- KTP
+* pajak
+> Informasi di 1, pengaduan di 6, pajak tepat di kiri pengaduan sehingga di 5, dan izin usaha di 2. KTP dan akta menempati 3 dan 4.
+
+## tiu.analitis
+Dari lima warna (merah, biru, hijau, kuning, dan putih) akan dipilih tiga warna untuk seragam.
+• Jika merah dipilih, kuning tidak boleh dipilih.
+• Biru dan putih harus dipilih bersama atau tidak sama sekali.
+• Hijau harus dipilih.
+Pilihan warna yang memenuhi syarat adalah ….
+- merah, biru, putih
+- hijau, merah, kuning
+- hijau, putih, kuning
+- hijau, biru, merah
+* hijau, biru, putih
+> Hijau wajib. Merah bersama kuning dilarang, sedangkan biru dan putih harus berpasangan. Hanya hijau, biru, dan putih yang memenuhi semua syarat.
+
+## tiu.analitis
+Tinggi badan lima peserta dibandingkan.
+• Bagas lebih tinggi daripada Dito, tetapi lebih pendek daripada Farel.
+• Hasan lebih pendek daripada Dito.
+• Yoga lebih tinggi daripada Farel.
+Jika peserta berbaris dari yang tertinggi, peserta di urutan ketiga adalah ….
+- Yoga
+- Dito
+- Hasan
+* Bagas
+- Farel
+> Urutannya Yoga, Farel, Bagas, Dito, Hasan. Yang berada di urutan ketiga adalah Bagas.

@@ -13,6 +13,10 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.dont_write_bytecode = True
+import halaman_bank as hb  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://urusanku.id/siapcpns/'
 NAME = 'SiapCPNS'
@@ -42,8 +46,10 @@ ICON = {
     'latihan': '<path d="M4 20l1.2-4.4L15.8 5a2 2 0 0 1 2.8 0l.4.4a2 2 0 0 1 0 2.8L8.4 18.8z"/><path d="M14 7l3 3"/>',
     'info': '<path d="M6 3.5h8l4 4v13H6z"/><path d="M14 3.5v4h4"/><path d="M9 12h6M9 15.5h6"/>',
     'riwayat': '<path d="M4 4v16h16"/><path d="M7.5 15l3.5-4 3 2.5 4.5-6"/>',
+    'alat': '<rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 7.5h7"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/>',
 }
-NAV = [('beranda', '', 'Beranda'), ('simulasi', 'simulasi/', 'Simulasi CAT'), ('latihan', 'latihan/', 'Latihan'), ('info', 'info/', 'Info seleksi'), ('riwayat', 'riwayat/', 'Riwayat')]
+NAV = [('beranda', '', 'Beranda'), ('simulasi', 'simulasi/', 'Simulasi CAT'), ('latihan', 'latihan/', 'Latihan'), ('skb', 'skb/', 'SKB'), ('alat', 'alat/', 'Alat'), ('info', 'info/', 'Info seleksi'), ('riwayat', 'riwayat/', 'Riwayat')]
+BAWAH = ('beranda', 'simulasi', 'latihan', 'alat', 'info', 'riwayat')  # menu bawah di HP, SKB dibuka dari Latihan
 BRAND_SVG = '<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="var(--ink)" stroke-width="3"/><circle cx="16" cy="16" r="8.5" fill="var(--graphite)"/></svg>'
 
 
@@ -167,7 +173,7 @@ def layout(p, body, v):
             {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': re.sub(r'<[^>]+>', '', a)}} for q, a in p['faq']]})
     ld_html = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     navhtml = ''.join(f'<a href="{B}{href}"{" aria-current=\"page\"" if key == nav else ""}>{lbl}</a>' for key, href, lbl in NAV[1:])
-    bottom = ''.join(f'<a href="{B}{href}"{" aria-current=\"page\"" if key == nav else ""}>{icon(key)}<span>{lbl.split(" ")[0]}</span></a>' for key, href, lbl in NAV)
+    bottom = ''.join(f'<a href="{B}{href}"{" aria-current=\"page\"" if key == nav or (nav == "skb" and key == "latihan") else ""}>{icon(key)}<span>{lbl.split(" ")[0]}</span></a>' for key, href, lbl in NAV if key in BAWAH)
     scripts = ''.join(f'<script src="{B}assets/js/{s}?v={v[s]}" defer></script>' for s in ['core.js'] + p.get('scripts', []))
     inline = f'<script>{p["init"]}</script>' if p.get('init') else ''
     if inline:
@@ -221,16 +227,37 @@ def layout(p, body, v):
 {body}
 </main>
 <footer class="site-footer"><div class="wrap">
-<div><a class="brand" href="{B}">{BRAND_SVG}{NAME}</a><p class="foot-note">Portal persiapan CPNS gratis: simulasi CAT, latihan TWK, TIU, TKP, dan info seleksi ASN. Semua berjalan di peramban, tanpa login.</p>
+<div><a class="brand" href="{B}">{BRAND_SVG}{NAME}</a><p class="foot-note">Portal persiapan CPNS gratis: simulasi CAT, latihan TWK, TIU, TKP, SKB per jabatan, alat bantu, dan info seleksi ASN. Semua berjalan di peramban, tanpa login.</p>
 <p class="foot-note">SiapCPNS adalah situs latihan mandiri dan tidak berafiliasi dengan BKN, Kementerian PANRB, maupun instansi pemerintah mana pun. Soal disusun sendiri mengikuti kisi-kisi resmi, bukan bocoran soal. Pendaftaran resmi hanya di <a href="https://sscasn.bkn.go.id" rel="noopener" target="_blank">sscasn.bkn.go.id</a>.</p></div>
-<div><h2>Belajar</h2><ul><li><a href="{B}simulasi/">Simulasi CAT SKD</a></li><li><a href="{B}latihan/twk/">Latihan TWK</a></li><li><a href="{B}latihan/tiu/">Latihan TIU</a></li><li><a href="{B}latihan/tkp/">Latihan TKP</a></li><li><a href="{B}riwayat/">Riwayat nilai</a></li></ul></div>
-<div><h2>Info dan alat</h2><ul><li><a href="{B}info/jadwal-cpns-2026/">Jadwal CPNS 2026</a></li><li><a href="{B}info/cpns-2027/">CPNS 2027</a></li><li><a href="{B}info/passing-grade-skd-2026/">Passing grade SKD 2026</a></li><li><a href="{B}info/contoh-surat-lamaran-cpns-2026/">Contoh surat lamaran</a></li><li><a href="{ALATKU}" target="_blank" rel="noopener">Alatku: kompres PDF &amp; pas foto</a></li><li><a href="https://urusanku.id/cvku/" target="_blank" rel="noopener">CVku: buat CV dan surat lamaran</a></li><li><a href="https://urusanku.id/hitungku/" target="_blank" rel="noopener">Hitungku: kalkulator gaji dan pajak</a></li><li><a href="https://urusanku.id/pasfotoku/" target="_blank" rel="noopener">PasFotoku: ganti latar pas foto</a></li><li><a href="https://urusanku.id/psikotesku/" target="_blank" rel="noopener">Psikotesku: latihan psikotes kerja</a></li><li><a href="https://urusanku.id/suratku/" target="_blank" rel="noopener">Suratku: surat pernyataan dan kuasa</a></li><li><a href="https://urusanku.id/pangkatku/" target="_blank" rel="noopener">Pangkatku: angka kredit dan kenaikan pangkat</a></li><li><a href="{SAWERIA}" target="_blank" rel="noopener">Dukung lewat Saweria</a></li><li><a href="{B}tentang/">Tentang SiapCPNS</a></li></ul></div>
+<div><h2>Belajar</h2><ul><li><a href="{B}simulasi/">Simulasi CAT SKD</a></li><li><a href="{B}latihan/twk/">Latihan TWK</a></li><li><a href="{B}latihan/tiu/">Latihan TIU</a></li><li><a href="{B}latihan/tkp/">Latihan TKP</a></li><li><a href="{B}skb/">Latihan SKB per jabatan</a></li><li><a href="{B}soal/">Kumpulan soal dan jawaban</a></li><li><a href="{B}hafalan/">Tabel hafalan TWK</a></li><li><a href="{B}materi/">Rangkuman materi</a></li></ul></div>
+<div><h2>Alat dan info</h2><ul><li><a href="{B}alat/hitung-nilai-skd/">Hitung nilai SKD</a></li><li><a href="{B}alat/nilai-akhir-cpns/">Hitung nilai akhir</a></li><li><a href="{B}alat/jadwal-belajar-cpns/">Jadwal belajar</a></li><li><a href="{B}alat/ceklis-skd/">Tata tertib dan ceklis SKD</a></li><li><a href="{B}info/jadwal-cpns-2026/">Jadwal CPNS 2026</a></li><li><a href="{B}info/passing-grade-skd-2026/">Passing grade SKD 2026</a></li><li><a href="{B}info/cpns-2027/">CPNS 2027</a></li><li><a href="{B}info/contoh-surat-lamaran-cpns-2026/">Contoh surat lamaran</a></li></ul></div>
+<div><h2>Aplikasi lain</h2><ul><li><a href="{ALATKU}" target="_blank" rel="noopener">Alatku: kompres PDF dan foto</a></li><li><a href="https://urusanku.id/psikotesku/" target="_blank" rel="noopener">Psikotesku: latihan psikotes</a></li><li><a href="https://urusanku.id/pasfotoku/" target="_blank" rel="noopener">PasFotoku: ganti latar foto</a></li><li><a href="https://urusanku.id/cvku/" target="_blank" rel="noopener">CVku: CV dan surat lamaran</a></li><li><a href="https://urusanku.id/pangkatku/" target="_blank" rel="noopener">Pangkatku: angka kredit PNS</a></li><li><a href="{SAWERIA}" target="_blank" rel="noopener">Dukung lewat Saweria</a></li><li><a href="{B}tentang/">Tentang SiapCPNS</a></li></ul></div>
 </div><p class="pembuat" style="margin:0;padding:6px 20px 26px;text-align:center;font-size:.92em">Bagian dari <a href="https://urusanku.id/">Urusanku</a>. <span style="white-space:nowrap">Created by <b>Rahmat Ridhatullah</b></span></p></footer>
 <nav class="bottom-nav" aria-label="Menu utama">{bottom}</nav>
 {scripts}{inline}
 </body>
 </html>
 '''
+
+
+JS = ('core.js', 'gen.js', 'gen2.js', 'fakta.js', 'cat.js', 'skb.js', 'alat.js', 'alat2.js', 'riwayat.js', 'surat.js')
+
+
+# Yang disimpan sejak kunjungan pertama. Halaman dan berkas lain tersimpan sendiri begitu dibuka.
+INTI_HAL = ['simulasi/', 'latihan/', 'riwayat/', 'alat/']
+INTI_JS = ('core.js', 'gen.js', 'gen2.js', 'fakta.js', 'cat.js', 'riwayat.js')
+
+
+def gabung_bank():
+    """Satukan soal/p*.txt menjadi soal/bank.txt supaya peramban cukup mengunduh satu berkas."""
+    out = []
+    for fn in json.load(open(os.path.join(ROOT, 'soal', 'index.json'), encoding='utf-8'))['files']:
+        for b in open(os.path.join(ROOT, 'soal', fn), encoding='utf-8').read().split('\n'):
+            if b.startswith('#') and not b.startswith('##'):
+                continue
+            if b.strip():
+                out.append(b.rstrip())
+    open(os.path.join(ROOT, 'soal', 'bank.txt'), 'w', encoding='utf-8').write('# Dibuat otomatis oleh _src/build.py dari soal/p*.txt. Jangan diubah langsung.\n' + '\n'.join(out) + '\n')
 
 
 # Bila hanya beberapa halaman yang akan diunggah: python3 _src/build.py beranda simulasi/ info/jadwal-cpns-2026/
@@ -242,11 +269,19 @@ def tanpa_versi(t):
 
 
 def build():
+    gabung_bank()
     v = {'style.css': ver('assets/css/style.css')}
-    for js in ('core.js', 'gen.js', 'cat.js', 'riwayat.js', 'surat.js'):
+    for js in JS:
         v[js] = ver('assets/js/' + js)
     bank = parse_bank()
     pages = read_pages()
+    skb, n_skb = hb.halaman_skb()
+    hafalan, n_fakta = hb.halaman_hafalan()
+    pages += skb + hafalan + hb.halaman_soal(bank)
+    N = {'N_SOAL': f'{len(bank):,}'.replace(',', '.'), 'N_SKB': str(n_skb), 'N_FAKTA': str(n_fakta), 'N_PAKET': str(max(b['pk'] or 0 for b in bank))}
+    for p in pages:
+        for k, x in N.items():
+            p['title'], p['desc'] = p['title'].replace('{{' + k + '}}', x), p['desc'].replace('{{' + k + '}}', x)
     arts = [p for p in pages if p.get('type') == 'article']
     info_list = '<ul class="info-list">' + ''.join(
         f'<li><a href="{{{{B}}}}{p["path"]}"><span class="il-t">{html.escape(p["h1"])}</span><span class="il-d">{html.escape(p["desc"])}</span><span class="il-u">Diperbarui {tgl(p.get("updated", UPDATED))}</span></a></li>'
@@ -257,7 +292,10 @@ def build():
         depth = 0 if p.get('file') else p['path'].count('/')
         B = '../' * depth if depth else './'
         body = body.replace('{{INFO_LIST}}', info_list)
-        body = body.replace('{{PAPAN_KOSONG}}', papan_kosong())
+        body = body.replace('{{PAPAN_KOSONG}}', papan_kosong()).replace('{{TABEL_BENAR}}', hb.tabel_benar()).replace('{{WAWANCARA}}', hb.daftar_wawancara())
+        body = body.replace('{{FAQ}}', '<div class="faq">' + ''.join(f'<details><summary>{html.escape(q)}</summary><p>{a}</p></details>' for q, a in p.get('faq', [])) + '</div>')
+        for k, x in N.items():
+            body = body.replace('{{' + k + '}}', x)
         body = re.sub(r'\{\{CONTOH:(\w+):(\d+)(?::([\w,]+))?\}\}', lambda m: contoh(bank, m.group(1), int(m.group(2)), m.group(3).split(',') if m.group(3) else None), body)
         body = body.replace('{{UPDATED_ID}}', tgl(p.get('updated', UPDATED)))
         body = body.replace('{{SAWERIA}}', SAWERIA).replace('{{ALATKU}}', ALATKU)
@@ -284,11 +322,11 @@ def build():
     json.dump(manifest, open(os.path.join(ROOT, 'manifest.webmanifest'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     # service worker
     idx = json.load(open(os.path.join(ROOT, 'soal', 'index.json'), encoding='utf-8'))
-    pre = ['./'] + [p['path'] for p in written if not p.get('file') and p['path']] + ['assets/css/style.css?v=' + v['style.css']] + \
-          [f'assets/js/{k}?v={v[k]}' for k in ('core.js', 'gen.js', 'cat.js', 'riwayat.js', 'surat.js')] + \
+    pre = ['./'] + INTI_HAL + ['assets/css/style.css?v=' + v['style.css']] + \
+          [f'assets/js/{k}?v={v[k]}' for k in INTI_JS] + \
           ['assets/fonts/' + f for f in sorted(os.listdir(os.path.join(ROOT, 'assets', 'fonts')))] + \
-          ['soal/index.json'] + ['soal/' + f for f in idx['files']] + ['assets/img/favicon.svg', 'manifest.webmanifest']
-    cache = 'siapcpns-' + hashlib.sha1(json.dumps([pre, v, idx]).encode() + b''.join(open(os.path.join(ROOT, 'soal', f), 'rb').read() for f in idx['files'])).hexdigest()[:10]
+          ['soal/bank.txt', 'soal/fakta.txt', 'assets/img/favicon.svg', 'manifest.webmanifest']
+    cache = 'siapcpns-' + hashlib.sha1(json.dumps([pre, v, idx]).encode() + b''.join(open(os.path.join(ROOT, 'soal', f), 'rb').read() for f in sorted(os.listdir(os.path.join(ROOT, 'soal'))) if f in ('bank.txt', 'fakta.txt', 'wawancara.txt') or f.startswith('skb-'))).hexdigest()[:10]
     sw = '''/* SiapCPNS service worker: bisa dipakai luring setelah kunjungan pertama. */
 var CACHE = %s;
 var PRECACHE = %s;

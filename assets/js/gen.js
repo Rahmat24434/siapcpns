@@ -553,6 +553,8 @@
     matriks: function (r) { return r.pick(MATRIKS)(r); },
     silogisme: silogisme
   };
+  /* Alat bantu untuk gen2.js */
+  SC._H = { F: F, rp: rp, k6: k6, r4: r4, esc: esc, frac: frac, pick5: pick5, numOpts: numOpts, item: item, P: P, NAMA: NAMA, jamStr: jamStr, BG: BG, figQ: figQ };
   SC.GEN = {
     version: VERSION,
     types: Object.keys(GEN),

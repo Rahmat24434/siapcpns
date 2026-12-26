@@ -1,0 +1,226 @@
+<!--page {"path": "alat/", "nav": "alat", "updated": "2026-12-26", "title": "Alat Persiapan CPNS: Hitung Nilai SKD, Jadwal Belajar, Kartu Hafalan", "desc": "Alat gratis untuk pelamar CPNS: hitung nilai SKD dan nilai akhir, peringkat SKD, jadwal belajar, kartu hafalan, hitung cepat, cetak soal, latihan wawancara, dan cek usia.", "crumbs": [["Alat", "alat/"]]} -->
+<section class="page-intro"><div class="wrap">
+{{CRUMBS}}
+<h1>Alat persiapan CPNS</h1>
+<p class="lead">Sebelas alat gratis untuk belajar, menghitung nilai, dan bersiap di hari ujian. Isian dan hasilnya tersimpan di perangkatmu.</p>
+<h2>Belajar</h2>
+<div class="tools">
+<a class="tool" href="{{B}}alat/jadwal-belajar-cpns/"><b>Jadwal belajar</b><span>Rencana harian sampai hari ujian, menyesuaikan waktu luang dan materi yang masih lemah.</span></a>
+<a class="tool" href="{{B}}alat/kartu-hafalan/"><b>Kartu hafalan</b><span>{{N_FAKTA}} fakta TWK serta rumus TIU, diulang pada hari yang tepat supaya menempel.</span></a>
+<a class="tool" href="{{B}}alat/hitung-cepat/"><b>Hitung cepat</b><span>Latihan hitungan 1 sampai 5 menit untuk mempercepat pengerjaan TIU.</span></a>
+<a class="tool" href="{{B}}alat/cetak-soal/"><b>Cetak soal</b><span>Lembar soal, lembar jawaban, kunci, dan pembahasan untuk latihan di kertas.</span></a>
+<a class="tool" href="{{B}}alat/latihan-wawancara-cpns/"><b>Latihan wawancara</b><span>Pertanyaan acak dengan pewaktu dan rekaman suara atau video sendiri.</span></a>
+<a class="tool" href="{{B}}simulasi/#pilih-paket"><b>Tryout bareng teman</b><span>Buat kode, kerjakan 110 soal yang sama, lalu bandingkan nilainya.</span></a>
+</div>
+<h2>Hitung nilai</h2>
+<div class="tools">
+<a class="tool" href="{{B}}alat/hitung-nilai-skd/"><b>Nilai SKD dan ambang batas</b><span>Hitung TWK, TIU, TKP, lalu lihat berapa jawaban benar yang masih kurang.</span></a>
+<a class="tool" href="{{B}}alat/nilai-akhir-cpns/"><b>Nilai akhir SKD dan SKB</b><span>Bobot 40 dan 60 persen, plus nilai SKB yang kamu butuhkan untuk menyalip saingan.</span></a>
+<a class="tool" href="{{B}}alat/peringkat-skd/"><b>Peringkat SKD</b><span>Tempel daftar nilai, langsung terlihat siapa yang masuk batas tiga kali kebutuhan.</span></a>
+</div>
+<h2>Syarat dan hari ujian</h2>
+<div class="tools">
+<a class="tool" href="{{B}}alat/cek-usia-cpns/"><b>Cek usia pelamar</b><span>Usiamu pada tanggal melamar dan tahun terakhir kamu bisa ikut.</span></a>
+<a class="tool" href="{{B}}alat/ceklis-skd/"><b>Ceklis hari ujian</b><span>Dokumen, pakaian, dan barang yang dilarang, siap dicentang atau dicetak.</span></a>
+</div>
+</div></section>
+
+<!--page {"path": "alat/hitung-nilai-skd/", "nav": "alat", "updated": "2026-12-26", "title": "Hitung Nilai SKD CPNS 2026 dan Passing Grade TWK, TIU, TKP", "desc": "Kalkulator nilai SKD CPNS 2026: masukkan jawaban benar TWK, TIU, dan poin TKP, lalu lihat status ambang batas 65, 80, 166 dan berapa soal lagi yang harus benar.", "crumbs": [["Alat", "alat/"], ["Hitung nilai SKD", "alat/hitung-nilai-skd/"]], "scripts": ["alat.js"], "init": "SC.alatNilai();",
+"faq": [["Berapa soal TWK yang harus benar agar lolos passing grade?", "Minimal 13 dari 30 soal. Setiap jawaban benar bernilai 5, jadi 13 jawaban benar menghasilkan nilai 65."],
+["Berapa soal TIU yang harus benar?", "Minimal 16 dari 35 soal. Nilainya 80, sama dengan ambang batas TIU untuk kebutuhan umum."],
+["Berapa rata-rata nilai TKP yang aman?", "Ambang batas TKP 166 dari 45 soal, jadi rata-rata sekitar 3,7 poin per soal. Nilai 4 dan 5 perlu lebih banyak daripada nilai 3 ke bawah."],
+["Apakah lolos passing grade pasti lanjut ke SKB?", "Belum tentu. Peserta yang lanjut dipilih menurut peringkat nilai SKD, paling banyak tiga kali jumlah kebutuhan jabatan."]]} -->
+<section class="page-intro"><div class="wrap">
+{{CRUMBS}}
+<h1>Hitung nilai SKD CPNS</h1>
+<p class="lead">Masukkan jumlah jawaban benar TWK dan TIU serta nilai TKP. Status ambang batas dan kekurangannya langsung terlihat.</p>
+</div></section>
+<div id="app"></div>
+<section class="section"><div class="wrap prose">
+<h2>Cara nilai SKD dihitung</h2>
+<ul><li><b>TWK dan TIU:</b> jawaban benar bernilai 5, salah atau kosong bernilai 0.</li><li><b>TKP:</b> setiap pilihan bernilai 1 sampai 5, kosong bernilai 0.</li><li><b>Total maksimal 550:</b> TWK 150, TIU 175, dan TKP 225.</li></ul>
+<h2>Ambang batas menurut jenis kebutuhan</h2>
+<div class="tbl-wrap"><table><thead><tr><th>Jenis kebutuhan</th><th class="num">TWK</th><th class="num">TIU</th><th class="num">TKP</th><th class="num">Total</th></tr></thead><tbody>
+<tr><td>Umum</td><td class="num">65</td><td class="num">80</td><td class="num">166</td><td class="num">–</td></tr>
+<tr><td>Cum laude dan diaspora</td><td class="num">–</td><td class="num">85</td><td class="num">–</td><td class="num">311</td></tr>
+<tr><td>Penyandang disabilitas dan putra/putri Papua</td><td class="num">–</td><td class="num">60</td><td class="num">–</td><td class="num">286</td></tr>
+<tr><td>Sekolah kedinasan</td><td class="num">65</td><td class="num">80</td><td class="num">156</td><td class="num">–</td></tr>
+</tbody></table></div>
+<h2>Jawaban benar dan nilainya</h2>
+{{TABEL_BENAR}}
+<h2>Pertanyaan umum</h2>
+{{FAQ}}
+<p>Sudah tahu targetmu? <a href="{{B}}simulasi/">Kerjakan simulasi SKD</a> atau <a href="{{B}}alat/jadwal-belajar-cpns/">susun jadwal belajar</a>.</p>
+<div class="sumber"><h2>Sumber</h2><ul><li><a href="https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf" target="_blank" rel="noopener">KepmenPANRB Nomor 674 Tahun 2026</a> <span class="resmi">resmi</span></li><li><a href="https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb406.pdf" target="_blank" rel="noopener">KepmenPANRB Nomor 406 Tahun 2026 (sekolah kedinasan)</a> <span class="resmi">resmi</span></li></ul></div>
+</div></section>
+
+<!--page {"path": "alat/nilai-akhir-cpns/", "nav": "alat", "updated": "2026-12-26", "title": "Hitung Nilai Akhir CPNS: SKD 40 Persen dan SKB 60 Persen", "desc": "Kalkulator nilai akhir CPNS dengan bobot SKD 40% dan SKB 60%, termasuk tes tambahan instansi, plus hitungan nilai SKB yang dibutuhkan untuk menyalip saingan.", "crumbs": [["Alat", "alat/"], ["Nilai akhir CPNS", "alat/nilai-akhir-cpns/"]], "scripts": ["alat.js"], "init": "SC.alatAkhir();",
+"faq": [["Berapa bobot SKD dan SKB pada nilai akhir CPNS?", "SKD berbobot 40 persen dan SKB 60 persen. Keduanya diubah dulu ke skala 100."],
+["Bagaimana bila nilai akhir dua peserta sama?", "Urutannya dilihat dari total SKD, lalu TKP, TIU, dan TWK. Bila masih sama, dilihat IPK atau rata-rata nilai ijazah, kemudian usia yang lebih tua."],
+["Apakah SKD rendah masih bisa lolos?", "Bisa, karena SKB berbobot lebih besar. Selisih 55 poin SKD setara 4 poin nilai akhir, sama dengan sekitar 33 poin SKB CAT atau 7 jawaban benar dari 100 soal."],
+["Apakah semua instansi mengadakan tes tambahan?", "Tidak. Instansi pusat boleh menambah paling banyak tiga jenis tes dengan bobot gabungan paling tinggi 50 persen dari SKB. Bobot wawancara paling tinggi 10 persen."]]} -->
+<section class="page-intro"><div class="wrap">
+{{CRUMBS}}
+<h1>Hitung nilai akhir CPNS</h1>
+<p class="lead">Gabungkan nilai SKD dan SKB dengan bobot 40 dan 60 persen, lalu cari nilai SKB yang harus kamu capai.</p>
+</div></section>
+<div id="app"></div>
+<section class="section"><div class="wrap prose">
+<h2>Rumus nilai akhir</h2>
+<div class="callout"><p>Nilai akhir = (SKD ÷ 550 × 100 × 40%) + (nilai SKB skala 100 × 60%)</p></div>
+<p>SKB CAT berisi 100 soal, atau 80 soal untuk jabatan yang banyak hitungannya. Waktunya 90 menit dan setiap jawaban benar bernilai 5. Karena itu nilai maksimalnya 500 atau 400.</p>
+<h2>Contoh</h2>
+<p>SKD 385 dan SKB CAT 350 dari 500. Bagian SKD 385 ÷ 550 × 40 = 28. Bagian SKB 350 ÷ 500 × 60 = 42. Nilai akhirnya 70.</p>
+<h2>Pertanyaan umum</h2>
+{{FAQ}}
+<p>Punya nilai semua peserta? Pakai <a href="{{B}}alat/peringkat-skd/">peringkat SKD</a> untuk mengurutkannya sekaligus. Untuk menaikkan nilai SKB, mulai dari <a href="{{B}}skb/">latihan SKB per jabatan</a>.</p>
+<div class="sumber"><h2>Sumber</h2><ul><li><a href="https://regulasip.id/ebooks/peraturan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-republik-indonesia-nomor-18-tahun-2026-tentang-pengadaan-pegawai-aparatur-sipil-negara" target="_blank" rel="noopener">PermenPANRB Nomor 18 Tahun 2026</a>, Pasal 31 dan Pasal 40</li><li><a href="https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf" target="_blank" rel="noopener">KepmenPANRB Nomor 674 Tahun 2026</a> <span class="resmi">resmi</span></li></ul></div>
+</div></section>
+
+<!--page {"path": "alat/peringkat-skd/", "nav": "alat", "updated": "2026-12-26", "title": "Peringkat SKD CPNS: Cek Masuk 3 Kali Formasi atau Tidak", "desc": "Tempel daftar nilai TWK, TIU, TKP peserta satu jabatan. Peringkat, ambang batas, dan siapa yang lanjut SKB (tiga kali kebutuhan) dihitung otomatis.", "crumbs": [["Alat", "alat/"], ["Peringkat SKD", "alat/peringkat-skd/"]], "scripts": ["alat.js"], "init": "SC.alatPeringkat();",
+"faq": [["Berapa peserta yang lanjut ke SKB?", "Paling banyak tiga kali jumlah kebutuhan jabatan, diambil dari peringkat nilai SKD tertinggi yang memenuhi ambang batas."],
+["Bagaimana bila nilai SKD di batas terakhir sama?", "Urutannya dilihat dari nilai TKP, lalu TIU, lalu TWK. Bila ketiganya tetap sama, semua peserta dengan nilai itu ikut SKB."],
+["Apakah daftar nilai yang kutempel dikirim ke server?", "Tidak. Perhitungan berjalan di peramban dan datanya hanya tersimpan di perangkatmu."]]} -->
+<section class="page-intro"><div class="wrap">
+{{CRUMBS}}
+<h1>Peringkat SKD dan batas tiga kali kebutuhan</h1>
+<p class="lead">Tempel nilai peserta di jabatan yang sama. Peringkat, status ambang batas, dan daftar yang lanjut ke SKB dihitung otomatis.</p>
+</div></section>
+<div id="app"></div>
+<section class="section"><div class="wrap prose">
+<h2>Cara memakai</h2>
+<ol><li>Salin baris nama dan nilai dari pengumuman hasil SKD atau dari Excel.</li><li>Tempel di kotak daftar nilai. Urutannya nama, TWK, TIU, TKP.</li><li>Isi jumlah kebutuhan untuk jabatan dan unit kerja yang sama.</li><li>Setelah SKB, tambahkan nilai SKB di ujung baris untuk melihat peringkat akhir.</li></ol>
+<h2>Pertanyaan umum</h2>
+{{FAQ}}
+<div class="sumber"><h2>Sumber</h2><ul><li><a href="https://regulasip.id/ebooks/peraturan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-republik-indonesia-nomor-18-tahun-2026-tentang-pengadaan-pegawai-aparatur-sipil-negara" target="_blank" rel="noopener">PermenPANRB Nomor 18 Tahun 2026</a>, Pasal 28 dan Pasal 40</li></ul><p>Hasil resmi tetap yang diumumkan BKN dan instansi yang kamu lamar.</p></div>
+</div></section>
+
+<!--page {"path": "alat/jadwal-belajar-cpns/", "nav": "alat", "updated": "2026-12-26", "title": "Jadwal Belajar CPNS 2026 Otomatis sampai Hari SKD, Siap Cetak", "desc": "Buat jadwal belajar SKD CPNS sesuai tanggal ujian, waktu luang, dan materi yang masih lemah. Ada tryout tiap pekan, centang kemajuan, cetak, dan simpan ke kalender HP.", "crumbs": [["Alat", "alat/"], ["Jadwal belajar", "alat/jadwal-belajar-cpns/"]], "scripts": ["alat2.js"], "init": "SC.alatJadwal();",
+"faq": [["Berapa lama waktu belajar yang cukup untuk SKD?", "Tergantung kemampuan awal. Dengan satu jam sehari selama lima pekan, semua materi TWK, TIU, dan TKP bisa dilatih lebih dari sekali dan ada tryout setiap pekan."],
+["Bagaimana jadwal ini memilih materi?", "Materi dari subtes yang kamu tandai masih lemah muncul lebih sering. Dua subtes yang sama tidak ditaruh berurutan dalam satu hari supaya tidak bosan."],
+["Bisakah jadwal diubah di tengah jalan?", "Bisa. Ganti pilihannya kapan saja. Centang pada tanggal yang sama tetap tersimpan."]]} -->
+<section class="page-intro"><div class="wrap">
+{{CRUMBS}}
+<h1>Jadwal belajar CPNS</h1>
+<p class="lead">Isi tanggal ujian dan waktu luangmu. Rencana hariannya langsung tersusun, lengkap dengan tautan latihan dan tryout tiap pekan.</p>
+</div></section>
+<div id="app"></div>
+<section class="section tak-cetak"><div class="wrap prose">
+<h2>Isi rencananya</h2>
+<ul><li><b>Hari biasa:</b> materi yang bergantian antara TWK, TIU, dan TKP, ditambah kartu hafalan atau hitung cepat.</li><li><b>Akhir pekan belajar:</b> satu paket tryout 110 soal dan pembahasan soal yang salah.</li><li><b>Sepuluh hari terakhir:</b> tryout setiap dua hari, mengulang soal yang masih salah.</li><li><b>Sehari sebelum ujian:</b> menyiapkan dokumen dan istirahat.</li></ul>
+<h2>Pertanyaan umum</h2>
+{{FAQ}}
+</div></section>
+
+<!--page {"path": "alat/kartu-hafalan/", "nav": "alat", "updated": "2026-12-26", "title": "Kartu Hafalan CPNS: Pasal UUD 1945, Sejarah, Kata Baku, Rumus TIU", "desc": "Kartu hafalan digital untuk SKD CPNS dengan pengulangan berjarak: pasal UUD 1945, tokoh dan tanggal sejarah, budaya daerah, undang-undang, kata baku, sampai rumus TIU.", "crumbs": [["Alat", "alat/"], ["Kartu hafalan", "alat/kartu-hafalan/"]], "scripts": ["gen.js", "gen2.js", "fakta.js", "alat2.js"], "init": "SC.alatKartu();",
+"faq": [["Mengapa kartu tertentu muncul lagi setelah beberapa hari?", "Kartu yang sudah hafal diulang dengan jarak 1, 3, 7, 14, lalu 30 hari. Mengulang tepat sebelum lupa membuat hafalan bertahan lebih lama."],
+["Berapa kartu yang sebaiknya dipelajari setiap hari?", "Mulai dari 20 kartu baru, sekitar 10 menit. Dahulukan kartu yang jatuh tempo sebelum menambah kartu baru."]]} -->
+<section class="page-intro"><div class="wrap">
+{{CRUMBS}}
+<h1>Kartu hafalan CPNS</h1>
+<p class="lead">Pilih kelompok, tebak jawabannya, lalu balik kartunya. Kartu yang belum hafal muncul lebih sering.</p>
+</div></section>
+<div id="app"></div>
+<section class="section"><div class="wrap prose">
+<h2>Lebih suka membaca tabel?</h2>
+<p>Isi kartu juga tersedia sebagai tabel siap cetak di halaman <a href="{{B}}hafalan/">hafalan TWK</a>.</p>
+<h2>Pertanyaan umum</h2>
+{{FAQ}}
+</div></section>
+
+<!--page {"path": "alat/hitung-cepat/", "nav": "alat", "updated": "2026-12-26", "title": "Latihan Hitung Cepat TIU CPNS: Persen, Pecahan, Perkalian", "desc": "Latihan hitung cepat untuk TIU CPNS dengan pewaktu 1 sampai 5 menit: penjumlahan, perkalian, pembagian, persen, pecahan, kuadrat, akar, dan mencari nilai x.", "crumbs": [["Alat", "alat/"], ["Hitung cepat", "alat/hitung-cepat/"]], "scripts": ["alat2.js"], "init": "SC.alatHitung();"} -->
+<section class="page-intro"><div class="wrap">
+{{CRUMBS}}
+<h1>Latihan hitung cepat</h1>
+<p class="lead">Kalkulator dilarang di ruang ujian. Latih hitungan yang paling sering muncul di TIU selama satu menit setiap hari.</p>
+</div></section>
+<div id="app"></div>
+<section class="section"><div class="wrap prose">
+<h2>Cara cepat yang patut dikuasai</h2>
+<div class="tbl-wrap"><table><thead><tr><th>Hitungan</th><th>Cara cepat</th><th>Contoh</th></tr></thead><tbody>
+<tr><td>Kali 5</td><td>Kalikan 10, lalu bagi 2</td><td>48 × 5 = 480 ÷ 2 = 240</td></tr>
+<tr><td>Kali 25</td><td>Kalikan 100, lalu bagi 4</td><td>36 × 25 = 3.600 ÷ 4 = 900</td></tr>
+<tr><td>Kali 11</td><td>Sisipkan jumlah kedua angka di tengah</td><td>43 × 11: 4, (4 + 3), 3 = 473</td></tr>
+<tr><td>Kali 99</td><td>Kalikan 100, lalu kurangi bilangannya</td><td>27 × 99 = 2.700 − 27 = 2.673</td></tr>
+<tr><td>Kuadrat bilangan berakhiran 5</td><td>Puluhan × (puluhan + 1), lalu tulis 25</td><td>65²: 6 × 7 = 42, jadi 4.225</td></tr>
+<tr><td>Persen</td><td>Ambil 10% dulu, lalu gandakan atau bagi</td><td>15% dari 240 = 24 + 12 = 36</td></tr>
+<tr><td>Persen terbalik</td><td>a% dari b sama dengan b% dari a</td><td>16% dari 25 = 25% dari 16 = 4</td></tr>
+<tr><td>Pecahan yang sering dipakai</td><td>Hafalkan bentuk persennya</td><td>1/8 = 12,5%, 3/8 = 37,5%, 5/8 = 62,5%</td></tr>
+<tr><td>Bagi 5</td><td>Kalikan 2, lalu bagi 10</td><td>345 ÷ 5 = 690 ÷ 10 = 69</td></tr>
+</tbody></table></div>
+<p>Rumus lain ada di <a href="{{B}}materi/rumus-tiu/">rumus cepat TIU</a>. Untuk soal utuh, buka <a href="{{B}}latihan/?s=tiu&amp;m=berhitung">latihan TIU berhitung</a>.</p>
+</div></section>
+
+<!--page {"path": "alat/cetak-soal/", "nav": "alat", "updated": "2026-12-26", "title": "Cetak Soal CPNS PDF: Soal, Lembar Jawaban, Kunci, Pembahasan", "desc": "Susun lembar soal CPNS siap cetak atau simpan PDF: pilih paket tryout, subtes, atau materi TWK, TIU, TKP, lengkap dengan lembar jawaban, kunci, dan pembahasan.", "crumbs": [["Alat", "alat/"], ["Cetak soal", "alat/cetak-soal/"]], "scripts": ["gen.js", "gen2.js", "fakta.js", "cat.js", "alat2.js"], "init": "SC.alatCetak();",
+"faq": [["Bagaimana menyimpan soal sebagai PDF?", "Tekan Cetak atau simpan PDF, lalu pilih Simpan sebagai PDF pada tujuan pencetak."],
+["Bolehkah soalnya dipakai untuk belajar kelompok?", "Boleh. Cetak untuk belajar sendiri, kelas, atau kelompok belajar tanpa biaya."]]} -->
+<section class="page-intro tak-cetak"><div class="wrap">
+{{CRUMBS}}
+<h1>Cetak soal CPNS</h1>
+<p class="lead">Susun lembar latihan untuk dikerjakan di kertas atau dibagikan ke kelompok belajar. Setiap kali disusun, soalnya berganti.</p>
+</div></section>
+<div id="app"></div>
+<section class="section tak-cetak"><div class="wrap prose">
+<h2>Pertanyaan umum</h2>
+{{FAQ}}
+</div></section>
+
+<!--page {"path": "alat/latihan-wawancara-cpns/", "nav": "alat", "updated": "2026-12-26", "title": "Latihan Wawancara CPNS: Pertanyaan, Pewaktu, dan Rekaman", "desc": "Latihan wawancara SKB CPNS dengan 54 pertanyaan, pewaktu, rekaman suara atau video di perangkat sendiri, serta penjelasan hal yang dinilai dan kerangka jawabannya.", "crumbs": [["Alat", "alat/"], ["Latihan wawancara", "alat/latihan-wawancara-cpns/"]], "scripts": ["alat2.js"], "init": "SC.alatWawancara();"} -->
+<section class="page-intro"><div class="wrap">
+{{CRUMBS}}
+<h1>Latihan wawancara CPNS</h1>
+<p class="lead">Jawab pertanyaan acak dengan suara lantang dan waktu terbatas. Rekam sendiri, dengarkan lagi, lalu nilai jawabanmu.</p>
+</div></section>
+<div id="app"></div>
+<section class="section"><div class="wrap prose">
+<h2>Susunan jawaban yang mudah diikuti</h2>
+<ol><li><b>Situasi:</b> satu kalimat tentang keadaannya.</li><li><b>Tugas:</b> tanggung jawabmu saat itu.</li><li><b>Tindakan:</b> langkah yang benar-benar kamu lakukan.</li><li><b>Hasil:</b> akibatnya, sebaiknya dengan angka, dan pelajarannya.</li></ol>
+<p>Tidak semua instansi mengadakan wawancara. Bila ada, bobotnya paling tinggi 10 persen dari nilai SKB. Periksa pengumuman instansimu.</p>
+<h2>Daftar pertanyaan wawancara CPNS</h2>
+{{WAWANCARA}}
+</div></section>
+
+<!--page {"path": "alat/cek-usia-cpns/", "nav": "alat", "updated": "2026-12-26", "title": "Cek Batas Usia CPNS: Masih Bisa Daftar atau Tidak?", "desc": "Hitung usiamu pada tanggal melamar CPNS dan lihat tahun terakhir kamu bisa ikut. Batas umum 18 sampai 35 tahun, beberapa jabatan sampai 40 tahun.", "crumbs": [["Alat", "alat/"], ["Cek usia", "alat/cek-usia-cpns/"]], "scripts": ["alat.js"], "init": "SC.alatUsia();",
+"faq": [["Berapa batas usia melamar CPNS?", "Paling rendah 18 tahun dan paling tinggi 35 tahun pada saat melamar."],
+["Jabatan apa yang boleh sampai 40 tahun?", "Untuk pengadaan 2026: dokter spesialis, dokter pendidik klinis, serta dosen, peneliti, dan perekayasa yang berkualifikasi doktor."],
+["Umurku 35 tahun lebih sebulan, apakah masih bisa?", "Umumnya tidak. Instansi biasanya mengartikannya sebagai 35 tahun 0 bulan 0 hari, jadi hari terakhir yang aman adalah hari ulang tahun ke-35."]]} -->
+<section class="page-intro"><div class="wrap">
+{{CRUMBS}}
+<h1>Cek batas usia CPNS</h1>
+<p class="lead">Masukkan tanggal lahir untuk melihat usiamu pada hari melamar dan sampai kapan kamu masih bisa ikut.</p>
+</div></section>
+<div id="app"></div>
+<section class="section"><div class="wrap prose">
+<h2>Pertanyaan umum</h2>
+{{FAQ}}
+<p>Syarat lain ada di halaman <a href="{{B}}info/syarat-berkas-cpns-2026/">syarat dan berkas CPNS 2026</a>.</p>
+<div class="sumber"><h2>Sumber</h2><ul><li><a href="https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf" target="_blank" rel="noopener">KepmenPANRB Nomor 674 Tahun 2026</a> <span class="resmi">resmi</span></li><li><a href="https://regulasip.id/ebooks/peraturan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-republik-indonesia-nomor-18-tahun-2026-tentang-pengadaan-pegawai-aparatur-sipil-negara" target="_blank" rel="noopener">PermenPANRB Nomor 18 Tahun 2026</a>, Pasal 20</li></ul></div>
+</div></section>
+
+<!--page {"path": "alat/ceklis-skd/", "nav": "alat", "updated": "2026-12-26", "title": "Tata Tertib dan Ceklis SKD CPNS: Pakaian, Dokumen, Barang Dilarang", "desc": "Ceklis hari ujian SKD CPNS: kartu peserta, KTP, pakaian, jam hadir, dan barang yang dilarang dibawa sesuai Peraturan BKN Nomor 5 Tahun 2024. Bisa dicentang dan dicetak.", "crumbs": [["Alat", "alat/"], ["Ceklis hari ujian", "alat/ceklis-skd/"]], "scripts": ["alat2.js"], "init": "SC.alatCeklis('skd');",
+"faq": [["Jam berapa harus datang ke lokasi SKD?", "Paling lambat 60 menit sebelum sesi dimulai, atau lebih awal bila instansimu menetapkan demikian. Beberapa instansi meminta 90 menit. Pemberian PIN registrasi ditutup 5 menit sebelum jadwal."],
+["Apa yang wajib dibawa saat SKD?", "Kartu peserta ujian yang sudah dicetak dan KTP elektronik asli. Bila KTP belum ada, bisa memakai surat keterangan pengganti KTP, kartu keluarga asli atau salinan yang dilegalisasi, atau identitas digital yang dicetak."],
+["Apakah harus memakai kemeja putih?", "Aturan BKN meminta pakaian rapi, sopan, dan bersepatu, tanpa kaos, jeans, atau sandal. Warna kemeja dan celana ditentukan instansi, umumnya kemeja putih dan bawahan gelap."],
+["Apakah boleh membawa jam tangan atau kalkulator?", "Tidak. Buku, catatan, kalkulator, gawai, kamera, dan jam tangan dilarang di ruang ujian."]]} -->
+<section class="page-intro"><div class="wrap prose">
+{{CRUMBS}}
+<h1>Ceklis hari ujian SKD</h1>
+<p class="lead">Centang satu per satu supaya tidak ada yang tertinggal. Centangmu tersimpan di perangkat ini.</p>
+<div class="kemajuan"><div class="mini"><span></span></div><p class="muted" id="ck-maju"></p></div>
+<p class="data-act tak-cetak"><button type="button" class="btn btn-ink" data-cetak>Cetak ceklis</button> <button type="button" class="btn btn-line" id="ck-ulang">Hapus semua centang</button></p>
+<h2>Sepekan sebelum ujian</h2>
+<ul class="ceklis"><li>Mencetak kartu peserta ujian dari akun SSCASN, berwarna bila diminta instansi</li><li>Memeriksa tanggal, sesi, dan alamat lokasi ujian</li><li>Memastikan data di kartu ujian sama dengan KTP</li><li>Membaca pengumuman instansi tentang pakaian dan jam hadir</li><li>Mencari rute, tempat parkir, dan penginapan bila lokasinya jauh</li><li>Mengerjakan satu simulasi penuh pada jam yang sama dengan sesi ujian</li></ul>
+<h2>Sehari sebelum ujian</h2>
+<ul class="ceklis"><li>KTP elektronik asli atau dokumen pengganti yang diterima panitia</li><li>Kartu peserta ujian, dengan satu cetakan cadangan</li><li>Pensil kayu</li><li>Kemeja, celana atau rok berbahan kain, dan sepatu sesuai ketentuan instansi</li><li>Jilbab sesuai warna yang diminta, bagi yang mengenakannya</li><li>Obat pribadi dan surat dokter bila ada kondisi khusus, lalu lapor ke panitia</li><li>Tidur cukup dan berhenti belajar materi baru</li></ul>
+<h2>Hari ujian</h2>
+<ul class="ceklis"><li>Sarapan dan minum secukupnya</li><li>Tiba paling lambat 60 menit sebelum sesi, atau 90 menit bila instansi memintanya</li><li>Menitipkan ponsel, jam tangan, tas, dan barang berharga</li><li>Registrasi dan menerima PIN sebelum ditutup, 5 menit sebelum jadwal</li><li>Ke kamar kecil sebelum masuk ruang tunggu steril</li></ul>
+<h2>Di depan komputer</h2>
+<ul class="ceklis"><li>Memeriksa nama dan nomor peserta di layar</li><li>Mengerjakan soal yang mudah lebih dulu dan menandai yang ragu</li><li>Membagi waktu sekitar 25 menit TWK, 45 menit TIU, dan 30 menit TKP</li><li>Mengisi semua soal karena jawaban salah tidak mengurangi nilai</li><li>Mencatat nilai yang muncul setelah ujian selesai</li></ul>
+<h2>Barang yang dilarang di ruang ujian</h2>
+<ul><li>Buku dan catatan</li><li>Kalkulator, ponsel, kamera, dan perangkat elektronik lain</li><li>Jam tangan</li><li>Alat tulis selain pensil kayu</li><li>Makanan dan minuman</li><li>Senjata api, senjata tajam, atau sejenisnya</li></ul>
+<h2>Sanksi</h2>
+<ul><li>Terlambat, tidak membawa dokumen, atau salah pakaian: tidak boleh mengikuti seleksi.</li><li>Membawa barang terlarang, berbicara dengan peserta lain, atau keluar tanpa izin: ditegur sampai dibatalkan sebagai peserta.</li><li>Menyebarkan soal atau curang: didiskualifikasi.</li></ul>
+<h2>Pertanyaan umum</h2>
+{{FAQ}}
+<div class="sumber"><h2>Sumber</h2><ul><li>Peraturan BKN Nomor 5 Tahun 2024 tentang prosedur seleksi dengan metode CAT BKN, dirangkum <a href="https://news.detik.com/berita/d-7579199/tata-tertib-ikut-ujian-cat-bkn-hingga-larangannya-cek-di-sini" target="_blank" rel="noopener">detikNews</a></li><li><a href="https://mahkamahagung.go.id/media/9180" target="_blank" rel="noopener">Tata tertib seleksi Mahkamah Agung</a>, contoh ketentuan instansi</li></ul><p>Ketentuan instansi yang kamu lamar selalu didahulukan.</p></div>
+</div></section>

@@ -1,0 +1,118 @@
+# SiapCPNS — Paket 9, TIU verbal (10 soal). Format: lihat soal/README.md
+@paket 9
+
+## tiu.silogisme
+Semua desa yang memiliki BUMDes melaporkan keuangannya setiap tahun.
+Desa Mekar tidak melaporkan keuangannya setiap tahun.
+Sebagian desa di Kecamatan Timur memiliki BUMDes.
+Kesimpulan yang tepat adalah ….
+- Desa Mekar akan mendirikan BUMDes.
+* Desa Mekar tidak memiliki BUMDes.
+- Desa Mekar berada di Kecamatan Timur.
+- Desa yang melapor pasti memiliki BUMDes.
+- Semua desa di Kecamatan Timur memiliki BUMDes.
+> Bila Desa Mekar memiliki BUMDes, ia pasti melapor. Karena tidak melapor, desa itu tidak memiliki BUMDes. Letaknya tidak diketahui.
+
+## tiu.silogisme
+Jika hari ini bukan hari libur, kantor buka.
+Jika kantor buka, loket pajak melayani.
+Hari ini loket pajak tidak melayani.
+Kesimpulan yang tepat adalah ….
+- Petugas loket pajak sedang sakit.
+- Hari ini kantor buka tanpa loket pajak.
+- Besok kantor buka.
+* Hari ini hari libur.
+- Hari ini bukan hari libur.
+> Loket pajak tidak melayani, jadi kantor tidak buka. Kantor tidak buka, jadi hari ini hari libur.
+
+## tiu.silogisme
+Tidak ada karyawan toko yang boleh ikut undian.
+Semua pemenang undian mengikuti undian.
+Kesimpulan yang tepat adalah ….
+- Karyawan toko tidak menyukai undian.
+- Semua yang bukan karyawan menjadi pemenang.
+* Tidak ada pemenang undian yang merupakan karyawan toko.
+- Semua peserta undian menjadi pemenang.
+- Sebagian pemenang adalah karyawan toko.
+> Pemenang pasti ikut undian, sedangkan karyawan toko tidak ikut. Jadi keduanya tidak mungkin orang yang sama.
+
+## tiu.silogisme
+Hanya pegawai yang sudah mengikuti orientasi boleh memakai laboratorium.
+Rudi memakai laboratorium sesuai aturan.
+Kesimpulan yang tepat adalah ….
+* Rudi sudah mengikuti orientasi.
+- Rudi bekerja di laboratorium.
+- Rudi satu-satunya yang mengikuti orientasi.
+- Semua yang mengikuti orientasi memakai laboratorium.
+- Pegawai lain belum mengikuti orientasi.
+> “Hanya A yang boleh B” berarti siapa pun yang melakukan B dengan sah pasti A. Rudi memakai laboratorium, jadi ia sudah mengikuti orientasi.
+
+## tiu.induktif
+Empat kelas memakai buku yang sama. Kelas yang gurunya memberi kuis mingguan memperoleh rata-rata 82 dan 84, sedangkan dua kelas tanpa kuis memperoleh 71 dan 73.
+Kesimpulan yang paling hati-hati adalah ….
+- Buku yang dipakai tidak bermutu.
+- Kuis mingguan pasti menaikkan nilai di semua sekolah.
+* Kuis mingguan berhubungan dengan nilai yang lebih tinggi pada keempat kelas itu.
+- Kelas tanpa kuis tidak pernah belajar.
+- Nilai kelas dengan kuis akan terus naik.
+> Data hanya mencakup empat kelas dan menunjukkan hubungan, bukan kepastian untuk semua sekolah.
+
+## tiu.induktif
+Setiap jembatan yang diperiksa rutin di Provinsi Y tidak mengalami kerusakan berat dalam lima tahun. Tiga jembatan yang ambruk ternyata tidak pernah diperiksa.
+Usulan yang paling didukung informasi itu adalah ….
+- membangun ulang semua jembatan
+- mengganti kepala dinas yang bertugas
+- menutup jembatan yang berusia lebih dari lima tahun
+- melarang truk melewati jembatan
+* memeriksa semua jembatan secara berkala
+> Pola menunjukkan pemeriksaan rutin berkaitan dengan keselamatan jembatan. Usulan lain melampaui informasi yang ada.
+
+## tiu.induktif
+Pengunjung taman kota meningkat pada hari cerah dan menurun pada hari hujan. Pekan ini pengunjung turun drastis, padahal cuaca cerah.
+Kesimpulan yang paling masuk akal adalah ….
+- Pengunjung tidak lagi menyukai taman.
+* Ada penyebab lain selain cuaca yang memengaruhi jumlah pengunjung pekan ini.
+- Pekan depan akan turun hujan.
+- Cuaca tidak pernah memengaruhi jumlah pengunjung.
+- Catatan cuaca pekan ini pasti salah.
+> Pola cuaca tidak cocok dengan data pekan ini, jadi ada faktor lain, misalnya perbaikan taman atau acara di tempat lain.
+
+## tiu.analitis
+Seorang pustakawan menata tujuh kotak bernomor 1 sampai 7 berjajar. Kotak 1 di ujung kiri.
+• Kamus ada di kotak bernomor genap.
+• Atlas berada tepat di antara novel dan komik.
+• Novel di kotak nomor 5.
+• Kamus tidak di sebelah novel.
+• Komik berada di sebelah kanan novel.
+Kamus berada di kotak nomor ….
+* 2
+- 4
+- 1
+- 6
+- 3
+> Novel di 5, komik di sebelah kanannya, dan atlas tepat di antara keduanya, jadi atlas di 6 dan komik di 7. Kamus di nomor genap yang tidak bersebelahan dengan novel, yaitu nomor 2.
+
+## tiu.analitis
+Lima mahasiswa (Adit, Bela, Cakra, Dina, dan Ega) mengumpulkan tugas pada waktu berbeda.
+• Bela mengumpulkan sebelum Cakra, tetapi setelah Dina.
+• Ega mengumpulkan paling akhir.
+• Adit mengumpulkan setelah Cakra.
+Mahasiswa yang paling awal mengumpulkan tugas adalah ….
+- Adit
+- Bela
+- Cakra
+* Dina
+- Ega
+> Urutannya Dina, Bela, Cakra, Adit, Ega. Jadi yang paling awal adalah Dina.
+
+## tiu.analitis
+Tiga mobil dinas (merah, hitam, dan putih) dipakai tiga tujuan (bandara, pelabuhan, dan terminal).
+• Mobil merah tidak ke bandara dan tidak ke terminal.
+• Mobil putih tidak ke bandara.
+Pernyataan yang benar adalah ….
+- Mobil merah ke terminal.
+- Mobil putih ke pelabuhan.
+* Mobil hitam ke bandara.
+- Mobil hitam ke terminal.
+- Mobil putih ke bandara.
+> Merah pasti ke pelabuhan. Putih tidak ke bandara, jadi ke terminal. Sisanya hitam ke bandara.

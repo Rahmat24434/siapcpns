@@ -1,0 +1,344 @@
+# SiapCPNS — latihan SKB prakom (38 soal).
+
+## skb.prakom | Dasar teknologi informasi
+Satuan informasi terkecil dalam komputer yang bernilai 0 atau 1 disebut ….
+- piksel
+- karakter
+- hertz
+* bit
+- byte
+> Satu byte terdiri atas 8 bit.
+
+## skb.prakom | Dasar teknologi informasi
+Bilangan biner 1101 sama dengan bilangan desimal ….
+- 14
+- 11
+- 15
+* 13
+- 21
+> 1×8 + 1×4 + 0×2 + 1×1 = 13.
+
+## skb.prakom | Dasar teknologi informasi
+Bilangan desimal 26 dalam heksadesimal adalah ….
+- 1B
+- 2A
+- 16
+- 1C
+* 1A
+> 26 = 1 × 16 + 10, dan 10 ditulis A, jadi 1A.
+
+## skb.prakom | Dasar teknologi informasi
+Perangkat lunak yang mengelola perangkat keras dan menjadi dasar bagi aplikasi lain adalah ….
+* sistem operasi
+- antivirus
+- peramban
+- pengolah kata
+- basis data
+> Sistem operasi mengatur memori, prosesor, berkas, dan perangkat masukan serta keluaran.
+
+## skb.prakom | Dasar teknologi informasi
+Data di RAM akan hilang saat komputer dimatikan. Sifat ini disebut ….
+- terenkripsi
+* volatil
+- hanya baca
+- permanen
+- berurutan
+> RAM menyimpan data sementara. SSD dan harddisk bersifat nonvolatil.
+
+## skb.prakom | Jaringan komputer
+Perangkat yang meneruskan paket data antarjaringan yang berbeda berdasarkan alamat IP adalah ….
+- repeater
+- switch
+- hub
+* router
+- kartu jaringan
+> Router bekerja pada lapisan jaringan. Switch menghubungkan perangkat dalam satu jaringan dengan alamat MAC.
+
+## skb.prakom | Jaringan komputer
+Layanan yang menerjemahkan nama domain menjadi alamat IP adalah ….
+- NAT
+- DHCP
+- FTP
+- SMTP
+* DNS
+> DHCP memberi alamat IP secara otomatis, SMTP mengirim surel, dan NAT menerjemahkan alamat jaringan.
+
+## skb.prakom | Jaringan komputer
+Jumlah alamat host yang dapat dipakai pada jaringan 192.168.10.0/24 adalah ….
+- 128
+- 24
+- 256
+* 254
+- 255
+> /24 menyisakan 8 bit host: 2⁸ = 256 alamat, dikurangi alamat jaringan dan alamat siaran.
+
+## skb.prakom | Jaringan komputer
+Subnet mask untuk prefiks /26 adalah ….
+- 255.255.255.128
+- 255.255.255.224
+- 255.255.0.0
+- 255.255.255.0
+* 255.255.255.192
+> /26 berarti 26 bit bernilai 1. Oktet terakhir 11000000 = 192.
+
+## skb.prakom | Jaringan komputer
+Protokol yang mengamankan lalu lintas web dengan enkripsi adalah ….
+* HTTPS
+- SNMP
+- FTP
+- Telnet
+- HTTP
+> HTTPS memakai TLS dan lazimnya berjalan pada porta 443.
+
+## skb.prakom | Jaringan komputer
+Pada model OSI, lapisan yang mengatur pengiriman data andal antarujung seperti TCP adalah lapisan ….
+- jaringan
+* transport
+- data link
+- fisik
+- aplikasi
+> TCP dan UDP bekerja pada lapisan transport (lapisan ke-4).
+
+## skb.prakom | Jaringan komputer
+Perintah yang dipakai untuk memeriksa apakah sebuah server dapat dijangkau adalah ….
+- chmod
+- format
+- mkdir
+* ping
+- echo
+> Ping mengirim paket ICMP dan menampilkan waktu balasan. Sebagian server menolak ICMP, jadi hasilnya perlu diperiksa dengan cara lain.
+
+## skb.prakom | Basis data
+Kolom yang nilainya unik dan dipakai untuk mengenali setiap baris dalam tabel disebut ….
+- kunci tamu (foreign key)
+- indeks teks
+* kunci utama (primary key)
+- pemicu (trigger)
+- tampilan (view)
+> Kunci tamu menghubungkan tabel dengan kunci utama di tabel lain.
+
+## skb.prakom | Basis data
+Perintah SQL untuk menampilkan nama pegawai yang golongannya III/a adalah ….
+* SELECT nama FROM pegawai WHERE golongan = 'III/a'
+- SELECT pegawai WHERE nama = 'III/a'
+- UPDATE pegawai SET nama = 'III/a'
+- SHOW nama IN pegawai golongan 'III/a'
+- GET nama FROM pegawai IF golongan = 'III/a'
+> SELECT memilih kolom, FROM menyebut tabel, dan WHERE menyaring baris.
+
+## skb.prakom | Basis data
+Proses menata tabel untuk mengurangi pengulangan data dan ketidaksesuaian saat pembaruan disebut ….
+- partisi
+- enkripsi
+* normalisasi
+- kompresi
+- replikasi
+> Normalisasi memecah tabel sesuai ketergantungan datanya, misalnya sampai bentuk normal ketiga.
+
+## skb.prakom | Basis data
+Perintah SQL yang menghitung jumlah baris adalah ….
+- MAX
+* COUNT
+- AVG
+- SUM
+- JOIN
+> SUM menjumlahkan nilai, AVG menghitung rata-rata, dan MAX mencari nilai terbesar.
+
+## skb.prakom | Basis data
+Pada transaksi basis data, sifat “semua langkah berhasil atau semuanya dibatalkan” disebut ….
+- redundancy
+- isolation
+- durability
+- consistency
+* atomicity
+> ACID terdiri atas atomicity, consistency, isolation, dan durability.
+
+## skb.prakom | Pemrograman dan sistem informasi
+Struktur yang mengulang perintah selama kondisi terpenuhi disebut ….
+- variabel
+- fungsi
+- komentar
+- percabangan
+* perulangan
+> Contohnya for dan while. Percabangan memilih perintah berdasarkan kondisi, misalnya if.
+
+## skb.prakom | Pemrograman dan sistem informasi
+Nilai x setelah perintah berikut dijalankan adalah ….
+x = 2; ulangi 3 kali: x = x × 2 + 1
+- 11
+- 47
+- 16
+- 17
+* 23
+> Putaran pertama 5, kedua 11, dan ketiga 23.
+
+## skb.prakom | Pemrograman dan sistem informasi
+Struktur data yang menerapkan aturan masuk pertama keluar pertama adalah ….
+- larik dua dimensi
+- pohon biner
+* antrean (queue)
+- graf
+- tumpukan (stack)
+> Queue bersifat FIFO, sedangkan stack bersifat LIFO.
+
+## skb.prakom | Pemrograman dan sistem informasi
+Diagram UML yang menggambarkan interaksi pengguna dengan fungsi sistem adalah diagram ….
+- komponen
+* use case
+- kelas
+- deployment
+- objek
+> Use case menampilkan aktor dan layanan sistem yang dipakainya.
+
+## skb.prakom | Pemrograman dan sistem informasi
+Metode pengembangan yang membagi pekerjaan menjadi siklus pendek dengan umpan balik terus-menerus adalah ….
+- uji akhir
+* agile
+- big bang
+- spiral tunggal
+- waterfall
+> Waterfall menyelesaikan setiap tahap secara berurutan sebelum masuk tahap berikutnya.
+
+## skb.prakom | Pemrograman dan sistem informasi
+Pengujian yang dilakukan pengguna akhir untuk memastikan sistem sesuai kebutuhannya disebut ….
+- load testing
+- penetration testing
+- regression testing
+* user acceptance testing
+- unit testing
+> UAT dilakukan sebelum sistem dipakai resmi, dengan skenario pekerjaan nyata.
+
+## skb.prakom | Pemrograman dan sistem informasi
+Dua aplikasi pemerintah saling bertukar data lewat antarmuka standar. Antarmuka itu disebut ….
+- PDF
+* API
+- GUI
+- BIOS
+- CPU
+> Antarmuka pemrograman aplikasi membuat sistem berbeda dapat berkomunikasi, dasar interoperabilitas layanan.
+
+## skb.prakom | Keamanan informasi
+Tiga prinsip keamanan informasi adalah kerahasiaan, keutuhan, dan ….
+- keseragaman
+* ketersediaan
+- kemudahan
+- keuntungan
+- kecepatan
+> Dikenal sebagai CIA: confidentiality, integrity, availability.
+
+## skb.prakom | Keamanan informasi
+Serangan yang membanjiri server dengan permintaan sehingga layanannya tidak dapat diakses disebut ….
+- spyware
+- shoulder surfing
+* DDoS
+- SQL injection
+- phishing
+> Distributed denial of service menyerang ketersediaan layanan dari banyak sumber sekaligus.
+
+## skb.prakom | Keamanan informasi
+Penyerang memasukkan ' OR '1'='1 ke kolom masuk. Serangan ini disebut ….
+* SQL injection
+- cross-site scripting
+- ransomware
+- man in the middle
+- brute force
+> Pencegahannya memakai kueri berparameter dan validasi masukan di sisi server.
+
+## skb.prakom | Keamanan informasi
+Pencegahan yang tepat terhadap cross-site scripting adalah ….
+* mengubah karakter khusus pada keluaran (output encoding)
+- menghapus riwayat peramban
+- memakai nama pengguna yang panjang
+- memperbesar kapasitas server
+- mematikan firewall
+> XSS terjadi ketika masukan pengguna ditampilkan sebagai kode. Penyandian keluaran dan kebijakan CSP mencegahnya.
+
+## skb.prakom | Keamanan informasi
+Kata sandi pengguna sebaiknya disimpan dalam bentuk ….
+* hash dengan salt
+- gambar
+- kode batang
+- berkas terkompresi
+- teks biasa
+> Hash tidak dapat dikembalikan menjadi kata sandi asli. Salt membuat kata sandi yang sama menghasilkan hash berbeda.
+
+## skb.prakom | Keamanan informasi
+Kriptografi yang memakai pasangan kunci publik dan kunci privat disebut kriptografi ….
+- steganografi
+- simetris
+- klasik
+* asimetris
+- hash
+> Contohnya RSA. Kriptografi simetris seperti AES memakai satu kunci yang sama.
+
+## skb.prakom | Keamanan informasi
+Tanda tangan elektronik tersertifikasi menjamin keaslian dokumen karena dibuat dengan ….
+- alamat IP pengirim
+- kunci publik penerima
+- kata sandi surel
+- foto tanda tangan
+* kunci privat penanda tangan
+> Siapa pun dapat memeriksanya dengan kunci publik. Perubahan sekecil apa pun membuat verifikasinya gagal.
+
+## skb.prakom | Keamanan informasi
+Urutan penanganan insiden siber yang umum adalah persiapan, deteksi dan analisis, lalu ….
+* penahanan, pemberantasan, dan pemulihan
+- penyidikan, penuntutan, dan persidangan
+- pembelian alat, pelatihan, dan libur
+- publikasi, penghapusan bukti, dan penutupan
+- penghapusan log, pelaporan, dan promosi
+> Setelah pulih, tim menyusun pelajaran dari insiden agar tidak terulang.
+
+## skb.prakom | Keamanan informasi
+Standar internasional untuk sistem manajemen keamanan informasi adalah ….
+- ISO 14001
+- ISO 9001
+- ISO 22000
+* ISO/IEC 27001
+- ISO 45001
+> ISO 9001 untuk mutu, ISO 14001 untuk lingkungan, dan ISO 45001 untuk keselamatan kerja.
+
+## skb.prakom | Keamanan informasi
+Aturan pencadangan 3-2-1 berarti ….
+- tiga kali sehari, dua kali sepekan, dan satu kali setahun
+- tiga petugas, dua server, dan satu kata sandi
+- tiga hari, dua minggu, dan satu bulan
+* tiga salinan, dua jenis media, dan satu di lokasi berbeda
+- tiga lokasi, dua petugas, dan satu berkas
+> Salinan di lokasi lain melindungi data dari kebakaran, pencurian, dan ransomware.
+
+## skb.prakom | Keamanan informasi
+Pegawai hanya diberi akses sesuai kebutuhan tugasnya. Prinsip ini disebut ….
+- open access
+- single point of failure
+- plug and play
+* least privilege
+- defense in depth
+> Akses minimum memperkecil dampak bila akun disusupi.
+
+## skb.prakom | Tata kelola TI
+Kerangka kerja yang banyak dipakai untuk pengelolaan layanan TI adalah ….
+- SMART
+- HACCP
+- SWOT
+* ITIL
+- GAAP
+> ITIL memuat praktik manajemen layanan seperti pengelolaan insiden, masalah, dan perubahan.
+
+## skb.prakom | Tata kelola TI
+Perjanjian tertulis tentang tingkat layanan, misalnya waktu perbaikan maksimal empat jam, disebut ….
+* SLA
+- SOP
+- KAK
+- MoU
+- SPM
+> Service level agreement menetapkan ukuran layanan dan akibatnya bila tidak tercapai.
+
+## skb.prakom | Tata kelola TI
+Layanan komputasi awan yang menyediakan aplikasi siap pakai lewat peramban termasuk model ….
+- IaaS
+- VPN
+- PaaS
+* SaaS
+- LAN
+> IaaS menyediakan server dan jaringan, sedangkan PaaS menyediakan lingkungan untuk membangun aplikasi.

@@ -1,0 +1,271 @@
+# SiapCPNS — latihan SKB auditor (30 soal).
+
+## skb.auditor | Pengawasan intern
+Kegiatan pemberian keyakinan dan konsultasi yang independen dan objektif untuk memberi nilai tambah bagi organisasi disebut ….
+* audit intern
+- penyidikan
+- penagihan
+- akuntansi biaya
+- pemeriksaan pajak
+> Audit intern membantu organisasi mencapai tujuannya dengan menilai manajemen risiko, pengendalian, dan tata kelola.
+
+## skb.auditor | Pengawasan intern
+Menurut PP Nomor 60 Tahun 2008, SPIP terdiri atas lima unsur, yaitu lingkungan pengendalian, penilaian risiko, kegiatan pengendalian, informasi dan komunikasi, serta ….
+- pengadaan barang
+- pembinaan pajak
+- penyusunan anggaran
+- penjatuhan hukuman
+* pemantauan pengendalian intern
+> Kelima unsur dijalankan menyeluruh dan menyatu dengan kegiatan sehari-hari instansi.
+
+## skb.auditor | Pengawasan intern
+Yang termasuk aparat pengawasan intern pemerintah adalah ….
+- BPK dan DPR
+* BPKP dan inspektorat
+- Kejaksaan dan Kepolisian
+- Bank Indonesia dan OJK
+- Mahkamah Agung dan KY
+> APIP terdiri atas BPKP, inspektorat jenderal, inspektorat provinsi, dan inspektorat kabupaten/kota. BPK adalah pemeriksa ekstern.
+
+## skb.auditor | Pengawasan intern
+Pemisahan tugas antara pegawai yang memesan, menerima, dan membayar barang merupakan contoh ….
+- temuan audit
+* kegiatan pengendalian
+- konsultasi
+- informasi publik
+- penilaian risiko
+> Pemisahan fungsi mencegah satu orang menguasai seluruh proses sehingga peluang kecurangan berkurang.
+
+## skb.auditor | Pengawasan intern
+Pada model tiga lini, fungsi audit intern berada pada lini ….
+- keempat
+- kelima
+* ketiga
+- kedua
+- pertama
+> Lini pertama adalah pelaksana kegiatan, lini kedua mengelola risiko dan kepatuhan, dan lini ketiga memberi keyakinan independen.
+
+## skb.auditor | Kode etik dan standar
+Auditor menolak memeriksa unit yang dipimpin saudaranya. Prinsip yang dijaganya adalah ….
+* objektivitas
+- efisiensi
+- kreativitas
+- kecepatan
+- kerahasiaan
+> Hubungan keluarga dapat memengaruhi penilaian atau menimbulkan kesan berpihak.
+
+## skb.auditor | Kode etik dan standar
+Auditor menceritakan temuan yang belum selesai kepada temannya di luar kantor. Ia melanggar prinsip ….
+- akuntabilitas anggaran
+- kompetensi
+- keterbukaan informasi
+* kerahasiaan
+- ketepatan waktu
+> Informasi audit hanya disampaikan kepada pihak yang berwenang, kecuali ada kewajiban hukum untuk mengungkapkannya.
+
+## skb.auditor | Kode etik dan standar
+Sikap auditor yang selalu mempertanyakan dan menilai bukti secara kritis disebut ….
+- prasangka
+- kecurigaan pribadi
+- loyalitas
+- independensi struktural
+* skeptisisme profesional
+> Auditor tidak menganggap pihak yang diaudit pasti tidak jujur, tetapi juga tidak menerima penjelasan tanpa bukti.
+
+## skb.auditor | Jenis audit
+Audit yang menilai apakah kegiatan berjalan ekonomis, efisien, dan efektif disebut audit ….
+- keuangan
+- ketaatan
+- investigatif
+- pajak
+* kinerja
+> Ekonomis berkaitan dengan harga masukan, efisien dengan perbandingan masukan dan keluaran, dan efektif dengan pencapaian tujuan.
+
+## skb.auditor | Jenis audit
+Audit yang dilakukan untuk mengungkap dugaan kecurangan dan menghitung kerugian disebut audit ….
+- keuangan rutin
+- kepatuhan umum
+- operasional
+- sistem mutu
+* investigatif
+> Audit investigatif dimulai dari petunjuk yang memadai dan memerlukan pembuktian yang kuat.
+
+## skb.auditor | Jenis audit
+Opini terbaik yang diberikan BPK atas laporan keuangan adalah ….
+- tidak menyatakan pendapat
+- sangat memuaskan
+- tidak wajar
+- wajar dengan pengecualian
+* wajar tanpa pengecualian
+> Opini didasarkan pada kesesuaian dengan standar, kecukupan pengungkapan, kepatuhan, dan efektivitas pengendalian intern.
+
+## skb.auditor | Perencanaan audit
+Dokumen yang memuat langkah-langkah pemeriksaan yang akan dijalankan tim disebut ….
+- daftar hadir
+- surat tanda setoran
+* program kerja audit
+- berita acara serah terima
+- laporan hasil audit
+> Program kerja audit menjadi pedoman, alat pembagian tugas, dan dasar pengendalian waktu.
+
+## skb.auditor | Perencanaan audit
+Perencanaan audit berbasis risiko berarti ….
+- memeriksa unit yang paling mudah
+* mendahulukan objek dengan risiko paling tinggi terhadap tujuan organisasi
+- memilih objek yang paling dekat
+- memeriksa semua unit dengan waktu yang sama
+- mengaudit hanya bila ada permintaan
+> Sumber daya audit terbatas, jadi diarahkan ke tempat yang paling berdampak.
+
+## skb.auditor | Perencanaan audit
+Risiko yang melekat pada suatu kegiatan sebelum ada pengendalian disebut risiko ….
+- sampling
+- residual
+- deteksi
+- reputasi
+* bawaan
+> Setelah pengendalian diterapkan, risiko yang tersisa disebut risiko residual.
+
+## skb.auditor | Perencanaan audit
+Peringkat risiko umumnya ditentukan dari ….
+* kemungkinan terjadi dan besarnya dampak
+- jumlah rapat dan surat
+- nama unit dan pimpinannya
+- jumlah pegawai dan luas gedung
+- umur organisasi dan lokasi
+> Risiko dengan kemungkinan tinggi dan dampak besar ditangani lebih dulu.
+
+## skb.auditor | Bukti dan prosedur
+Bukti audit yang paling andal di antara berikut ini adalah ….
+- dugaan rekan auditor
+- penjelasan lisan pegawai
+- fotokopi dokumen buatan unit yang diaudit
+- catatan tanpa tanggal
+* konfirmasi tertulis langsung dari bank
+> Bukti dari pihak luar yang independen dan diterima langsung auditor lebih andal daripada bukti intern atau lisan.
+
+## skb.auditor | Bukti dan prosedur
+Auditor menghitung sendiri jumlah kas di brankas. Prosedur ini disebut ….
+- konfirmasi
+- wawancara
+* pemeriksaan fisik
+- prosedur analitis
+- penelusuran
+> Hasil hitung fisik dituangkan dalam berita acara dan dibandingkan dengan catatan.
+
+## skb.auditor | Bukti dan prosedur
+Auditor membandingkan belanja perjalanan tahun ini dengan tahun lalu untuk mencari kejanggalan. Prosedur ini disebut ….
+- observasi
+* prosedur analitis
+- vouching
+- inspeksi
+- konfirmasi
+> Hubungan antardata yang tidak wajar menjadi petunjuk untuk pemeriksaan lebih dalam.
+
+## skb.auditor | Bukti dan prosedur
+Menelusuri angka dalam laporan mundur ke dokumen sumbernya dilakukan untuk menguji ….
+- masa jabatan pejabat
+- mutu kertas dokumen
+- kelengkapan pencatatan
+* keberadaan atau keterjadian transaksi
+- jumlah pegawai
+> Vouching menguji apakah yang dicatat benar terjadi. Penelusuran maju dari dokumen ke laporan menguji kelengkapan.
+
+## skb.auditor | Bukti dan prosedur
+Catatan yang memuat prosedur, bukti, dan simpulan yang diperoleh auditor disebut ….
+- nota kredit
+- neraca saldo
+* kertas kerja audit
+- buku besar
+- surat tugas
+> Kertas kerja mendukung laporan, memudahkan reviu, dan menjadi acuan audit berikutnya.
+
+## skb.auditor | Temuan dan laporan
+Unsur temuan audit yang menjelaskan ukuran atau aturan yang seharusnya dipenuhi disebut ….
+* kriteria
+- rekomendasi
+- sebab
+- kondisi
+- akibat
+> Kondisi adalah keadaan sebenarnya. Selisih antara kondisi dan kriteria melahirkan temuan.
+
+## skb.auditor | Temuan dan laporan
+“Kelebihan pembayaran Rp45 juta karena volume pekerjaan tidak diperiksa.” Bagian “karena volume pekerjaan tidak diperiksa” merupakan unsur ….
+- kondisi
+- tanggapan
+- akibat
+* sebab
+- kriteria
+> Kelebihan pembayaran adalah akibat, sedangkan tidak diperiksanya volume pekerjaan adalah sebab.
+
+## skb.auditor | Temuan dan laporan
+Rekomendasi audit yang baik diarahkan terutama untuk ….
+* menghilangkan penyebab masalah
+- memuji pimpinan unit
+- mengulang temuan tahun lalu
+- menghukum pelaksana
+- menambah halaman laporan
+> Bila penyebabnya diperbaiki, masalah yang sama tidak berulang.
+
+## skb.auditor | Temuan dan laporan
+Sebelum laporan diterbitkan, auditor membahas temuan dengan pihak yang diaudit. Tujuan utamanya adalah ….
+* memastikan ketepatan fakta dan memperoleh tanggapan
+- menunda laporan tanpa batas
+- mengganti anggota tim
+- meminta izin menghapus temuan
+- menentukan besarnya hadiah
+> Tanggapan pihak yang diaudit dimuat dalam laporan sehingga isinya berimbang.
+
+## skb.auditor | Kecurangan
+Segitiga kecurangan (fraud triangle) terdiri atas tekanan, kesempatan, dan ….
+- kekayaan
+- keberuntungan
+- kemampuan bahasa
+- kerja sama
+* pembenaran
+> Pelaku membenarkan tindakannya, misalnya “hanya meminjam”. Organisasi paling mudah mengurangi unsur kesempatan.
+
+## skb.auditor | Kecurangan
+Tanda awal (red flag) kecurangan dalam pengadaan adalah ….
+- kontrak yang ditandatangani lengkap
+- jumlah peserta tender yang banyak
+- barang diterima tepat waktu
+* pemenang yang selalu sama dengan harga mendekati perkiraan rahasia
+- pengumuman yang terbuka
+> Red flag belum membuktikan kecurangan, tetapi menjadi alasan pemeriksaan lebih dalam.
+
+## skb.auditor | Kecurangan
+Saluran pengaduan yang menjaga kerahasiaan pelapor efektif mengungkap kecurangan karena ….
+- laporan tidak perlu diperiksa
+- pelapor selalu mendapat hadiah
+- auditor tidak perlu bekerja lagi
+- pelaku akan mengaku sendiri
+* banyak kecurangan pertama kali diketahui dari laporan orang dalam
+> Orang yang bekerja di dekat pelaku sering melihat kejanggalan lebih dulu. Perlindungan membuat mereka berani melapor.
+
+## skb.auditor | Akuntansi pemerintahan
+Basis akuntansi yang mencatat pendapatan dan beban saat terjadinya, bukan saat kas diterima atau dibayar, adalah basis ….
+- anggaran
+* akrual
+- tunggal
+- campuran manual
+- kas
+> Standar Akuntansi Pemerintahan berbasis akrual diatur dalam PP Nomor 71 Tahun 2010.
+
+## skb.auditor | Akuntansi pemerintahan
+Persamaan dasar akuntansi yang benar adalah ….
+* aset = kewajiban + ekuitas
+- ekuitas = aset + kewajiban
+- kewajiban = aset + ekuitas
+- aset = pendapatan − beban
+- aset = kewajiban − ekuitas
+> Setiap transaksi menjaga keseimbangan persamaan ini.
+
+## skb.auditor | Akuntansi pemerintahan
+Laporan yang membandingkan anggaran dengan realisasi pendapatan dan belanja disebut ….
+* laporan realisasi anggaran
+- laporan operasional
+- laporan arus kas
+- catatan atas laporan keuangan
+- neraca
+> LRA menunjukkan penyerapan anggaran dan ketaatan pada batas belanja yang disetujui.

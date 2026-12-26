@@ -1,0 +1,407 @@
+# SiapCPNS — Paket 12, TKP (45 soal). Format: lihat soal/README.md
+@paket 12
+
+## tkp.pelayanan
+Pengunjung merekam Anda diam-diam sambil bertanya dengan nada memancing. Anda ….
+- Menolak menjawab pertanyaannya [2]
+- Menanyakan keperluannya dan menawarkan bertemu petugas informasi [4]
+- Balas merekamnya [1]
+- Memintanya berhenti merekam [3]
+- Tetap menjawab dengan sopan dan sesuai aturan, seolah-olah tidak ada kamera [5]
+> Pelayanan yang benar tidak berubah karena ada kamera. Ketenangan menutup celah kesalahpahaman.
+
+## tkp.pelayanan
+Pemohon tidak bisa menunjukkan KTP asli karena sedang diperbarui, tetapi membawa surat keterangan resminya. Anda ….
+- Menolaknya karena tidak membawa KTP [1]
+- Memeriksa keabsahan surat itu dan memprosesnya sesuai ketentuan [5]
+- Memintanya kembali setelah KTP selesai [2]
+- Menghubungi unit kependudukan untuk memastikan data [4]
+- Menerima berkasnya sambil menunggu KTP selesai [3]
+> Surat keterangan resmi berlaku sebagai pengganti. Petugas yang memahami aturan tidak menambah beban warga.
+
+## tkp.pelayanan
+Anda melihat anak kecil menangis sendirian di ruang tunggu. Anda ….
+- Menghampirinya, menenangkannya, dan mengumumkan ciri-cirinya sambil tetap menemaninya [5]
+- Menunggu orang tuanya datang [3]
+- Melanjutkan pekerjaan karena bukan bagian Anda [1]
+- Memberitahukannya kepada petugas keamanan [4]
+- Bertanya kepada pengunjung di dekatnya [2]
+> Keselamatan anak didahulukan. Menemaninya sampai orang tuanya datang mencegah hal yang tidak diinginkan.
+
+## tkp.pelayanan
+Kantor Anda mendapat nilai bagus, tetapi seorang warga menulis cerita panjang tentang pengalamannya yang buruk. Anda ….
+- Menilai ceritanya sebagai pengecualian [2]
+- Membalas ceritanya dengan ucapan maaf [4]
+- Menghubunginya untuk meminta maaf, mempelajari kejadiannya, dan memperbaiki titik yang bermasalah [5]
+- Menyimpan ceritanya sebagai bahan rapat [3]
+- Membalas bahwa sebagian besar warga puas [1]
+> Satu pengalaman buruk sering menunjukkan celah yang tidak terlihat dalam angka rata-rata.
+
+## tkp.pelayanan
+Warga ingin mengurus tiga layanan di tiga loket yang antreannya terpisah. Anda petugas loket pertama. Anda ….
+- Membantunya menyusun urutan yang paling cepat dan menghubungi loket lain agar berkasnya disiapkan [5]
+- Memintanya mengambil tiga nomor antrean sekaligus [3]
+- Melayani bagian Anda saja [2]
+- Menyarankannya datang tiga hari berturut-turut [1]
+- Menjelaskan letak dan urutan loket [4]
+> Dari sudut pandang warga, kantor adalah satu. Koordinasi antarloket menghemat waktunya.
+
+## tkp.pelayanan
+Pemohon menyerahkan berkas yang ternyata memuat surat pribadi yang tidak diperlukan. Anda ….
+- Mengembalikannya bersama tanda terima [4]
+- Mengembalikan surat itu segera tanpa membacanya dan menjelaskan berkas yang diperlukan [5]
+- Menyimpannya bersama berkas lain [3]
+- Menceritakan isinya kepada rekan [1]
+- Membacanya untuk memastikan tidak penting [2]
+> Privasi pemohon dihormati bahkan untuk dokumen yang tidak sengaja terbawa.
+
+## tkp.pelayanan
+Setiap akhir bulan, warga mengantre sejak pukul lima pagi walaupun layanan dibuka pukul delapan. Anda ….
+- Mengusulkan antrean daring dan pembagian jadwal per wilayah supaya warga tidak perlu datang subuh [5]
+- Membagikan nomor antrean sejak pukul lima [3]
+- Membiarkannya karena itu pilihan warga [1]
+- Membuka pintu dan ruang tunggu lebih awal [4]
+- Memasang spanduk jam layanan [2]
+> Antrean subuh menunjukkan ketidakpastian. Jadwal yang jelas menghilangkan alasannya.
+
+## tkp.pelayanan
+Seorang pemohon berbicara dengan dialek yang membuat rekan Anda salah menulis datanya. Rekan Anda sudah menyerahkan dokumen itu. Anda ….
+- Menganggap pemohon yang salah berbicara [1]
+- Menunggu pemohon datang lagi [3]
+- Menegur rekan Anda di depan pengunjung [2]
+- Memberi tahu rekan Anda, memperbaiki datanya, dan menghubungi pemohon untuk mengganti dokumennya [5]
+- Memperbaiki data di sistem [4]
+> Kesalahan segera diperbaiki sampai dokumen di tangan pemohon benar.
+
+## tkp.jejaring
+Sebuah instansi mengirim permintaan yang tidak jelas tujuannya. Anda ….
+- Meminta surat permintaan yang lebih rinci [4]
+- Mengembalikan surat itu tanpa catatan [1]
+- Mengirim semua data yang mungkin berhubungan [3]
+- Menghubunginya untuk memahami kebutuhannya, lalu menyiapkan data yang paling sesuai [5]
+- Mengabaikannya sampai ditanyakan lagi [2]
+> Pembicaraan singkat menghemat waktu kedua pihak dan memastikan data yang dikirim berguna.
+
+## tkp.jejaring
+Kerja sama dengan sekolah berjalan baik, tetapi kepala sekolahnya selalu meminta tambahan dana di luar kesepakatan. Anda ….
+- Memberi sebagian dari anggaran lain [3]
+- Mengurangi komunikasi dengannya [2]
+- Merujuk pada isi kesepakatan dan membantu mencari sumber lain yang sah untuk kebutuhan itu [5]
+- Memenuhi permintaannya supaya kerja sama lancar [1]
+- Menjelaskan bahwa dana sudah sesuai kesepakatan [4]
+> Ketegasan pada kesepakatan bisa disertai bantuan mencari jalan yang benar.
+
+## tkp.jejaring
+Dalam forum warga, dua tokoh saling menyela dan forum menjadi tegang. Anda moderator. Anda ….
+- Mengingatkan aturan berbicara [4]
+- Mengistirahatkan forum sebentar [3]
+- Meminta salah satunya meninggalkan forum [1]
+- Mengganti pembahasan [2]
+- Memberi waktu bicara yang sama kepada keduanya dan merangkum titik temunya [5]
+> Waktu yang adil dan rangkuman yang netral mengembalikan forum ke pokok pembahasan.
+
+## tkp.jejaring
+Anda memiliki hubungan baik dengan pemimpin komunitas, sedangkan rekan yang menggantikan Anda belum. Anda akan pindah tugas bulan depan. Anda ….
+- Membiarkan rekan itu membangun hubungan sendiri [2]
+- Memperkenalkan rekan itu dalam beberapa pertemuan dan menyerahkan catatan kebiasaan kerja komunitas [5]
+- Memberikan nomor kontak dan riwayat kerja sama [4]
+- Tetap menjadi penghubung setelah pindah [1]
+- Mengirim pesan perpisahan kepada komunitas [3]
+> Hubungan yang dibangun untuk kantor perlu diwariskan, bukan dibawa pergi.
+
+## tkp.jejaring
+Mitra dari daerah lain mengusulkan metode yang berbeda dari kebiasaan tim Anda. Anda ragu. Anda ….
+- Mengikuti metode mitra supaya tidak berselisih [3]
+- Mengusulkan percobaan kecil untuk membandingkan kedua metode dengan ukuran yang disepakati [5]
+- Menyatakan bahwa metode mereka tidak cocok [1]
+- Meminta contoh hasil penerapannya [4]
+- Mempertahankan metode tim Anda [2]
+> Ukuran yang disepakati membuat keputusan didasarkan pada hasil, bukan pada kebiasaan.
+
+## tkp.jejaring
+Undangan rapat Anda jarang dihadiri kepala dinas lain karena jadwalnya padat. Keputusan mereka dibutuhkan. Anda ….
+- Mendatangi mereka secara bergantian dengan bahan singkat, lalu merangkum hasilnya dalam satu keputusan bersama [5]
+- Mengirim undangan yang sama berulang kali [2]
+- Mengubah rapat menjadi pertemuan daring singkat [4]
+- Mengambil keputusan tanpa mereka [1]
+- Meminta mereka mengirim wakil [3]
+> Tujuannya keputusan bersama, bukan rapatnya. Cara yang menyesuaikan keadaan mitra lebih cepat berhasil.
+
+## tkp.jejaring
+Kantor Anda berjanji mengirim narasumber ke desa, tetapi narasumber itu mendadak sakit. Acara tinggal tiga jam lagi. Anda ….
+- Meminta panitia mengubah susunan acara [4]
+- Segera memberi tahu panitia desa dan menyiapkan pengganti yang menguasai topik, termasuk diri Anda bila mampu [5]
+- Tidak memberi kabar sampai acara dimulai [1]
+- Mengirim rekaman ceramah narasumber [3]
+- Meminta acara diundur [2]
+> Janji kepada mitra dijaga dengan kabar cepat dan jalan keluar yang nyata.
+
+## tkp.sosbud
+Anda diminta memimpin tim yang terdiri atas pegawai lama dari dua kantor yang baru digabung. Keduanya memakai istilah dan kebiasaan yang berbeda. Anda ….
+- Memakai kebiasaan kantor yang pegawainya lebih banyak [3]
+- Mengajak mereka menyusun kebiasaan baru bersama dengan mengambil yang terbaik dari keduanya [5]
+- Membuat daftar istilah yang dipakai kedua kantor [4]
+- Memakai kebiasaan kantor asal Anda [1]
+- Membiarkan masing-masing memakai kebiasaannya [2]
+> Kebiasaan baru yang disusun bersama membuat kedua kelompok merasa memiliki tim yang sama.
+
+## tkp.sosbud
+Saat bertugas di pedalaman, Anda disuguhi minuman tradisional yang belum pernah Anda coba. Tuan rumah menunggu reaksi Anda. Anda ….
+- Berterima kasih dan mencicipinya sedikit [4]
+- Menolaknya dengan alasan kenyang [2]
+- Menunjukkan wajah tidak suka [1]
+- Menerimanya lalu memberikannya kepada rekan [3]
+- Menerimanya dengan hormat, menanyakan bahannya, dan mencicipi bila tidak ada pantangan [5]
+> Menerima dengan hormat dan bertanya tentang bahannya menghargai tuan rumah sekaligus menjaga kesehatan dan keyakinan.
+
+## tkp.sosbud
+Anak-anak muda di kantor membuat singkatan dan candaan yang tidak dipahami rekan yang lebih tua sehingga mereka merasa disindir. Anda ….
+- Meminta yang muda membuat grup terpisah [3]
+- Menganggapnya bukan masalah [2]
+- Menjelaskan arti candaan itu kepada rekan yang lebih tua [4]
+- Ikut membuat candaan baru [1]
+- Mengajak kedua kelompok saling menjelaskan dan memakai bahasa yang dipahami semua orang dalam grup kerja [5]
+> Bahasa yang dipahami bersama mencegah salah paham antargenerasi.
+
+## tkp.sosbud
+Program pelatihan memasak hanya diikuti perempuan karena lelaki setempat menganggapnya bukan pekerjaan laki-laki. Anda ingin membukanya untuk semua. Anda ….
+- Mengumumkan bahwa laki-laki boleh ikut [3]
+- Mengubah nama pelatihan menjadi usaha kuliner [4]
+- Menetapkan jumlah peserta laki-laki yang wajib ikut [2]
+- Mempertahankannya khusus perempuan [1]
+- Mengundang juru masak laki-laki setempat yang sukses sebagai pelatih dan membuka pendaftaran untuk semua [5]
+> Contoh nyata dari orang setempat mengubah pandangan tanpa memaksa.
+
+## tkp.sosbud
+Pada masa berkabung, warga adat meminta tidak ada kegiatan keramaian selama tiga hari. Festival kantor Anda jatuh pada hari kedua. Anda ….
+- Mengubah festival menjadi kegiatan tanpa musik [4]
+- Melanjutkan festival dengan suara dikecilkan [2]
+- Menunda festival, menyampaikan belasungkawa, dan mengabarkan jadwal baru kepada semua pihak [5]
+- Melanjutkannya karena undangan sudah disebar [1]
+- Memindahkan festival ke luar kampung [3]
+> Festival bisa dijadwalkan ulang, sedangkan hubungan dengan masyarakat yang sedang berduka tidak tergantikan.
+
+## tkp.sosbud
+Seorang pegawai laki-laki mengambil cuti untuk menemani istrinya melahirkan. Beberapa rekan mengejeknya. Anda ….
+- Mengatakan bahwa itu tugas perempuan [1]
+- Meminta rekan berhenti mengejek [4]
+- Mendiamkan ejekan itu [2]
+- Mengucapkan selamat, menegaskan bahwa itu haknya, dan membantu menutup pekerjaannya [5]
+- Menyarankannya mengambil cuti lebih singkat [3]
+> Tanggung jawab keluarga dimiliki bersama. Dukungan rekan membuatnya bisa kembali bekerja dengan tenang.
+
+## tkp.sosbud
+Anda mengikuti pertemuan warga yang memakai bahasa isyarat karena sebagian besar tunarungu. Anda tidak memahaminya. Anda ….
+- Meminta mereka berbicara biasa [1]
+- Menulis pesan di ponsel untuk berkomunikasi [4]
+- Meninggalkan pertemuan lebih awal [2]
+- Meminta bantuan juru bahasa isyarat dan mempelajari salam serta ungkapan dasarnya [5]
+- Meminta warga menuliskan pembicaraannya [3]
+> Usaha mempelajari cara komunikasi mereka menunjukkan penghargaan.
+
+## tkp.tik
+Unit Anda memakai kata sandi yang sama untuk satu akun bersama sejak tiga tahun lalu, termasuk saat ada pegawai yang pindah. Anda ….
+- Mengganti kata sandi akun bersama [4]
+- Mencatat siapa saja yang mengetahui kata sandinya [3]
+- Mengusulkan akun perorangan dengan hak akses sesuai tugas dan segera mengganti kata sandi lama [5]
+- Membiarkannya karena belum pernah ada masalah [1]
+- Meminta pegawai yang pindah melupakannya [2]
+> Akun perorangan membuat setiap tindakan bisa ditelusuri dan akses bisa dicabut saat orangnya pindah.
+
+## tkp.tik
+Anda diminta memindahkan 10.000 arsip kertas ke bentuk digital dalam tiga bulan. Anda ….
+- Memilah arsip yang masih diperlukan, menyusun aturan nama berkas, dan membagi target mingguan [5]
+- Meminta tambahan alat pemindai [3]
+- Memindai semuanya mulai dari yang terbaru [4]
+- Menunda karena jumlahnya tidak masuk akal [1]
+- Memindai sebanyak yang sempat [2]
+> Pemilahan dan aturan nama membuat arsip digital mudah dicari, bukan sekadar berpindah bentuk.
+
+## tkp.tik
+Seorang warga mengirim keluhan disertai foto KTP di kolom komentar yang bisa dibaca umum. Anda pengelola akun. Anda ….
+- Membalas keluhannya di kolom yang sama [2]
+- Menghapus komentarnya [4]
+- Membalas agar ia menghapus fotonya [3]
+- Menyembunyikan komentar itu, menghubunginya lewat pesan pribadi, dan mengingatkan bahaya membagikan KTP [5]
+- Membiarkannya karena ia sendiri yang mengunggah [1]
+> Data warga dilindungi lebih dulu, lalu keluhannya tetap ditangani.
+
+## tkp.tik
+Aplikasi antrean hanya tersedia di satu jenis ponsel. Pengembangnya mengatakan pengguna ponsel lain hanya sedikit. Anda ….
+- Menyediakan nomor antrean manual bagi mereka [3]
+- Meminta versi situs web yang bisa dibuka semua ponsel [5]
+- Menyarankan mereka meminjam ponsel [2]
+- Meminta data jumlah pengguna ponsel lain [4]
+- Menerima alasan pengembang [1]
+> Layanan publik harus dapat dipakai semua warga. Versi web adalah jalan yang paling luas jangkauannya.
+
+## tkp.tik
+Atasan ingin Anda memakai data dari media sosial warga untuk menilai siapa yang layak menerima layanan. Anda ….
+- Meminta pendapat bagian hukum [4]
+- Memakai data yang terbuka untuk umum saja [3]
+- Menjelaskan risiko pelanggaran privasi dan mengusulkan data resmi sebagai dasar penilaian [5]
+- Mengumpulkannya diam-diam [2]
+- Melaksanakannya karena perintah atasan [1]
+> Layanan dinilai berdasarkan syarat resmi. Memantau media sosial warga melanggar kepercayaan dan privasi.
+
+## tkp.tik
+Sistem baru memungkinkan rekan melihat riwayat perubahan dokumen Anda. Beberapa pegawai merasa diawasi. Anda ….
+- Menunjukkan cara memakainya kepada mereka [4]
+- Menjelaskan manfaatnya untuk melacak kesalahan dan mengusulkan aturan penggunaannya [5]
+- Menyampaikan keluhan mereka kepada pengelola [3]
+- Kembali memakai dokumen cetak [1]
+- Mematikan fitur itu [2]
+> Riwayat perubahan melindungi semua orang bila aturannya jelas dan tidak dipakai mencari-cari kesalahan.
+
+## tkp.tik
+Pelatihan daring wajib selesai minggu ini, tetapi rekan menawarkan memutar videonya otomatis tanpa ditonton. Anda ….
+- Menontonnya pada akhir pekan [4]
+- Memutar video sambil bekerja tanpa memperhatikan [2]
+- Menonton bagian yang penting saja [3]
+- Menerima tawaran itu [1]
+- Menolaknya dan menonton sedikit demi sedikit sambil mencatat hal yang berguna [5]
+> Pelatihan berguna bila dipelajari. Kecurangan kecil merugikan diri sendiri dan instansi.
+
+## tkp.profesionalisme
+Anda diminta menilai lamaran pegawai baru, dan salah satunya tetangga Anda. Anda ….
+- Meminta rekan memeriksa penilaian Anda [3]
+- Memberinya nilai sedikit lebih tinggi [2]
+- Memberi tahu panitia tentang hubungan itu dan tidak ikut menilai lamarannya [5]
+- Memberitahunya pertanyaan wawancara [1]
+- Menilainya dengan ukuran yang sama [4]
+> Mengungkapkan hubungan pribadi menjaga kepercayaan terhadap hasil seleksi.
+
+## tkp.profesionalisme
+Dalam tugas lapangan, Anda melihat rekan tidak memakai alat keselamatan karena panas. Anda ….
+- Melaporkannya setelah pekerjaan selesai [3]
+- Mengingatkannya tentang risikonya [4]
+- Ikut melepas alat keselamatan [2]
+- Menghentikan pekerjaan sebentar dan memintanya memakai alat itu sebelum melanjutkan [5]
+- Membiarkannya karena ia sudah dewasa [1]
+> Keselamatan tidak bisa ditawar. Menghentikan pekerjaan sebentar lebih baik daripada kecelakaan.
+
+## tkp.profesionalisme
+Anda ditunjuk menggantikan pimpinan selama seminggu, dan ada keputusan besar yang bisa ditunda. Anda ….
+- Mengambil keputusan sendiri untuk menunjukkan kemampuan [2]
+- Menyiapkan bahan keputusan yang lengkap dan menunggu pimpinan, sambil mengurus hal yang mendesak [5]
+- Menghubungi pimpinan untuk meminta arahan [4]
+- Mengambil keputusan setelah berunding dengan rekan [3]
+- Membiarkan semua pekerjaan sampai pimpinan kembali [1]
+> Pengganti sementara memahami batas kewenangannya dan membuat pimpinan mudah memutuskan saat kembali.
+
+## tkp.profesionalisme
+Anda menerima keluhan bahwa surat buatan Anda sering salah ketik. Anda ….
+- Membaca ulang setiap surat sebelum dikirim [4]
+- Menyerahkan tugas menulis surat kepada orang lain [1]
+- Meminta maaf atas kesalahan itu [3]
+- Mengatakan bahwa isinya tetap bisa dipahami [2]
+- Membuat daftar periksa, membaca ulang dengan suara pelan, dan meminta rekan memeriksa surat penting [5]
+> Kesalahan yang berulang diatasi dengan cara kerja baru, bukan sekadar permintaan maaf.
+
+## tkp.profesionalisme
+Unit lain mendapat pujian atas hasil yang sebagian dikerjakan tim Anda. Anggota tim Anda kecewa. Anda ….
+- Menghargai tim Anda secara terbuka dan menyampaikan sumbangan mereka kepada pimpinan dengan data [5]
+- Menjelaskan kepada tim bahwa yang penting hasilnya [4]
+- Membatasi bantuan kepada unit itu [2]
+- Meminta unit lain menyebut nama tim Anda [3]
+- Memprotesnya dalam rapat besar [1]
+> Tim perlu dihargai, dan pimpinan perlu informasi yang benar. Keduanya bisa dilakukan tanpa merusak hubungan.
+
+## tkp.profesionalisme
+Pada hari pertama puasa, layanan tetap harus berjalan, dan Anda merasa kurang bertenaga. Anda ….
+- Mengatur pekerjaan berat pada pagi hari dan menjaga keramahan sampai jam layanan selesai [5]
+- Meminta warga memaklumi pelayanan yang lambat [1]
+- Bekerja seperti biasa sebisanya [4]
+- Meminta rekan yang tidak berpuasa menggantikan [3]
+- Mengurangi jumlah warga yang dilayani [2]
+> Pengaturan pekerjaan yang baik membuat ibadah dan pelayanan berjalan bersama.
+
+## tkp.profesionalisme
+Anda menemukan bahwa pekerjaan yang diberikan atasan ternyata sudah pernah dikerjakan unit lain tahun lalu. Anda ….
+- Memakai hasil lama sebagai bahan [4]
+- Diam saja dan menunggu ditanya [1]
+- Memberi tahu atasan, mempelajari hasil lama, dan mengusulkan bagian yang perlu diperbarui [5]
+- Mengerjakannya dari awal [3]
+- Mengganti nama pada hasil lama dan menyerahkannya [2]
+> Hasil lama menghemat waktu bila dipakai dengan jujur dan diperbarui sesuai kebutuhan.
+
+## tkp.profesionalisme
+Rekan yang sakit meminta Anda menggantikannya bertugas hari Minggu. Anda juga kelelahan. Anda ….
+- Menolaknya karena bukan jadwal Anda [1]
+- Meminta atasan mencari pengganti [3]
+- Mengatakan akan mempertimbangkan lalu tidak memberi kabar [2]
+- Menyanggupinya bila mampu atau membantu mencari pengganti lain, dan memberi tahu atasan [5]
+- Menyanggupinya walaupun lelah [4]
+> Layanan tetap terjaga bila ada pengganti yang jelas. Kejujuran tentang keadaan diri juga penting.
+
+## tkp.antiradikalisme
+Seorang rekan menunjukkan aplikasi berisi ceramah yang selalu menutup dengan ajakan membenci pemerintah. Ia menganggapnya biasa. Anda ….
+- Menunjukkan pola ajakannya, menyarankan sumber yang moderat, dan melaporkan aplikasinya [5]
+- Mengatakan bahwa itu urusan pribadinya [2]
+- Mendengarkan beberapa ceramahnya untuk menilai [3]
+- Memasangnya di ponsel Anda [1]
+- Menyarankannya menghapus aplikasi itu [4]
+> Ajakan yang diulang perlahan dianggap wajar. Menunjukkan polanya membantu rekan berpikir kritis.
+
+## tkp.antiradikalisme
+Anda ketua panitia wisuda. Seorang wisudawan berencana membentangkan bendera kelompok terlarang di panggung. Anda mendengarnya sehari sebelumnya. Anda ….
+- Merahasiakannya supaya tidak menjadi berita [1]
+- Melaporkannya kepada pihak kampus [4]
+- Menunggu untuk melihat apakah ia sungguh-sungguh [2]
+- Berbicara dengannya dan pihak kampus, menjelaskan akibat hukumnya, serta menyiapkan petugas [5]
+- Melarangnya ikut wisuda [3]
+> Pencegahan dengan pembicaraan memberi kesempatan berubah, sementara acara tetap aman.
+
+## tkp.antiradikalisme
+Warga dari agama minoritas meminta izin memakai balai desa untuk ibadah karena rumah ibadahnya rusak akibat banjir. Sebagian warga keberatan. Anda kepala desa. Anda ….
+- Meminta mereka beribadah di rumah masing-masing [2]
+- Mencarikan tempat di desa lain [3]
+- Mengajak warga bermusyawarah tentang pemakaian balai desa [4]
+- Menolaknya untuk menghindari keributan [1]
+- Mengizinkannya sementara dengan jadwal yang jelas dan menjelaskan alasannya kepada warga [5]
+> Balai desa milik semua warga. Bantuan pada masa sulit justru mempererat persaudaraan.
+
+## tkp.antiradikalisme
+Anda diminta membuat materi video pendek melawan hoaks bernada kebencian. Anda ….
+- Menampilkan contoh hoaks tanpa penjelasan [3]
+- Menyalin video dari kanal lain [1]
+- Mengejek penyebar hoaks [2]
+- Mewawancarai warga dari berbagai agama yang bekerja sama dan mengajak penonton memeriksa sumber berita [5]
+- Menyajikan data tentang bahaya hoaks [4]
+> Cerita nyata yang hangat lebih mudah diterima daripada peringatan yang menakut-nakuti.
+
+## tkp.antiradikalisme
+Pengurus masjid kampus meminta saran karena kelompok kecil ingin menguasai kegiatan dan melarang mahasiswa lain ikut. Anda ….
+- Mengatakan bahwa itu urusan internal mereka [1]
+- Menyarankan mereka melapor kepada pihak kampus [4]
+- Menyarankan aturan kepengurusan yang terbuka dan pendampingan dari dosen agama serta kampus [5]
+- Menyarankan pengurus mengalah [3]
+- Menyarankan kegiatan dihentikan dulu [2]
+> Kepengurusan yang terbuka dan pendampingan mencegah kelompok tertutup menguasai ruang bersama.
+
+## tkp.antiradikalisme
+Seorang teman menuduh Anda kurang beriman karena Anda menghormati hari raya agama lain. Anda ….
+- Tidak menanggapi tuduhan itu [3]
+- Berhenti memberi ucapan selamat [2]
+- Membalas dengan tuduhan serupa [1]
+- Mengatakan bahwa Anda berbeda pendapat dengannya [4]
+- Menjelaskan dengan tenang bahwa menghormati tidak berarti mengikuti keyakinannya [5]
+> Ketenangan dan penjelasan menjaga pertemanan sekaligus menunjukkan makna toleransi.
+
+## tkp.antiradikalisme
+Di daerah tugas Anda, sekelompok orang berpatroli dan memeriksa pakaian warga tanpa kewenangan. Anda ….
+- Mendukung kegiatan mereka [1]
+- Mengingatkan mereka bahwa penegakan aturan adalah tugas aparat [4]
+- Menghindari jalan yang mereka lewati [2]
+- Meminta warga menyesuaikan pakaiannya [3]
+- Mencatat kejadiannya, melaporkan kepada aparat dan pemerintah daerah, serta menenangkan warga [5]
+> Pemaksaan oleh kelompok yang tidak berwenang melanggar hukum. Penanganannya diserahkan kepada aparat.
+
+## tkp.antiradikalisme
+Lembaga tempat Anda belajar bahasa asing membagikan bacaan yang memuji kekerasan atas nama perjuangan. Anda ….
+- Berhenti belajar di lembaga itu [4]
+- Membagikan bacaan itu kepada teman [1]
+- Menanyakan maksudnya kepada pengelola, berhenti bila tidak diperbaiki, dan melaporkannya [5]
+- Mengikuti pelajaran bahasanya saja [3]
+- Menyimpan bacaan itu sebagai bahan latihan [2]
+> Bahan ajar bisa menjadi pintu masuk paham kekerasan. Klarifikasi dan laporan melindungi peserta lain.

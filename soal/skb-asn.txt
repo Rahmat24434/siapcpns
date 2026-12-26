@@ -1,0 +1,307 @@
+# SiapCPNS — latihan SKB asn (34 soal).
+
+## skb.asn | Aparatur sipil negara
+Menurut Undang-Undang Nomor 20 Tahun 2023, pegawai ASN terdiri atas ….
+- PNS dan pegawai BUMN
+* PNS dan PPPK
+- PNS dan pegawai kontrak daerah
+- PNS, PPPK, dan tenaga honorer
+- PNS, TNI, dan Polri
+> Pasal 5 UU ASN menyebut dua jenis pegawai ASN: pegawai negeri sipil dan pegawai pemerintah dengan perjanjian kerja.
+
+## skb.asn | Aparatur sipil negara
+Fungsi pegawai ASN adalah sebagai pelaksana kebijakan publik, pelayan publik, serta ….
+- penegak hukum pidana
+* perekat dan pemersatu bangsa
+- pembuat undang-undang
+- pengawas partai politik
+- pengelola usaha negara
+> Ketiga fungsi itu tercantum dalam Pasal 10 UU Nomor 20 Tahun 2023.
+
+## skb.asn | Aparatur sipil negara
+Jabatan ASN menurut UU Nomor 20 Tahun 2023 terbagi menjadi ….
+* jabatan manajerial dan jabatan nonmanajerial
+- jabatan struktural dan jabatan politik
+- jabatan karier dan jabatan kontrak
+- jabatan tetap dan jabatan sementara
+- jabatan pusat dan jabatan daerah
+> Jabatan manajerial meliputi pimpinan tinggi, administrator, dan pengawas. Jabatan nonmanajerial meliputi fungsional dan pelaksana.
+
+## skb.asn | Aparatur sipil negara
+Jabatan fungsional termasuk ke dalam kelompok jabatan ….
+- pimpinan tinggi pratama
+- pengawas
+- manajerial
+- politis
+* nonmanajerial
+> Jabatan fungsional berisi tugas pelayanan berdasarkan keahlian atau keterampilan tertentu dan termasuk jabatan nonmanajerial bersama jabatan pelaksana.
+
+## skb.asn | Aparatur sipil negara
+Kebijakan dan manajemen ASN yang didasarkan pada kualifikasi, kompetensi, potensi, dan kinerja tanpa membedakan latar belakang disebut sistem ….
+- kuota
+* merit
+- zonasi
+- senioritas
+- patronase
+> Sistem merit membuat pengangkatan, promosi, dan penghargaan didasarkan pada kemampuan dan hasil kerja.
+
+## skb.asn | Aparatur sipil negara
+Seorang PNS ikut berkampanye untuk calon kepala daerah dengan memakai seragam dinas. Asas yang dilanggarnya adalah ….
+- keterbukaan
+- efisiensi
+- delegasi
+- proporsionalitas
+* netralitas
+> ASN tidak boleh berpihak pada pengaruh dan kepentingan politik mana pun.
+
+## skb.asn | Disiplin dan kinerja
+Menurut PP Nomor 94 Tahun 2021, teguran lisan, teguran tertulis, dan pernyataan tidak puas secara tertulis termasuk hukuman disiplin tingkat ….
+- sedang
+* ringan
+- khusus
+- administratif
+- berat
+> Hukuman sedang berupa pemotongan tunjangan kinerja, sedangkan hukuman berat antara lain penurunan jabatan, pembebasan dari jabatan, dan pemberhentian.
+
+## skb.asn | Disiplin dan kinerja
+PNS yang tidak masuk kerja tanpa alasan sah secara terus-menerus selama 10 hari kerja dapat dijatuhi hukuman berupa ….
+- pernyataan tidak puas secara tertulis
+- pemotongan tunjangan kinerja selama enam bulan
+* pemberhentian dengan hormat tidak atas permintaan sendiri
+- teguran tertulis
+- penundaan kenaikan gaji berkala
+> Ketentuan itu diatur dalam PP Nomor 94 Tahun 2021 tentang Disiplin PNS. Ukuran lainnya adalah 28 hari kerja atau lebih secara kumulatif dalam satu tahun.
+
+## skb.asn | Disiplin dan kinerja
+Dokumen yang memuat ekspektasi kinerja seorang pegawai yang akan dicapai setiap tahun disebut ….
+- rencana umum pengadaan
+* sasaran kinerja pegawai
+- laporan harta kekayaan
+- daftar urut kepangkatan
+- perjanjian kerja sama
+> SKP menjadi dasar pengelolaan kinerja: perencanaan, pelaksanaan dan pembinaan, penilaian, serta tindak lanjut.
+
+## skb.asn | Disiplin dan kinerja
+Rumusan sasaran kerja yang baik memenuhi unsur SMART. Huruf M dalam SMART berarti sasaran itu ….
+- bersifat menantang
+- disetujui masyarakat
+- mudah dipahami
+- memiliki manfaat
+* dapat diukur
+> SMART: spesifik, terukur (measurable), dapat dicapai, relevan, dan memiliki batas waktu.
+
+## skb.asn | Pelayanan publik
+Pernyataan tertulis penyelenggara layanan yang memuat kesanggupan memenuhi standar pelayanan disebut ….
+- surat perintah tugas
+- laporan kinerja
+- nota kesepahaman
+- standar operasional prosedur
+* maklumat pelayanan
+> Maklumat pelayanan wajib diumumkan agar masyarakat bisa menagih janji layanan. Dasarnya UU Nomor 25 Tahun 2009.
+
+## skb.asn | Pelayanan publik
+Dalam menyusun standar pelayanan, penyelenggara wajib mengikutsertakan ….
+- pegawai yang akan pensiun
+- investor swasta
+- partai politik setempat
+- lembaga penegak hukum saja
+* masyarakat dan pihak terkait
+> UU Pelayanan Publik mengharuskan keterlibatan masyarakat supaya standar yang dibuat sesuai kebutuhan pengguna.
+
+## skb.asn | Pelayanan publik
+Warga menilai laporannya tentang penundaan layanan tidak ditanggapi instansi. Lembaga negara yang berwenang menerima laporan maladministrasi adalah ….
+- Komisi Pemilihan Umum
+- Mahkamah Konstitusi
+- Komisi Yudisial
+- Badan Pemeriksa Keuangan
+* Ombudsman Republik Indonesia
+> Ombudsman mengawasi penyelenggaraan pelayanan publik, termasuk penundaan berlarut, penyimpangan prosedur, dan pungutan liar.
+
+## skb.asn | Pelayanan publik
+Survei Kepuasan Masyarakat menurut PermenPANRB Nomor 14 Tahun 2017 menilai sembilan unsur. Yang termasuk unsur tersebut adalah ….
+- jumlah pelanggaran disiplin
+- tingkat pendidikan pimpinan
+- luas kantor dan jumlah kendaraan
+- usia pegawai dan masa kerja
+* waktu penyelesaian dan perilaku pelaksana
+> Unsurnya: persyaratan, prosedur, waktu penyelesaian, biaya, produk, kompetensi pelaksana, perilaku pelaksana, penanganan pengaduan, serta sarana dan prasarana.
+
+## skb.asn | Pelayanan publik
+Sebuah mal pelayanan publik menggabungkan layanan pusat, daerah, dan BUMN di satu gedung. Manfaat utamanya bagi warga adalah ….
+* beberapa urusan selesai di satu tempat
+- layanan hanya dibuka malam hari
+- semua layanan menjadi gratis
+- petugas tidak lagi diperlukan
+- syarat layanan dihapus
+> Integrasi layanan mengurangi perpindahan warga antarkantor dan mempercepat penyelesaian urusan.
+
+## skb.asn | Administrasi pemerintahan
+Pelimpahan kewenangan dari pejabat yang lebih tinggi kepada yang lebih rendah dengan tanggung jawab beralih sepenuhnya kepada penerima disebut ….
+- mandat
+* delegasi
+- advokasi
+- atribusi
+- diskresi
+> Pada mandat, tanggung jawab tetap pada pemberi mandat. Atribusi adalah kewenangan yang diberikan langsung oleh undang-undang.
+
+## skb.asn | Administrasi pemerintahan
+Pejabat menandatangani surat “a.n.” (atas nama) pimpinannya. Bentuk pelimpahan kewenangan itu adalah ….
+* mandat
+- atribusi
+- delegasi
+- diskresi
+- konsesi
+> Penandatanganan atas nama menunjukkan mandat. Tanggung jawabnya tetap berada pada pemberi mandat.
+
+## skb.asn | Administrasi pemerintahan
+Peraturan belum mengatur suatu keadaan darurat, tetapi pejabat harus segera bertindak. Keputusan yang diambilnya untuk mengatasi kekosongan aturan itu disebut ….
+- konkordansi
+* diskresi
+- yurisprudensi
+- mandat
+- grasi
+> Diskresi dilakukan pejabat yang berwenang untuk melancarkan pemerintahan, mengisi kekosongan hukum, memberi kepastian hukum, atau mengatasi stagnasi.
+
+## skb.asn | Administrasi pemerintahan
+Yang termasuk asas umum pemerintahan yang baik (AUPB) menurut UU Nomor 30 Tahun 2014 adalah ….
+- kerahasiaan penuh dan keuntungan
+* kecermatan dan tidak menyalahgunakan kewenangan
+- kecepatan tanpa prosedur
+- persaingan bebas antarinstansi
+- keputusan berdasarkan kebiasaan pribadi
+> AUPB meliputi kepastian hukum, kemanfaatan, ketidakberpihakan, kecermatan, tidak menyalahgunakan kewenangan, keterbukaan, kepentingan umum, dan pelayanan yang baik.
+
+## skb.asn | Administrasi pemerintahan
+Warga merasa dirugikan oleh keputusan kepala dinas dan menempuh upaya administratif. Langkah pertama yang dapat ia lakukan adalah mengajukan ….
+* keberatan kepada pejabat yang menerbitkan keputusan
+- kasasi kepada Mahkamah Agung
+- uji materi kepada Mahkamah Konstitusi
+- laporan pidana kepada polisi
+- grasi kepada presiden
+> Upaya administratif dimulai dengan keberatan, lalu banding administratif kepada atasan pejabat. Sesudah itu warga dapat menggugat ke pengadilan tata usaha negara.
+
+## skb.asn | Informasi dan data
+Pejabat yang bertanggung jawab menyimpan, mendokumentasikan, dan melayani permintaan informasi di badan publik disebut ….
+- KPA
+- APIP
+- PPTK
+- PPK
+* PPID
+> Pejabat Pengelola Informasi dan Dokumentasi dibentuk berdasarkan UU Keterbukaan Informasi Publik.
+
+## skb.asn | Informasi dan data
+Informasi tentang gunung yang akan meletus harus diumumkan badan publik tanpa menunggu permintaan. Jenis informasi ini adalah informasi yang wajib diumumkan ….
+- hanya kepada wartawan
+- setelah disetujui DPR
+- setiap akhir tahun
+* serta-merta
+- bila ada permohonan
+> Informasi serta-merta menyangkut hajat hidup orang banyak dan ketertiban umum sehingga harus segera disampaikan.
+
+## skb.asn | Informasi dan data
+Data berikut yang termasuk data pribadi bersifat spesifik menurut UU Nomor 27 Tahun 2022 adalah ….
+- nama lengkap dan jenis kelamin
+- kewarganegaraan
+* data kesehatan dan data biometrik
+- status perkawinan
+- agama
+> Data spesifik antara lain data kesehatan, biometrik, genetika, catatan kejahatan, data anak, dan data keuangan pribadi. Pilihan lain termasuk data umum.
+
+## skb.asn | Informasi dan data
+Prinsip Satu Data Indonesia mengharuskan data memenuhi standar data, memiliki metadata, menggunakan kode referensi, serta memenuhi kaidah ….
+- kepemilikan tunggal
+- persaingan data
+- kerahasiaan mutlak
+* interoperabilitas data
+- penyimpanan di kertas
+> Interoperabilitas membuat data dapat dibagipakaikan antarsistem. Dasarnya Perpres Nomor 39 Tahun 2019.
+
+## skb.asn | Informasi dan data
+Penyelenggaraan pemerintahan yang memanfaatkan teknologi informasi untuk memberikan layanan kepada pengguna disebut ….
+* SPBE
+- SPIP
+- SAKIP
+- SIPD
+- SKM
+> Sistem Pemerintahan Berbasis Elektronik diatur dalam Perpres Nomor 95 Tahun 2018.
+
+## skb.asn | Keuangan negara
+Pejabat yang berwenang mengambil keputusan yang dapat mengakibatkan pengeluaran anggaran belanja disebut ….
+- bendahara penerimaan
+- auditor intern
+* pejabat pembuat komitmen
+- pejabat pengelola informasi
+- pejabat penilai kinerja
+> PPK membuat ikatan atau kontrak yang membebani anggaran, menyusun perkiraan harga, dan mengendalikan kontrak.
+
+## skb.asn | Keuangan negara
+Asas pengelolaan keuangan negara yang mengharuskan setiap penggunaan anggaran dapat dipertanggungjawabkan hasilnya disebut ….
+- kesatuan
+* akuntabilitas berorientasi pada hasil
+- universalitas anggaran
+- kerahasiaan
+- tahunan
+> UU Nomor 17 Tahun 2003 menambahkan asas akuntabilitas berorientasi hasil, profesionalitas, proporsionalitas, keterbukaan, dan pemeriksaan oleh badan yang bebas.
+
+## skb.asn | Keuangan negara
+Pengadaan barang pemerintah yang dilakukan lewat katalog elektronik memakai metode ….
+- penunjukan langsung
+- tender terbatas
+- sayembara
+* e-purchasing
+- swakelola
+> E-purchasing adalah pembelian melalui sistem katalog elektronik atau toko daring yang ditetapkan pemerintah.
+
+## skb.asn | Arsip dan surat dinas
+Arsip yang masih sering dipakai dalam kegiatan sehari-hari unit kerja disebut arsip ….
+* aktif
+- statis
+- inaktif
+- vital
+- musnah
+> Arsip dinamis terbagi menjadi aktif, inaktif, dan vital. Arsip statis memiliki nilai sejarah dan disimpan lembaga kearsipan.
+
+## skb.asn | Arsip dan surat dinas
+Dokumen yang menentukan berapa lama suatu arsip disimpan dan apakah akan dimusnahkan atau dipermanenkan adalah ….
+- buku agenda surat
+- daftar pencarian arsip
+- klasifikasi keamanan
+* jadwal retensi arsip
+- lembar disposisi
+> JRA memuat jangka waktu penyimpanan dan nasib akhir arsip sehingga pemusnahan memiliki dasar yang jelas.
+
+## skb.asn | Arsip dan surat dinas
+Naskah dinas yang dibuat pejabat untuk menyampaikan pemberitahuan atau permintaan kepada pejabat lain di lingkungan satu instansi disebut ….
+- pengumuman
+- piagam
+- berita acara
+* nota dinas
+- surat keputusan
+> Nota dinas adalah korespondensi intern. Surat keluar instansi memakai surat dinas.
+
+## skb.asn | Perencanaan dan pengawasan
+Dalam analisis SWOT, keterbatasan jumlah pegawai yang ahli komputer di sebuah kantor termasuk ….
+- ancaman
+* kelemahan
+- peluang
+- strategi
+- kekuatan
+> Kekuatan dan kelemahan berasal dari dalam organisasi, sedangkan peluang dan ancaman berasal dari luar.
+
+## skb.asn | Perencanaan dan pengawasan
+Hasil langsung kegiatan pelatihan, misalnya “60 pegawai terlatih”, dalam kerangka kinerja disebut ….
+- hasil (outcome)
+- masukan (input)
+- dampak (impact)
+- proses
+* keluaran (output)
+> Output adalah hasil langsung kegiatan. Outcome adalah manfaat yang dirasakan setelahnya, misalnya layanan menjadi lebih cepat.
+
+## skb.asn | Perencanaan dan pengawasan
+Unit yang menjalankan pengawasan intern di kementerian dan lembaga adalah ….
+- pusat pendidikan dan pelatihan
+* inspektorat jenderal atau inspektorat utama
+- sekretariat jenderal
+- badan pemeriksa keuangan
+- biro hubungan masyarakat
+> BPK adalah pemeriksa ekstern. Pengawasan intern dilakukan aparat pengawasan intern pemerintah, seperti inspektorat dan BPKP.

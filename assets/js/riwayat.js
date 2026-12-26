@@ -28,7 +28,7 @@
       var lulus = sims.filter(function (a) { return a.lulus; }).length;
       var last5 = sims.slice(-5), avg = last5.length ? Math.round(last5.reduce(function (s, a) { return s + a.skor.total; }, 0) / last5.length) : 0;
       var agg = {};
-      all.forEach(function (a) { Object.keys(a.per || {}).forEach(function (k) { var p = a.per[k], g = agg[k] = agg[k] || { s: p.s, m: p.m, n: 0, ok: 0, poin: 0 }; g.n += p.n; g.ok += p.ok; g.poin += p.poin; }); });
+      all.forEach(function (a) { Object.keys(a.per || {}).forEach(function (k) { var p = a.per[k], g = agg[k] = agg[k] || { s: p.s, m: p.m, tp: p.tp, n: 0, ok: 0, poin: 0 }; g.n += p.n; g.ok += p.ok; g.poin += p.poin; }); });
       var lemah = Object.keys(agg).map(function (k) { var g = agg[k]; g.pct = g.s === 'tkp' ? g.poin / (g.n * 5) : g.ok / g.n; return g; }).filter(function (g) { return g.n >= 3; }).sort(function (a, b) { return a.pct - b.pct; }).slice(0, 8);
       var K = SC.RULES.kategori.umum, recent = sims.slice(-15);
       root.innerHTML = '<section class="wrap">' +
@@ -39,10 +39,10 @@
           '<div class="chart">' + miniChart(recent.map(function (a) { return a.skor.tkp; }), 225, K.tkp, 'TKP', 'var(--graphite)') + '</div></div>' +
           '<p class="muted">Garis putus-putus adalah ambang batas kebutuhan umum (' + esc(SC.RULES.ref) + '). Grafik menampilkan sampai 15 simulasi terakhir.</p>' : '') +
         (lemah.length ? '<h2>Materi yang perlu dilatih</h2><ul class="lemah">' + lemah.map(function (g) {
-          return '<li><a href="' + SC.BASE + 'latihan/?s=' + g.s + '&amp;m=' + g.m + '">' + g.s.toUpperCase() + ': ' + esc(SC.MATERI[g.s][g.m]) + '</a><span class="mini"><span style="width:' + Math.round(g.pct * 100) + '%"></span></span><span>' + Math.round(g.pct * 100) + '%</span></li>';
+          return '<li><a href="' + SC.BASE + (g.s === 'skb' && SC.SKB[g.m] ? 'skb/' + SC.SKB[g.m].slug + '/' : 'latihan/?s=' + g.s + '&amp;m=' + g.m) + '">' + g.s.toUpperCase() + ': ' + esc((g.s === 'skb' ? SC.MATERI.skb[g.m] + ', ' : '') + SC.namaMateri(g.s, g.m, g.tp)) + '</a><span class="mini"><span style="width:' + Math.round(g.pct * 100) + '%"></span></span><span>' + Math.round(g.pct * 100) + '%</span></li>';
         }).join('') + '</ul><p class="muted">Persentase dari semua latihan dan simulasi. Untuk TKP dihitung dari poin yang diperoleh dibanding poin maksimal.</p>' : '') +
         '<h2>Semua percobaan</h2><ul class="att-list">' + all.map(function (a) {
-          var page = a.mode === 'simulasi' ? 'simulasi/' : 'latihan/';
+          var page = a.mode === 'simulasi' ? 'simulasi/' : a.mode === 'skb' && SC.SKB[a.jab] ? 'skb/' + SC.SKB[a.jab].slug + '/' : 'latihan/';
           var sk = a.mode === 'simulasi' ? '<b>' + a.skor.total + '</b> <span class="status ' + (a.lulus ? 'ok' : 'no') + '">' + (a.lulus ? 'memenuhi PG' : 'belum PG') + '</span><div class="att-m">TWK ' + a.skor.twk + ', TIU ' + a.skor.tiu + ', TKP ' + a.skor.tkp + '</div>'
             : (function () { var t = a.items.filter(function (x) { return x[1] === 'tkp'; }).length, g = a.items.length - t; return (g ? '<b>' + a.benar + '</b>/' + g + ' benar' : '') + (g && t ? '<div class="att-m">TKP ' + a.skor.tkp + ' dari ' + t * 5 + ' poin</div>' : t ? '<b>' + a.skor.tkp + '</b> poin' : ''); })();
           return '<li><div><div class="att-t">' + esc(a.title) + '</div><div class="att-m">' + SC.tanggal(a.date, true) + ', ' + SC.durasi(a.used) + '</div></div><div class="att-s">' + sk + '</div>' +

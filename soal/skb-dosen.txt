@@ -1,0 +1,253 @@
+# SiapCPNS — latihan SKB dosen (28 soal).
+
+## skb.dosen | Regulasi dan karier
+Tridharma perguruan tinggi terdiri atas pendidikan, penelitian, dan ….
+* pengabdian kepada masyarakat
+- publikasi internasional
+- pembinaan alumni
+- pengembangan usaha
+- pelatihan industri
+> Ketiganya merupakan kewajiban perguruan tinggi menurut UU Nomor 12 Tahun 2012.
+
+## skb.dosen | Regulasi dan karier
+Undang-undang yang mengatur kedudukan, kualifikasi, dan kewajiban dosen adalah ….
+- UU Nomor 20 Tahun 2003
+- UU Nomor 13 Tahun 2003
+- UU Nomor 5 Tahun 2017
+* UU Nomor 14 Tahun 2005
+- UU Nomor 25 Tahun 2009
+> UU Nomor 14 Tahun 2005 tentang Guru dan Dosen mendefinisikan dosen sebagai pendidik profesional dan ilmuwan.
+
+## skb.dosen | Regulasi dan karier
+Urutan jenjang jabatan akademik dosen dari yang terendah adalah ….
+- asisten ahli, lektor kepala, lektor, profesor
+- tenaga pengajar, profesor, lektor, lektor kepala
+* asisten ahli, lektor, lektor kepala, profesor
+- lektor, lektor kepala, asisten ahli, profesor
+- lektor, asisten ahli, profesor, lektor kepala
+> Kenaikan jenjang didasarkan pada kinerja tridharma dan syarat yang ditetapkan.
+
+## skb.dosen | Regulasi dan karier
+Kualifikasi akademik minimum dosen untuk program sarjana adalah lulusan ….
+- doktor
+- diploma empat
+* magister
+- sarjana
+- profesi
+> UU Guru dan Dosen menetapkan magister untuk mengajar program diploma dan sarjana, serta doktor untuk program pascasarjana.
+
+## skb.dosen | Regulasi dan karier
+Dalam Kerangka Kualifikasi Nasional Indonesia, lulusan sarjana setara dengan jenjang ….
+- 9
+- 7
+- 5
+- 8
+* 6
+> D-3 jenjang 5, sarjana dan D-4 jenjang 6, profesi jenjang 7, magister jenjang 8, dan doktor jenjang 9.
+
+## skb.dosen | Regulasi dan karier
+Kebebasan dosen menyampaikan pandangan keilmuan di forum akademik sesuai bidang keahliannya disebut ….
+- hak imunitas
+- hak cipta
+- kebebasan pers
+* kebebasan mimbar akademik
+- otonomi keuangan
+> Kebebasan mimbar akademik dijalankan secara bertanggung jawab berdasarkan norma keilmuan.
+
+## skb.dosen | Kurikulum dan pembelajaran
+Penyusunan kurikulum yang dimulai dari kemampuan yang harus dikuasai lulusan disebut pendekatan ….
+- berbasis ujian masuk
+- berbasis isi buku
+* berbasis capaian (outcome-based education)
+- berbasis jumlah dosen
+- berbasis jadwal
+> Capaian pembelajaran lulusan diturunkan menjadi capaian mata kuliah, kegiatan, dan penilaian yang selaras.
+
+## skb.dosen | Kurikulum dan pembelajaran
+Dokumen yang memuat capaian, bahan kajian, metode, waktu, dan penilaian suatu mata kuliah selama satu semester adalah ….
+* rencana pembelajaran semester
+- kalender akademik
+- kartu rencana studi
+- berita acara ujian
+- transkrip nilai
+> RPS disusun dosen atau tim dosen dan disampaikan kepada mahasiswa di awal kuliah.
+
+## skb.dosen | Kurikulum dan pembelajaran
+Kata kerja yang tepat untuk capaian pada tingkat “mencipta” dalam taksonomi Bloom revisi adalah ….
+* merancang
+- mengklasifikasikan
+- menjelaskan
+- menyebutkan
+- menghitung
+> Urutannya: mengingat, memahami, menerapkan, menganalisis, mengevaluasi, mencipta.
+
+## skb.dosen | Kurikulum dan pembelajaran
+Mahasiswa memecahkan masalah nyata dalam kelompok kecil sebelum dosen memberi penjelasan. Metode ini adalah ….
+- ceramah
+- diktat
+- hafalan bersama
+- demonstrasi
+* pembelajaran berbasis masalah
+> Masalah menjadi pemicu belajar. Dosen berperan sebagai fasilitator yang mengarahkan proses berpikir.
+
+## skb.dosen | Kurikulum dan pembelajaran
+Mahasiswa menonton video materi di rumah dan memakai waktu kelas untuk diskusi serta latihan. Model ini disebut ….
+- kuliah jarak jauh penuh
+- remedial
+- kelas paralel
+* kelas terbalik (flipped classroom)
+- kuliah umum
+> Waktu tatap muka dipakai untuk kegiatan yang membutuhkan bimbingan.
+
+## skb.dosen | Kurikulum dan pembelajaran
+Penilaian yang diberikan selama proses belajar untuk memperbaiki pembelajaran disebut penilaian ….
+* formatif
+- selektif
+- normatif
+- sumatif
+- akhir
+> Penilaian sumatif mengukur hasil pada akhir periode. Umpan balik formatif membantu mahasiswa selagi masih bisa memperbaiki.
+
+## skb.dosen | Kurikulum dan pembelajaran
+Instrumen penilaian presentasi yang memuat kriteria dan gradasi mutu disebut ….
+- kisi-kisi
+* rubrik
+- silabus
+- jurnal
+- kuesioner
+> Rubrik membuat penilaian lebih adil dan mahasiswa memahami harapan dosen.
+
+## skb.dosen | Metodologi penelitian
+Penelitian yang memberi perlakuan pada satu kelompok dan membandingkannya dengan kelompok kontrol adalah penelitian ….
+- historis
+* eksperimen
+- etnografi
+- survei
+- studi pustaka
+> Kelompok kontrol diperlukan untuk memastikan perubahan disebabkan oleh perlakuan.
+
+## skb.dosen | Metodologi penelitian
+Peneliti tinggal bersama masyarakat adat selama satu tahun untuk memahami budayanya. Pendekatan ini adalah ….
+- eksperimen semu
+* etnografi
+- korelasional
+- metaanalisis
+- survei daring
+> Etnografi termasuk penelitian kualitatif yang mengandalkan pengamatan terlibat dan wawancara mendalam.
+
+## skb.dosen | Metodologi penelitian
+Kuesioner memberi hasil yang sama ketika dipakai berulang pada keadaan serupa. Sifat ini disebut ….
+- objektivitas
+- signifikansi
+- validitas
+* reliabilitas
+- generalisasi
+> Validitas menunjukkan alat ukur mengukur hal yang seharusnya. Alat yang reliabel belum tentu valid.
+
+## skb.dosen | Metodologi penelitian
+Kesenjangan antara yang sudah diketahui dan yang belum terjawab dalam penelitian terdahulu disebut ….
+- abstrak
+- populasi target
+* celah penelitian (research gap)
+- variabel kontrol
+- hipotesis nol
+> Celah penelitian menjadi dasar kebaruan dan alasan pentingnya penelitian.
+
+## skb.dosen | Metodologi penelitian
+Variabel yang diduga memengaruhi variabel lain disebut variabel ….
+- terikat
+- antara
+- kategorik
+- kendali
+* bebas
+> Dalam “pengaruh jam belajar terhadap nilai”, jam belajar adalah variabel bebas dan nilai adalah variabel terikat.
+
+## skb.dosen | Metodologi penelitian
+Penelitian yang melibatkan manusia harus memperoleh persetujuan sadar. Artinya, peserta ….
+- dipilih tanpa diberi tahu
+- wajib ikut karena diperintah
+* bersedia ikut setelah memahami tujuan, manfaat, dan risikonya
+- menandatangani formulir kosong
+- dibayar agar tidak bertanya
+> Persetujuan setelah penjelasan (informed consent) melindungi hak peserta, termasuk hak mengundurkan diri.
+
+## skb.dosen | Integritas dan publikasi
+Mengambil gagasan atau kalimat orang lain tanpa menyebutkan sumbernya disebut ….
+- sitasi
+- parafrasa
+* plagiarisme
+- kolaborasi
+- replikasi
+> Mengubah susunan kalimat saja tanpa menyebut sumber tetap termasuk plagiarisme.
+
+## skb.dosen | Integritas dan publikasi
+Mencantumkan nama seseorang sebagai penulis padahal tidak memberi sumbangan berarti disebut ….
+- penelaahan sejawat
+- publikasi terbuka
+* kepengarangan yang tidak sah
+- pengutipan silang
+- hak cipta bersama
+> Penulis adalah orang yang memberi sumbangan nyata pada gagasan, data, atau penulisan.
+
+## skb.dosen | Integritas dan publikasi
+Jurnal predator dapat dikenali dari ciri berikut, yaitu ….
+- memiliki pedoman etika publikasi
+- memiliki dewan penyunting yang dapat dihubungi
+* menjanjikan terbit sangat cepat tanpa penelaahan yang jelas
+- mengumumkan proses penelaahan secara terbuka
+- terindeks pada pangkalan data bereputasi
+> Jurnal predator mengejar biaya penerbitan dan mengabaikan mutu ilmiah.
+
+## skb.dosen | Integritas dan publikasi
+Mengirim naskah yang sama ke dua jurnal pada waktu bersamaan termasuk pelanggaran ….
+- sitasi mandiri
+- fabrikasi
+* pengajuan jamak
+- falsifikasi
+- parafrasa
+> Pengajuan jamak membuang waktu penelaah dan berisiko menghasilkan publikasi ganda.
+
+## skb.dosen | Integritas dan publikasi
+Mengarang data penelitian yang tidak pernah dikumpulkan disebut ….
+- plagiarisme
+- duplikasi
+- interpolasi
+* fabrikasi
+- falsifikasi
+> Falsifikasi berarti mengubah atau menghilangkan data yang ada supaya sesuai keinginan.
+
+## skb.dosen | Pengabdian dan mutu
+Kegiatan pengabdian yang paling mencerminkan pemberdayaan masyarakat adalah ….
+- memasang spanduk nama kampus
+- mengunjungi desa untuk berfoto
+* mendampingi kelompok usaha desa sampai mampu mengelola pembukuan sendiri
+- membagikan uang tunai satu kali
+- mengadakan seminar yang dihadiri dosen saja
+> Pemberdayaan meninggalkan kemampuan yang terus dipakai setelah kegiatan selesai.
+
+## skb.dosen | Pengabdian dan mutu
+Siklus penjaminan mutu internal perguruan tinggi dikenal dengan PPEPP. Huruf E berarti ….
+- edukasi
+- efisiensi
+* evaluasi
+- ekspansi
+- eksekusi
+> PPEPP: penetapan, pelaksanaan, evaluasi, pengendalian, dan peningkatan standar.
+
+## skb.dosen | Pengabdian dan mutu
+Lembaga yang melaksanakan akreditasi perguruan tinggi adalah ….
+- BKN
+- BPK
+* BAN-PT
+- LIPI
+- BSNP
+> Akreditasi program studi juga dilaksanakan lembaga akreditasi mandiri sesuai rumpun ilmunya.
+
+## skb.dosen | Pengabdian dan mutu
+Seorang mahasiswa menyampaikan tekanan mental kepada dosen walinya. Tindakan dosen yang tepat adalah ….
+- memintanya cuti saat itu juga
+- menceritakannya di ruang dosen
+* mendengarkan, menjaga kerahasiaannya, dan menghubungkannya dengan layanan konseling
+- memberinya diagnosis sendiri
+- mengabaikannya karena bukan urusan akademik
+> Dosen bukan pengganti tenaga profesional. Perannya mendengar, menjaga keamanan, dan merujuk dengan tepat.

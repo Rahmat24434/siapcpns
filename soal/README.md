@@ -1,10 +1,23 @@
 # Bank soal SiapCPNS
 
-Setiap berkas `.txt` di folder ini dibaca langsung oleh aplikasi. Untuk menambah soal:
+Berkas `p*-twk.txt`, `p*-tiu.txt`, dan `p*-tkp.txt` adalah sumber soal SKD. Saat situs dibangun, semuanya disatukan menjadi `bank.txt`, satu-satunya berkas soal SKD yang diunduh peramban.
+
+| Berkas | Isi |
+| --- | --- |
+| `p1-…` sampai `p12-…` | soal tertulis SKD, 85 soal per paket |
+| `bank.txt` | gabungan otomatis, jangan diubah langsung |
+| `fakta.txt` | tabel hafalan: sumber soal hafalan otomatis, kartu hafalan, dan halaman `hafalan/` |
+| `skb-<jabatan>.txt` | soal SKB, topiknya ditulis di baris `##` setelah tanda `\|` |
+| `wawancara.txt` | pertanyaan latihan wawancara |
+
+Folder `soal/twk-…`, `soal/tiu-…`, dan `soal/tkp-…` berisi halaman kumpulan soal hasil build.
+
+Untuk menambah soal:
 
 1. Tulis soal di berkas yang ada, atau buat berkas baru (misalnya `p5-twk.txt`).
 2. Jika berkas baru, tambahkan namanya ke `index.json`.
-3. Simpan dan unggah (push). Tidak perlu proses build untuk soal.
+3. Jalankan `python3 _src/cek_soal.py`, lalu `python3 _src/build.py`.
+4. Simpan dan unggah (push).
 
 ## Format
 

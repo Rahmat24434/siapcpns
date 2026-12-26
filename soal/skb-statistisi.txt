@@ -1,0 +1,361 @@
+# SiapCPNS — latihan SKB statistisi (40 soal).
+
+## skb.statistisi | Dasar statistik
+Seluruh objek yang menjadi sasaran penelitian disebut ….
+- parameter
+- variabel
+* populasi
+- sampel
+- responden cadangan
+> Sampel adalah sebagian dari populasi yang diamati. Parameter adalah ukuran yang dihitung dari populasi.
+
+## skb.statistisi | Dasar statistik
+Nilai yang dihitung dari sampel untuk memperkirakan parameter populasi disebut ….
+- sensus
+- konstanta
+* statistik
+- kuesioner
+- metadata
+> Rata-rata sampel adalah contoh statistik yang dipakai menduga rata-rata populasi.
+
+## skb.statistisi | Dasar statistik
+Data “tingkat kepuasan: tidak puas, cukup puas, puas, sangat puas” memiliki skala pengukuran ….
+- diskret
+- rasio
+- interval
+* ordinal
+- nominal
+> Kategorinya berurutan, tetapi jarak antarkategori tidak dapat diukur.
+
+## skb.statistisi | Dasar statistik
+Data berikut yang berskala rasio adalah ….
+- nomor telepon
+- peringkat lomba
+* berat badan dalam kilogram
+- suhu dalam derajat Celsius
+- jenis kelamin
+> Skala rasio memiliki nol mutlak sehingga perbandingan bermakna: 80 kg dua kali 40 kg. Suhu Celsius berskala interval.
+
+## skb.statistisi | Dasar statistik
+Median dari data 7, 3, 9, 5, 12, 4, 8 adalah ….
+- 6
+* 7
+- 8
+- 9
+- 5
+> Urutkan: 3, 4, 5, 7, 8, 9, 12. Nilai tengahnya adalah data ke-4, yaitu 7.
+
+## skb.statistisi | Dasar statistik
+Rata-rata lima bilangan adalah 24. Bila empat di antaranya 20, 22, 25, dan 28, bilangan kelima adalah ….
+- 24
+- 26
+- 23
+- 30
+* 25
+> Jumlah lima bilangan 5 × 24 = 120. Jumlah empat bilangan 95, jadi bilangan kelima 25.
+
+## skb.statistisi | Dasar statistik
+Ukuran pemusatan yang paling tidak terpengaruh nilai ekstrem adalah ….
+- rata-rata hitung
+* median
+- rentang
+- varians
+- simpangan baku
+> Satu nilai yang sangat besar menarik rata-rata, tetapi hampir tidak mengubah median. Karena itu pendapatan sering disajikan dengan median.
+
+## skb.statistisi | Dasar statistik
+Varians sebuah data adalah 16. Simpangan bakunya adalah ….
+* 4
+- 32
+- 16
+- 8
+- 256
+> Simpangan baku adalah akar kuadrat dari varians: √16 = 4.
+
+## skb.statistisi | Dasar statistik
+Sebaran data yang ekornya panjang ke kanan dan rata-ratanya lebih besar daripada median disebut ….
+- menceng ke kiri
+- simetris
+- seragam
+* menceng ke kanan
+- normal baku
+> Nilai besar yang sedikit jumlahnya menarik rata-rata ke kanan. Contohnya sebaran pendapatan.
+
+## skb.statistisi | Dasar statistik
+Pada distribusi normal, sekitar 68 persen data berada dalam jarak … dari rata-rata.
+- dua simpangan baku
+- satu varians
+- setengah varians
+* satu simpangan baku
+- tiga simpangan baku
+> Aturan empiris: sekitar 68 persen dalam 1, 95 persen dalam 2, dan 99,7 persen dalam 3 simpangan baku.
+
+## skb.statistisi | Dasar statistik
+Sebuah dadu dilempar satu kali. Peluang muncul bilangan prima adalah ….
+* 1/2
+- 1/3
+- 1/6
+- 2/3
+- 5/6
+> Bilangan prima pada dadu adalah 2, 3, dan 5, jadi 3 dari 6 kemungkinan.
+
+## skb.statistisi | Penarikan sampel
+Populasi dibagi menjadi kelompok yang isinya mirip, lalu sampel diambil dari setiap kelompok. Cara ini disebut ….
+- sampling sistematis
+- sampling klaster
+- sampling kemudahan
+* sampling berstrata
+- sensus lengkap
+> Strata dibuat homogen di dalamnya, misalnya kota dan desa, sehingga setiap kelompok terwakili.
+
+## skb.statistisi | Penarikan sampel
+Petugas memilih beberapa desa secara acak, lalu mendata semua rumah tangga di desa terpilih. Cara ini disebut ….
+- sampling kuota
+* sampling klaster
+- sampling bola salju
+- sampling acak sederhana
+- sampling berstrata
+> Klaster menghemat biaya perjalanan karena objek yang diamati berada di lokasi yang berdekatan.
+
+## skb.statistisi | Penarikan sampel
+Dari 1.000 rumah tangga akan diambil 50 sampel secara sistematis. Interval pengambilannya adalah ….
+- 5
+- 200
+- 50
+* 20
+- 100
+> Interval = N : n = 1.000 : 50 = 20. Titik awal dipilih acak antara 1 dan 20.
+
+## skb.statistisi | Penarikan sampel
+Kesalahan yang terjadi karena hanya sebagian populasi yang diamati disebut ….
+- kesalahan ketik
+* kesalahan sampling
+- kesalahan cakupan
+- kesalahan responden
+- kesalahan nonsampling
+> Kesalahan nonsampling timbul dari hal lain, misalnya jawaban keliru, salah input, atau responden tidak ditemui.
+
+## skb.statistisi | Penarikan sampel
+Cara yang tepat untuk memperkecil kesalahan sampling adalah ….
+* memperbesar ukuran sampel
+- mengurangi jumlah petugas
+- mempercepat waktu pendataan
+- menghapus data yang ekstrem
+- mengganti pertanyaan kuesioner
+> Kesalahan baku mengecil bila ukuran sampel bertambah. Kesalahan nonsampling dikurangi lewat pelatihan dan pengawasan.
+
+## skb.statistisi | Penyelenggaraan statistik
+Berdasarkan UU Nomor 16 Tahun 1997, statistik dasar diselenggarakan oleh ….
+* Badan Pusat Statistik
+- setiap kementerian
+- lembaga survei swasta
+- perguruan tinggi
+- pemerintah desa
+> Statistik sektoral diselenggarakan instansi pemerintah sesuai tugasnya, dan statistik khusus oleh masyarakat.
+
+## skb.statistisi | Penyelenggaraan statistik
+Sensus yang dilaksanakan pada tahun berakhiran angka 3 adalah sensus ….
+* pertanian
+- industri
+- ekonomi
+- penduduk
+- perumahan
+> Sensus penduduk pada tahun berakhiran 0, sensus pertanian pada tahun berakhiran 3, dan sensus ekonomi pada tahun berakhiran 6.
+
+## skb.statistisi | Penyelenggaraan statistik
+Informasi yang menjelaskan konsep, definisi, metode, dan cakupan suatu data disebut ….
+- kode pos
+- data mikro
+- data mentah
+- rekapitulasi
+* metadata
+> Metadata membuat pengguna memahami arti angka dan cara membandingkannya dengan benar.
+
+## skb.statistisi | Penyelenggaraan statistik
+Peran BPS dalam kebijakan Satu Data Indonesia adalah sebagai ….
+- pengawas media massa
+- pemilik semua data pemerintah
+* pembina data statistik
+- penguji undang-undang
+- pengelola anggaran data
+> Pembina data memberi standar dan rekomendasi. Data geospasial dibina badan yang menangani informasi geospasial.
+
+## skb.statistisi | Penyelenggaraan statistik
+Petugas sensus wajib merahasiakan jawaban responden karena ….
+* kerahasiaan keterangan responden dijamin undang-undang statistik
+- data hanya untuk petugas itu sendiri
+- jawaban responden selalu salah
+- responden tidak boleh melihat kuesionernya
+- hasil sensus tidak pernah diumumkan
+> Data disajikan dalam bentuk gabungan, sehingga jawaban perorangan tidak dapat dikenali.
+
+## skb.statistisi | Pengumpulan data
+Urutan yang benar sebelum pendataan lapangan adalah ….
+- pengumuman hasil, uji coba, lalu pendataan
+- pendataan, menyusun kuesioner, lalu uji coba
+- pelatihan petugas, pendataan, uji coba, lalu perbaikan
+* menyusun kuesioner, uji coba, perbaikan, lalu pelatihan petugas
+- perbaikan, pelatihan, pendataan, lalu uji coba
+> Uji coba menemukan pertanyaan yang membingungkan sebelum biaya besar dikeluarkan.
+
+## skb.statistisi | Pengumpulan data
+Pertanyaan “Apakah Anda setuju bahwa pelayanan kami yang sangat baik ini perlu dipertahankan?” kurang baik karena ….
+- tidak memiliki tanda tanya
+* mengarahkan jawaban responden
+- terlalu pendek
+- hanya bisa dijawab ahli
+- memakai bahasa Indonesia
+> Pertanyaan harus netral. Kata “sangat baik” mendorong responden menjawab setuju.
+
+## skb.statistisi | Pengumpulan data
+Pertanyaan “Apakah petugas ramah dan cepat?” perlu diperbaiki karena ….
+- bersifat rahasia
+- terlalu mudah
+- tidak berhubungan dengan petugas
+- memakai kata tidak baku
+* menanyakan dua hal sekaligus
+> Responden mungkin menilai petugas ramah tetapi lambat. Satu pertanyaan sebaiknya memuat satu hal.
+
+## skb.statistisi | Pengumpulan data
+Responden menolak diwawancarai karena sibuk. Tindakan petugas yang tepat adalah ….
+- menghapusnya dari daftar sampel
+- mengisi sendiri kuesionernya
+- mengganti dengan tetangganya tanpa aturan
+* menjelaskan manfaatnya dengan singkat dan menyepakati waktu lain
+- memaksanya menjawab
+> Mengganti atau mengarang jawaban merusak mutu data. Kunjungan ulang adalah cara yang benar.
+
+## skb.statistisi | Pengolahan dan analisis
+Data umur seorang responden tercatat 230 tahun. Tahap yang menemukan kesalahan seperti ini adalah ….
+- pencetakan publikasi
+- penyusunan anggaran
+- penentuan sampel
+* penyuntingan dan validasi data
+- wawancara awal
+> Pemeriksaan kewajaran (range check) menemukan nilai yang tidak mungkin, lalu dicocokkan dengan dokumen asli.
+
+## skb.statistisi | Pengolahan dan analisis
+Korelasi antara jam belajar dan nilai ujian sebesar 0,85. Artinya, hubungan keduanya ….
+- tidak ada
+- positif dan lemah
+- negatif dan kuat
+- pasti sebab akibat
+* positif dan kuat
+> Nilai mendekati 1 menandakan hubungan searah yang kuat. Korelasi tidak otomatis berarti sebab akibat.
+
+## skb.statistisi | Pengolahan dan analisis
+Persamaan regresi Y = 12 + 3X menyatakan pengaruh jam pelatihan (X) terhadap nilai (Y). Jika pelatihan bertambah 4 jam, nilai diperkirakan ….
+* naik 12
+- naik 7
+- menjadi 12
+- naik 24
+- naik 3
+> Koefisien 3 berarti setiap tambahan satu jam menaikkan nilai 3. Untuk 4 jam: 4 × 3 = 12.
+
+## skb.statistisi | Pengolahan dan analisis
+Hipotesis yang menyatakan tidak ada perbedaan atau tidak ada pengaruh disebut hipotesis ….
+- deskriptif
+- riset
+- kerja
+* nol
+- alternatif
+> Pengujian menilai apakah data cukup kuat untuk menolak hipotesis nol.
+
+## skb.statistisi | Pengolahan dan analisis
+Menolak hipotesis nol padahal sebenarnya benar disebut kesalahan ….
+- sampling
+* tipe I
+- baku
+- cakupan
+- tipe II
+> Peluang kesalahan tipe I dinyatakan dengan alfa (α). Kesalahan tipe II adalah gagal menolak hipotesis nol yang salah.
+
+## skb.statistisi | Pengolahan dan analisis
+Hasil uji menunjukkan nilai p = 0,03 pada taraf nyata 5 persen. Keputusannya adalah ….
+- memperkecil sampel
+- tidak ada keputusan yang dapat diambil
+* menolak hipotesis nol
+- menerima hipotesis nol sebagai kebenaran mutlak
+- mengulang sensus
+> Nilai p lebih kecil daripada 0,05, jadi hasilnya signifikan pada taraf nyata 5 persen.
+
+## skb.statistisi | Statistik ekonomi dan sosial
+Indeks harga konsumen naik dari 110 menjadi 113,3. Laju inflasinya adalah ….
+- 13,3 persen
+- 3,3 persen
+- 1,03 persen
+* 3 persen
+- 2,9 persen
+> (113,3 − 110) : 110 × 100 persen = 3 persen.
+
+## skb.statistisi | Statistik ekonomi dan sosial
+Koefisien Gini mendekati 0 menunjukkan bahwa distribusi pendapatan ….
+* makin merata
+- sama dengan inflasi
+- tidak dapat dihitung
+- makin menurun
+- makin timpang
+> Koefisien Gini 0 berarti merata sempurna, sedangkan 1 berarti timpang sempurna.
+
+## skb.statistisi | Statistik ekonomi dan sosial
+Produk domestik bruto menurut pengeluaran dihitung dari konsumsi, investasi, pengeluaran pemerintah, dan ….
+- upah ditambah laba
+- tabungan dikurangi utang
+* ekspor dikurangi impor
+- pajak ditambah subsidi
+- impor dikurangi ekspor
+> Rumusnya Y = C + I + G + (X − M).
+
+## skb.statistisi | Statistik ekonomi dan sosial
+Dari 200 ribu penduduk angkatan kerja, 12 ribu orang menganggur. Tingkat pengangguran terbukanya adalah ….
+- 16,7 persen
+* 6 persen
+- 5 persen
+- 12 persen
+- 0,6 persen
+> TPT = penganggur : angkatan kerja × 100 persen = 12 : 200 × 100 persen = 6 persen.
+
+## skb.statistisi | Statistik ekonomi dan sosial
+Indeks Pembangunan Manusia dibentuk dari tiga dimensi, yaitu umur panjang dan hidup sehat, pengetahuan, serta ….
+* standar hidup layak
+- keamanan daerah
+- luas wilayah
+- kepadatan jalan
+- jumlah penduduk
+> Standar hidup layak diukur dari pengeluaran riil per kapita yang disesuaikan.
+
+## skb.statistisi | Statistik ekonomi dan sosial
+Jumlah lansia dan anak di suatu daerah 40 ribu jiwa, sedangkan penduduk usia produktif 80 ribu jiwa. Rasio ketergantungannya adalah ….
+- 40
+* 50
+- 200
+- 33
+- 20
+> Rasio ketergantungan = penduduk usia tidak produktif : usia produktif × 100 = 40 : 80 × 100 = 50. Artinya 100 orang usia produktif menanggung 50 orang.
+
+## skb.statistisi | Penyajian data
+Grafik yang paling tepat menunjukkan perkembangan inflasi bulanan selama tiga tahun adalah ….
+- diagram batang daun
+- diagram lingkaran
+- piktogram
+- peta tematik
+* diagram garis
+> Diagram garis menampilkan perubahan menurut waktu dengan jelas.
+
+## skb.statistisi | Penyajian data
+Diagram lingkaran paling tepat dipakai untuk menampilkan ….
+* bagian setiap kategori terhadap keseluruhan
+- perubahan harian selama setahun
+- sebaran data kontinu
+- perbandingan 25 daerah
+- hubungan dua variabel
+> Lingkaran menunjukkan komposisi dan mudah dibaca bila kategorinya sedikit.
+
+## skb.statistisi | Penyajian data
+Grafik batang yang sumbu tegaknya dimulai dari angka 90, bukan 0, berisiko ….
+- menghapus data yang ada
+- membuat data menjadi rahasia
+* membuat perbedaan kecil terlihat besar
+- mengubah nilai rata-rata
+- membuat grafik tidak berwarna
+> Panjang batang dibandingkan secara visual, jadi sumbu yang terpotong bisa menyesatkan pembaca.
