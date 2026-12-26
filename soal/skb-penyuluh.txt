@@ -1,4 +1,4 @@
-# SiapCPNS — latihan SKB penyuluh (23 soal).
+# SiapCPNS — latihan SKB penyuluh (48 soal).
 
 ## skb.penyuluh | Dasar penyuluhan
 Sistem penyuluhan pertanian, perikanan, dan kehutanan diatur dalam ….
@@ -206,3 +206,228 @@ Pesan penyuluhan yang paling mudah dipahami petani adalah ….
 - “Implementasi silvikultur intensif secara komprehensif.”
 - “Lakukan diversifikasi komoditas berbasis tapak.”
 > Kalimat pendek, kata sehari-hari, dan manfaat yang jelas membuat pesan mudah diingat.
+
+## skb.penyuluh | Dasar penyuluhan
+Penyuluh yang diangkat dan digaji negara untuk menjalankan penyuluhan disebut penyuluh ….
+- swadaya
+* PNS atau ASN
+- sukarela
+- kehormatan
+- swasta
+> UU Nomor 16 Tahun 2006 mengenal penyuluh PNS, penyuluh swasta, dan penyuluh swadaya.
+
+## skb.penyuluh | Dasar penyuluhan
+Sasaran utama penyuluhan kehutanan adalah ….
+- wisatawan mancanegara
+- pelajar sekolah kejuruan saja
+* pelaku utama dan pelaku usaha di dalam serta di sekitar kawasan hutan
+- pegawai kantor kementerian saja
+- pembeli kayu di kota besar
+> Pelaku utama adalah masyarakat di dalam dan sekitar kawasan hutan. Pelajar dan tokoh masyarakat dapat menjadi sasaran antara.
+
+## skb.penyuluh | Dasar penyuluhan
+Penyuluh berperan sebagai fasilitator. Artinya, penyuluh ….
+- mengerjakan seluruh pekerjaan kelompok
+* membantu warga menemukan dan menjalankan jalan keluarnya sendiri
+- mengambil keputusan atas nama warga
+- menilai warga yang keliru
+- hanya membagikan bantuan
+> Kemandirian warga tumbuh bila mereka yang memutuskan. Penyuluh menyediakan pengetahuan, jejaring, dan pendampingan.
+
+## skb.penyuluh | Dasar penyuluhan
+Kegiatan penyuluhan dinilai berhasil terutama bila ….
+- daftar hadirnya penuh
+* warga menerapkan cara baru dan merasakan manfaatnya
+- acaranya dihadiri pejabat
+- brosurnya habis dibagikan
+- penyuluhnya berbicara paling lama
+> Kehadiran adalah keluaran kegiatan. Perubahan perilaku dan manfaatnya adalah hasil.
+
+## skb.penyuluh | Metode penyuluhan
+Kelompok sasaran yang paling cepat mencoba gagasan baru sebelum orang lain disebut ….
+- pengikut terakhir
+* perintis (inovator)
+- mayoritas akhir
+- mayoritas awal
+- pengamat
+> Urutannya: perintis, pelopor, mayoritas awal, mayoritas akhir, dan pengikut terakhir. Pelopor biasanya menjadi panutan warga.
+
+## skb.penyuluh | Metode penyuluhan
+Untuk menunjukkan hasil pemakaian pupuk organik, penyuluh membuat dua petak tanaman berdampingan. Metode itu disebut ….
+- ceramah umum
+* demonstrasi hasil
+- demonstrasi cara
+- siaran radio
+- kunjungan rumah
+> Demonstrasi cara menunjukkan langkah kerjanya. Demonstrasi hasil memperlihatkan perbedaan akibatnya.
+
+## skb.penyuluh | Metode penyuluhan
+Metode yang paling sesuai untuk menjangkau banyak warga dengan informasi singkat dalam waktu cepat adalah ….
+* siaran radio atau pesan media sosial
+- sekolah lapang satu musim
+- kunjungan rumah
+- magang selama sebulan
+- pendampingan perorangan
+> Metode massal luas jangkauannya, tetapi dangkal. Perubahan keterampilan membutuhkan metode kelompok atau perorangan.
+
+## skb.penyuluh | Metode penyuluhan
+Warga mengamati lahan setiap minggu, membahas temuannya, dan memutuskan tindakan bersama selama satu musim. Kegiatan itu disebut ….
+- rapat akbar
+- pameran
+* sekolah lapang
+- studi pustaka
+- lomba desa
+> Peserta sekolah lapang belajar dari pengalamannya sendiri. Penyuluh memandu, bukan menggurui.
+
+## skb.penyuluh | Metode penyuluhan
+Alat bantu yang paling membantu saat menjelaskan bentuk hama kepada petani di lapangan adalah ….
+* contoh nyata atau foto yang jelas
+- daftar pustaka
+- grafik garis
+- tabel berisi angka
+- naskah pidato
+> Benda nyata membuat petani dapat langsung membandingkannya dengan yang ada di lahannya.
+
+## skb.penyuluh | Kelembagaan
+Kelas kelompok tani hutan dari yang paling awal sampai paling maju adalah ….
+- utama, madya, pemula
+* pemula, madya, utama
+- madya, pemula, utama
+- pemula, utama, madya
+- lanjut, pemula, madya
+> Penilaian kelas melihat kemampuan kelola kelembagaan, kelola kawasan, dan kelola usaha.
+
+## skb.penyuluh | Kelembagaan
+Kelompok tani hutan ingin menjual madu ke pasar modern. Bantuan penyuluh yang paling tepat lebih dulu adalah ….
+* membantu menyiapkan mutu, kemasan, izin edar, dan pembukuan
+- membeli semua madunya
+- menjualkan madunya atas nama penyuluh
+- menyarankan mereka berganti usaha
+- meminta mereka menunggu pembeli datang
+> Pasar modern mensyaratkan mutu yang tetap dan izin. Kelompok perlu mampu memenuhinya sendiri.
+
+## skb.penyuluh | Teknik kehutanan
+Menutup permukaan tanah dengan jerami atau serasah di sekitar bibit terutama berguna untuk ….
+- mengundang hama
+- mempercepat penguapan air
+* menjaga kelembapan dan menekan gulma
+- mengurangi unsur hara
+- mengeraskan tanah
+> Mulsa juga melindungi tanah dari pukulan air hujan dan menambah bahan organik setelah melapuk.
+
+## skb.penyuluh | Teknik kehutanan
+Tahap pembibitan sebelum bibit ditanam di lapangan adalah pengurangan naungan dan penyiraman sedikit demi sedikit. Tujuannya ….
+* membuat bibit tahan terhadap keadaan lapangan
+- menghambat pertumbuhan akar
+- memperlambat penjualan bibit
+- membuat daun rontok
+- menghemat tenaga penyiram
+> Tahap itu disebut aklimatisasi atau pengerasan bibit (hardening off).
+
+## skb.penyuluh | Teknik kehutanan
+Dari 800 bibit yang ditanam, 680 bibit hidup setelah enam bulan. Persentase tumbuhnya adalah ….
+- 90 persen
+* 85 persen
+- 75 persen
+- 68 persen
+- 80 persen
+> 680 ÷ 800 × 100 persen = 85 persen. Angka ini dipakai untuk menentukan jumlah penyulaman.
+
+## skb.penyuluh | Teknik kehutanan
+Perbanyakan tanaman dengan menggabungkan batang bawah yang berakar kuat dan batang atas yang berbuah baik disebut ….
+- setek
+- merunduk
+- menyemai biji
+* sambung pucuk
+- cangkok
+> Sambung pucuk menyatukan dua sifat baik. Cangkok menumbuhkan akar pada cabang yang masih menempel di induknya.
+
+## skb.penyuluh | Teknik kehutanan
+Pada lahan dengan kemiringan curam, tanaman sebaiknya ditanam ….
+- hanya di kaki lereng
+- hanya di puncak
+* mengikuti garis kontur
+- searah lereng dari atas ke bawah
+- tanpa pola
+> Baris yang searah kontur memotong aliran air sehingga erosi berkurang.
+
+## skb.penyuluh | Teknik kehutanan
+Rehabilitasi pada lahan di luar kawasan hutan, misalnya kebun rakyat yang kritis, disebut ….
+- deforestasi
+- pengukuhan
+- konversi
+* penghijauan
+- reboisasi
+> Reboisasi dilakukan di dalam kawasan hutan, sedangkan penghijauan di luar kawasan hutan.
+
+## skb.penyuluh | Pengendalian ekosistem
+Hubungan yang menguntungkan kedua pihak, misalnya lebah dan bunga, disebut ….
+- parasitisme
+- predasi
+- komensalisme
+- kompetisi
+* mutualisme
+> Lebah memperoleh nektar dan bunga terbantu penyerbukannya. Pada komensalisme hanya satu pihak yang diuntungkan.
+
+## skb.penyuluh | Pengendalian ekosistem
+Ekosistem yang akarnya menahan abrasi dan menjadi tempat berkembang biak ikan adalah ….
+- hutan pinus
+- gurun
+* hutan mangrove
+- padang rumput
+- tundra
+> Mangrove melindungi pantai, menyimpan karbon, dan mendukung perikanan.
+
+## skb.penyuluh | Pengendalian ekosistem
+Dalam pengamatan 10 petak, jenis pohon meranti ditemukan di 6 petak. Frekuensi jenis itu adalah ….
+- 6
+* 0,6
+- 0,06
+- 1,6
+- 0,4
+> Frekuensi = jumlah petak ditemukannya jenis ÷ jumlah seluruh petak = 6 ÷ 10.
+
+## skb.penyuluh | Pengendalian ekosistem
+Satwa yang jumlahnya sedikit, tetapi hilangnya dapat mengubah seluruh ekosistem disebut jenis ….
+- piaraan
+* kunci (keystone species)
+- pionir
+- pendatang
+- hama
+> Contohnya pemangsa puncak yang mengendalikan jumlah satwa pemakan tumbuhan.
+
+## skb.penyuluh | Pengendalian ekosistem
+Kamera jebak dipasang di hutan terutama untuk ….
+- mengusir satwa dari kebun
+- mengukur tinggi pohon
+* merekam keberadaan satwa tanpa kehadiran manusia
+- menangkap satwa hidup-hidup
+- memadamkan kebakaran
+> Kamera menyala ketika ada gerakan. Fotonya dipakai untuk mengenali jenis, waktu aktif, dan perkiraan jumlah satwa.
+
+## skb.penyuluh | Komunikasi
+Dalam diskusi kelompok, dua warga berbicara terus sementara lainnya diam. Cara penyuluh yang paling tepat adalah ….
+* meminta setiap orang menuliskan pendapatnya lebih dulu, lalu membahasnya bersama
+- menutup diskusi lebih cepat
+- meminta kedua warga itu keluar
+- membiarkannya karena diskusi tetap berjalan
+- menjawab semua pertanyaan sendiri
+> Menulis lebih dulu memberi ruang bagi orang yang enggan berbicara tanpa mempermalukan yang aktif.
+
+## skb.penyuluh | Komunikasi
+Umpan balik warga setelah penyuluhan penting karena ….
+- menentukan siapa yang menerima bantuan
+- membuktikan penyuluh selalu benar
+- mempersingkat waktu penyuluhan
+* menunjukkan bagian yang belum dipahami dan perlu diperbaiki
+- menggantikan laporan keuangan
+> Komunikasi yang baik berjalan dua arah. Umpan balik menjadi bahan pertemuan berikutnya.
+
+## skb.penyuluh | Komunikasi
+Warga di dua dusun berbeda pendapat tentang jenis pohon yang akan ditanam. Sikap penyuluh yang tepat adalah ….
+- menanam jenis yang disukai penyuluh
+- mengikuti dusun yang warganya lebih banyak
+* membandingkan manfaat tiap jenis bersama warga, lalu membiarkan mereka memutuskan
+- memilihkan jenis yang paling mudah diperoleh
+- menunda penanaman tanpa batas waktu
+> Keputusan yang diambil setelah memahami pilihannya membuat warga bersedia merawat tanamannya.

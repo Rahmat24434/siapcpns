@@ -1,4 +1,4 @@
-# SiapCPNS — latihan SKB auditor (30 soal).
+# SiapCPNS — latihan SKB auditor (59 soal).
 
 ## skb.auditor | Pengawasan intern
 Kegiatan pemberian keyakinan dan konsultasi yang independen dan objektif untuk memberi nilai tambah bagi organisasi disebut ….
@@ -269,3 +269,264 @@ Laporan yang membandingkan anggaran dengan realisasi pendapatan dan belanja dise
 - catatan atas laporan keuangan
 - neraca
 > LRA menunjukkan penyerapan anggaran dan ketaatan pada batas belanja yang disetujui.
+
+## skb.auditor | Pengawasan intern
+Tujuan sistem pengendalian intern pemerintah adalah memberi keyakinan memadai atas kegiatan yang efektif dan efisien, keandalan laporan keuangan, pengamanan aset, dan ….
+* ketaatan terhadap peraturan perundang-undangan
+- kenaikan pendapatan pegawai
+- kepuasan semua rekanan
+- kerahasiaan seluruh anggaran
+- pengurangan jumlah kantor
+> Keempat tujuan itu tercantum dalam PP Nomor 60 Tahun 2008.
+
+## skb.auditor | Pengawasan intern
+Pengendalian intern hanya memberi keyakinan memadai, bukan mutlak, karena ….
+- peraturan melarang pengendalian yang ketat
+- semua risiko sudah hilang
+- pengendalian hanya berlaku pada hari kerja
+* pegawai dapat keliru atau bersekongkol, dan biayanya harus sebanding dengan manfaatnya
+- auditor tidak pernah memeriksanya
+> Pengendalian yang baik menurunkan risiko sampai tingkat yang dapat diterima, bukan menghapusnya.
+
+## skb.auditor | Pengawasan intern
+Instansi mengasuransikan gedung dan kendaraannya. Dalam manajemen risiko, tindakan itu disebut ….
+- memperbesar risiko
+- mengabaikan risiko
+- menerima risiko
+- menghindari risiko
+* membagi risiko
+> Membagi risiko memindahkan sebagian akibatnya kepada pihak lain. Menghindari risiko berarti tidak menjalankan kegiatannya.
+
+## skb.auditor | Pengawasan intern
+APIP memeriksa laporan keuangan sebelum disampaikan kepada BPK dan memberi keyakinan terbatas. Kegiatan ini disebut ….
+- audit forensik
+- pemeriksaan pajak
+- akreditasi
+- konsultasi hukum
+* reviu
+> Reviu lebih sempit daripada audit karena terutama memakai permintaan keterangan dan prosedur analitis.
+
+## skb.auditor | Kode etik dan standar
+Standar yang dipakai auditor intern pemerintah di Indonesia dan disusun oleh asosiasi auditor intern pemerintah adalah ….
+- SAK
+- PSAK
+- SOP
+- SNI
+* SAIPI
+> SAIPI adalah Standar Audit Intern Pemerintah Indonesia. SAK dan PSAK mengatur akuntansi.
+
+## skb.auditor | Kode etik dan standar
+Agar independen, unit audit intern sebaiknya melapor langsung kepada ….
+- bendahara pengeluaran
+* pimpinan tertinggi instansi
+- kepala unit yang diperiksa
+- ketua serikat pegawai
+- penyedia barang
+> Kedudukan itu mencegah pihak yang diperiksa memengaruhi ruang lingkup dan hasil audit.
+
+## skb.auditor | Kode etik dan standar
+Auditor ditugasi memeriksa sistem informasi yang tidak ia kuasai. Tindakan yang sesuai prinsip kompetensi adalah ….
+* meminta bantuan tenaga ahli atau pelatihan sebelum bertugas
+- meminta unit yang diperiksa menyusun simpulan
+- menyalin laporan tahun lalu
+- memeriksanya berdasarkan perkiraan
+- menyatakan sistemnya baik
+> Auditor boleh memakai tenaga ahli, tetapi tetap bertanggung jawab atas simpulannya.
+
+## skb.auditor | Jenis audit
+Auditor memeriksa apakah belanja perjalanan dinas sesuai dengan peraturan yang berlaku. Jenis audit itu adalah audit ….
+- forensik
+- kinerja
+* ketaatan
+- lingkungan
+- mutu
+> Audit ketaatan membandingkan pelaksanaan dengan aturan. Audit kinerja menilai ekonomis, efisien, dan efektif.
+
+## skb.auditor | Jenis audit
+BPK tidak memperoleh dokumen untuk sebagian besar aset sehingga tidak dapat menilai kewajaran laporan keuangan. Opini yang diberikan adalah ….
+- wajar dengan penekanan
+- wajar dengan pengecualian
+- wajar tanpa pengecualian
+- memuaskan
+* tidak menyatakan pendapat
+> Opini itu diberikan bila lingkup pemeriksaan sangat dibatasi. Opini tidak wajar diberikan bila laporannya salah saji secara luas.
+
+## skb.auditor | Jenis audit
+Sebuah program menghasilkan jumlah layanan yang sama dengan biaya 20 persen lebih rendah. Perbaikan itu terutama menyangkut aspek ….
+- keterbukaan
+- keadilan
+- ketaatan
+* efisiensi
+- efektivitas
+> Efisiensi membandingkan keluaran dengan sumber daya yang dipakai. Efektivitas melihat tercapainya tujuan.
+
+## skb.auditor | Perencanaan audit
+Sebelum menyusun program kerja, tim mempelajari kegiatan, peraturan, dan risiko unit yang akan diperiksa. Tahap ini disebut ….
+- konfirmasi bank
+- pengesahan laporan
+- pembahasan akhir
+* survei pendahuluan
+- pemantauan tindak lanjut
+> Hasil survei pendahuluan dipakai untuk menentukan sasaran dan luas pemeriksaan.
+
+## skb.auditor | Perencanaan audit
+Pengendalian di sebuah unit dinilai lemah. Agar risiko audit tetap rendah, auditor sebaiknya ….
+- menghentikan audit
+- mengurangi jumlah sampel
+- memeriksa pada akhir tahun berikutnya
+* memperbanyak pengujian atas transaksi dan saldo
+- mempercayai penjelasan lisan
+> Bila risiko pengendalian tinggi, risiko deteksi harus diturunkan dengan pengujian substantif yang lebih luas.
+
+## skb.auditor | Perencanaan audit
+Batas salah saji yang dianggap dapat memengaruhi keputusan pemakai laporan disebut ….
+- populasi
+* materialitas
+- likuiditas
+- amortisasi
+- solvabilitas
+> Salah saji di bawah batas itu biasanya tidak mengubah keputusan, tetapi sifatnya tetap perlu dipertimbangkan.
+
+## skb.auditor | Bukti dan prosedur
+Auditor memilih bukti pengiriman barang, lalu memeriksa apakah semuanya sudah dicatat dalam pembukuan. Prosedur ini menguji ….
+* kelengkapan pencatatan
+- kepemilikan aset
+- kewajaran harga
+- kesopanan pegawai
+- kecepatan pelayanan
+> Menelusuri dari dokumen sumber ke catatan menemukan transaksi yang belum dicatat. Arah sebaliknya menguji keterjadian.
+
+## skb.auditor | Bukti dan prosedur
+Barang diterima pada 30 Desember, tetapi dicatat pada bulan Januari. Prosedur yang paling tepat untuk menemukan kesalahan seperti ini adalah pengujian ….
+- analisis tren lima tahun
+- jejak audit
+- kepatuhan pajak
+* pisah batas (cut-off)
+- fisik kas
+> Pengujian pisah batas memastikan transaksi dicatat pada periode yang benar.
+
+## skb.auditor | Bukti dan prosedur
+Menurut rekening koran, saldo kas Rp50 juta. Ada cek beredar Rp3 juta dan setoran dalam perjalanan Rp5 juta. Saldo kas yang benar adalah ….
+- Rp50 juta
+- Rp58 juta
+* Rp52 juta
+- Rp42 juta
+- Rp48 juta
+> Setoran dalam perjalanan ditambahkan dan cek beredar dikurangkan: 50 + 5 − 3 = 52.
+
+## skb.auditor | Bukti dan prosedur
+Kontrak pemasangan pagar 100 meter dibayar Rp200.000 per meter. Hasil pengukuran menunjukkan pagar yang terpasang 92 meter. Kelebihan pembayarannya adalah ….
+* Rp1.600.000
+- Rp800.000
+- Rp18.400.000
+- Rp1.840.000
+- Rp160.000
+> Kekurangan volume 8 meter × Rp200.000 = Rp1.600.000.
+
+## skb.auditor | Bukti dan prosedur
+Pernyataan lisan bendahara tentang jumlah kas sebaiknya ….
+- langsung dijadikan simpulan
+- diabaikan sepenuhnya
+- dicatat tanpa diperiksa
+- disampaikan kepada media
+* didukung bukti lain, misalnya hasil penghitungan fisik dan catatan
+> Keterangan lisan adalah bukti yang lemah bila berdiri sendiri. Penguatan dari sumber lain membuatnya andal.
+
+## skb.auditor | Temuan dan laporan
+“Akibatnya, daerah membayar lebih Rp45 juta.” Dalam temuan audit, kalimat itu termasuk unsur ….
+- kriteria
+* akibat
+- sebab
+- kondisi
+- rekomendasi
+> Akibat menunjukkan dampak dari selisih antara kondisi dan kriteria. Unsur ini meyakinkan pimpinan untuk bertindak.
+
+## skb.auditor | Temuan dan laporan
+Pejabat wajib memberi jawaban tentang tindak lanjut rekomendasi BPK paling lambat … setelah laporan hasil pemeriksaan diterima.
+- 180 hari
+- 7 hari
+- 14 hari
+- 1 tahun
+* 60 hari
+> Batas waktu itu diatur dalam UU Nomor 15 Tahun 2004 tentang Pemeriksaan Pengelolaan dan Tanggung Jawab Keuangan Negara.
+
+## skb.auditor | Temuan dan laporan
+Rekomendasi berikut yang paling dapat ditindaklanjuti adalah ….
+- “Pegawai harus lebih jujur.”
+- “Kegiatan sebaiknya lebih baik lagi.”
+* “PPK menghitung volume bersama penyedia sebelum menyetujui setiap pembayaran.”
+- “Pengawasan ditingkatkan.”
+- “Semua pihak perlu lebih peduli.”
+> Rekomendasi yang baik menyebutkan siapa, melakukan apa, dan kapan, sehingga pelaksanaannya bisa diperiksa.
+
+## skb.auditor | Kecurangan
+Harga barang di kuitansi dibuat lebih tinggi daripada harga sebenarnya, dan selisihnya dibagi. Cara ini dikenal sebagai ….
+- penyelundupan
+* penggelembungan harga
+- pemalsuan identitas
+- penghindaran pajak
+- pencucian uang
+> Pembandingan harga pasar dan konfirmasi kepada toko dapat mengungkapnya.
+
+## skb.auditor | Kecurangan
+Pegawai menerima sebagian uang pembayaran dari penyedia sebagai balas jasa pemenangan lelang. Perbuatan ini disebut ….
+- uang muka
+- jaminan pelaksanaan
+* imbalan terselubung (kickback)
+- potongan harga resmi
+- biaya administrasi
+> Imbalan itu membuat harga lebih mahal dan mutu lebih rendah. Pola pemenang yang berulang menjadi tandanya.
+
+## skb.auditor | Kecurangan
+Seorang bendahara tidak pernah mengambil cuti selama lima tahun dan menolak digantikan. Mengapa hal itu perlu diperhatikan auditor?
+- Hanya auditor yang boleh menggantikan bendahara.
+- Pegawai yang rajin selalu melakukan kecurangan.
+- Cuti menambah biaya kantor.
+- Bendahara dilarang bekerja lebih dari lima tahun.
+* Kecurangan sering terungkap ketika orang lain menggantikan pekerjaannya.
+> Kewajiban cuti dan rotasi adalah pengendalian. Penolakan bukan bukti, tetapi tanda untuk memeriksa lebih dalam.
+
+## skb.auditor | Akuntansi pemerintahan
+Pembelian mobil dinas yang dipakai lebih dari satu tahun dianggarkan sebagai belanja ….
+* modal
+- bantuan sosial
+- barang habis pakai
+- pegawai
+- tidak terduga
+> Belanja modal menghasilkan aset tetap. Alat tulis dan bahan bakar termasuk belanja barang.
+
+## skb.auditor | Akuntansi pemerintahan
+Sebuah mesin dibeli Rp100 juta, nilai sisanya Rp10 juta, dan masa manfaatnya 9 tahun. Penyusutan garis lurus per tahun adalah ….
+* Rp10 juta
+- Rp12,2 juta
+- Rp11,1 juta
+- Rp90 juta
+- Rp9 juta
+> (100 − 10) ÷ 9 = 10, jadi Rp10 juta setiap tahun.
+
+## skb.auditor | Akuntansi pemerintahan
+Selisih lebih antara realisasi penerimaan dan pengeluaran anggaran selama satu tahun disebut ….
+- piutang
+- utang jangka panjang
+- ekuitas
+* SiLPA
+- dana cadangan
+> Sisa lebih pembiayaan anggaran (SiLPA) dapat dipakai pada tahun anggaran berikutnya sesuai ketentuan.
+
+## skb.auditor | Akuntansi pemerintahan
+Penyedia terlambat menyelesaikan kontrak senilai Rp200 juta selama 10 hari. Bila denda per hari sebesar satu permil dari nilai kontrak, jumlah dendanya adalah ….
+- Rp10 juta
+- Rp20 juta
+* Rp2 juta
+- Rp200 ribu
+- Rp1 juta
+> 1/1.000 × Rp200 juta = Rp200.000 per hari. Selama 10 hari menjadi Rp2 juta.
+
+## skb.auditor | Akuntansi pemerintahan
+Standar Akuntansi Pemerintahan berbasis akrual ditetapkan dengan ….
+- PP Nomor 11 Tahun 2017
+- PP Nomor 94 Tahun 2021
+- UU Nomor 5 Tahun 1960
+* PP Nomor 71 Tahun 2010
+- UU Nomor 14 Tahun 2008
+> Laporan keuangan berbasis akrual memuat antara lain laporan operasional dan neraca, di samping laporan realisasi anggaran.

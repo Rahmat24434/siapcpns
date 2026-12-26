@@ -1,4 +1,4 @@
-# SiapCPNS — latihan SKB dosen (28 soal).
+# SiapCPNS — latihan SKB dosen (57 soal).
 
 ## skb.dosen | Regulasi dan karier
 Tridharma perguruan tinggi terdiri atas pendidikan, penelitian, dan ….
@@ -251,3 +251,264 @@ Seorang mahasiswa menyampaikan tekanan mental kepada dosen walinya. Tindakan dos
 - memberinya diagnosis sendiri
 - mengabaikannya karena bukan urusan akademik
 > Dosen bukan pengganti tenaga profesional. Perannya mendengar, menjaga keamanan, dan merujuk dengan tepat.
+
+## skb.dosen | Regulasi dan karier
+Menurut UU Nomor 14 Tahun 2005, beban kerja dosen paling sedikit sepadan dengan ….
+* 12 SKS dan paling banyak 16 SKS
+- 20 SKS dan paling banyak 24 SKS
+- 16 SKS dan paling banyak 24 SKS
+- 6 SKS dan paling banyak 10 SKS
+- 8 SKS dan paling banyak 12 SKS
+> Beban itu mencakup merencanakan dan melaksanakan pembelajaran, menilai, membimbing, meneliti, dan mengabdi kepada masyarakat.
+
+## skb.dosen | Regulasi dan karier
+Dalam Kerangka Kualifikasi Nasional Indonesia, lulusan magister dan doktor berada pada jenjang ….
+- 5 dan 6
+* 8 dan 9
+- 9 dan 10
+- 7 dan 8
+- 6 dan 7
+> Diploma tiga berada pada jenjang 5, sarjana jenjang 6, profesi jenjang 7, magister jenjang 8, dan doktor jenjang 9.
+
+## skb.dosen | Regulasi dan karier
+Satu satuan kredit semester setara dengan kegiatan belajar selama … dalam satu semester.
+- 24 jam
+- 100 jam
+- 60 jam
+* 45 jam
+- 16 jam
+> Waktu itu mencakup kegiatan tatap muka, tugas terstruktur, dan belajar mandiri.
+
+## skb.dosen | Regulasi dan karier
+Perguruan tinggi negeri yang memperoleh otonomi paling luas dalam mengelola akademik dan keuangannya berbentuk ….
+- koperasi
+- satuan kerja kementerian
+- badan layanan umum daerah
+- yayasan swasta
+* PTN badan hukum
+> PTN badan hukum menetapkan sendiri kebijakan akademik dan nonakademiknya, dengan tetap diawasi negara.
+
+## skb.dosen | Regulasi dan karier
+Hak dosen menentukan sendiri metode dan arah pengembangan ilmunya secara bertanggung jawab disebut ….
+* otonomi keilmuan
+- hak cipta
+- imunitas jabatan
+- kebebasan pers
+- hak prerogatif
+> Otonomi keilmuan berjalan bersama kebebasan akademik dan kebebasan mimbar akademik.
+
+## skb.dosen | Kurikulum dan pembelajaran
+Hubungan yang benar antara capaian pembelajaran lulusan (CPL) dan capaian pembelajaran mata kuliah (CPMK) adalah ….
+* CPMK diturunkan dari CPL yang dibebankan pada mata kuliah itu
+- CPMK hanya ditulis untuk mata kuliah pilihan
+- CPL ditentukan setiap mahasiswa
+- keduanya tidak berhubungan
+- CPL diturunkan dari satu mata kuliah
+> CPL berlaku untuk program studi. Setiap mata kuliah menyumbang sebagian CPL lewat CPMK.
+
+## skb.dosen | Kurikulum dan pembelajaran
+Capaian pembelajaran, kegiatan belajar, dan penilaian harus saling mendukung. Prinsip ini dikenal sebagai ….
+- kurikulum tersembunyi
+- kebebasan akademik
+- otonomi kampus
+* keselarasan konstruktif
+- penilaian acuan norma
+> Bila capaiannya merancang, mahasiswa perlu berlatih merancang dan dinilai dari rancangannya, bukan dari hafalan.
+
+## skb.dosen | Kurikulum dan pembelajaran
+Pengalaman kerja seseorang diakui sebagai bagian dari capaian belajar untuk melanjutkan kuliah. Mekanisme ini disebut ….
+- alih jenjang otomatis
+- semester pendek
+* rekognisi pembelajaran lampau
+- beasiswa prestasi
+- kuliah umum
+> Pengakuan dilakukan melalui asesmen bukti kemampuan, bukan sekadar lama bekerja.
+
+## skb.dosen | Kurikulum dan pembelajaran
+Mahasiswa menelaah kejadian nyata sebuah perusahaan, mendiskusikan pilihannya, dan mempertahankan keputusannya. Metode ini disebut ….
+- ujian lisan
+- tutorial mandiri
+- kuliah tamu
+* metode kasus
+- praktikum resep
+> Metode kasus melatih analisis dan pengambilan keputusan. Dosen berperan memandu diskusi.
+
+## skb.dosen | Kurikulum dan pembelajaran
+Kelas berisi 120 mahasiswa. Cara yang paling efektif agar mereka tetap aktif adalah ….
+- memperpanjang ceramah
+- melarang pertanyaan sampai akhir
+- mengurangi waktu istirahat
+- membacakan salindia kata demi kata
+* menyisipkan pertanyaan singkat yang dijawab bersama pasangan atau lewat gawai
+> Kegiatan singkat setiap 10 sampai 15 menit menjaga perhatian dan menunjukkan bagian yang belum dipahami.
+
+## skb.dosen | Kurikulum dan pembelajaran
+Nilai akhir terdiri atas tugas 30 persen, proyek 40 persen, dan ujian 30 persen. Mahasiswa memperoleh 80, 85, dan 70. Nilai akhirnya adalah ….
+- 81
+- 78
+- 80
+- 77
+* 79
+> 0,3 × 80 + 0,4 × 85 + 0,3 × 70 = 24 + 34 + 21 = 79.
+
+## skb.dosen | Metodologi penelitian
+Untuk memperkuat kepercayaan data kualitatif, peneliti membandingkan hasil wawancara, pengamatan, dan dokumen. Teknik ini disebut ….
+- interpolasi
+- regresi
+- randomisasi
+- standardisasi
+* triangulasi
+> Triangulasi dapat dilakukan dengan sumber, metode, waktu, atau peneliti yang berbeda.
+
+## skb.dosen | Metodologi penelitian
+Peneliti menggabungkan hasil banyak penelitian kuantitatif secara statistik untuk memperoleh satu kesimpulan. Metode ini disebut ….
+- etnografi
+* metaanalisis
+- studi kasus
+- analisis wacana
+- penelitian tindakan
+> Metaanalisis menghitung ukuran pengaruh gabungan. Tinjauan sistematis dapat dilakukan tanpa penggabungan statistik.
+
+## skb.dosen | Metodologi penelitian
+Guru dipilih sebagai informan karena dianggap paling memahami masalah yang diteliti. Teknik pemilihan ini disebut ….
+* purposif
+- berstrata
+- klaster
+- sistematis
+- acak sederhana
+> Pada pemilihan purposif, informan dipilih berdasarkan pertimbangan tertentu yang harus dijelaskan peneliti.
+
+## skb.dosen | Metodologi penelitian
+Pengaruh metode belajar terhadap nilai ternyata berbeda antara mahasiswa kelas pagi dan kelas malam. Waktu kelas berperan sebagai variabel ….
+* moderator
+- pengganggu yang diabaikan
+- terikat
+- kontrol yang tetap
+- bebas utama
+> Variabel moderator mengubah kuat atau lemahnya hubungan antara variabel bebas dan variabel terikat.
+
+## skb.dosen | Metodologi penelitian
+Penelitian yang memadukan data angka dan data wawancara dalam satu rancangan disebut penelitian ….
+- murni kuantitatif
+- historis
+- kepustakaan
+* metode campuran
+- eksperimen semu
+> Kedua jenis data saling melengkapi: angka menunjukkan pola, wawancara menjelaskan sebabnya.
+
+## skb.dosen | Metodologi penelitian
+Lima artikel seorang dosen dikutip 10, 8, 5, 4, dan 1 kali. Indeks-h dosen itu adalah ….
+- 3
+- 1
+* 4
+- 10
+- 5
+> Ada empat artikel yang masing-masing dikutip sedikitnya empat kali, tetapi tidak ada lima artikel yang masing-masing dikutip lima kali.
+
+## skb.dosen | Metodologi penelitian
+Hasil uji menunjukkan nilai p = 0,04, tetapi selisih rata-rata kedua kelompok hanya 0,3 poin dari skala 100. Penafsiran yang paling tepat adalah ….
+* perbedaannya signifikan secara statistik, tetapi manfaat praktisnya kecil
+- tidak ada perbedaan sama sekali
+- hipotesis nol harus diterima
+- perbedaannya pasti penting bagi kebijakan
+- penelitiannya pasti salah
+> Nilai p tidak menunjukkan besarnya pengaruh. Ukuran pengaruh dan konteksnya perlu ikut dilaporkan.
+
+## skb.dosen | Integritas dan publikasi
+Peneliti mengubah beberapa angka hasil percobaan agar sesuai dengan hipotesisnya. Pelanggaran ini disebut ….
+- pengajuan jamak
+- kutipan langsung
+- kepengarangan tidak sah
+- plagiarisme
+* falsifikasi
+> Falsifikasi memanipulasi data yang ada. Fabrikasi mengarang data yang tidak pernah ada.
+
+## skb.dosen | Integritas dan publikasi
+Satu penelitian dipecah menjadi banyak artikel kecil yang isinya hampir sama demi menambah jumlah publikasi. Praktik ini dikenal sebagai ….
+- akses terbuka
+- tinjauan sejawat
+* pemecahan publikasi (salami slicing)
+- ralat
+- replikasi
+> Praktik itu menyesatkan pembaca karena bukti terlihat lebih banyak daripada sebenarnya.
+
+## skb.dosen | Integritas dan publikasi
+Pada tinjauan sejawat dengan sistem tersamar ganda, ….
+- identitas keduanya diumumkan
+* penulis dan penelaah tidak saling mengetahui identitas
+- naskah ditelaah dua kali oleh orang yang sama
+- hanya penelaah yang mengetahui penulis
+- hanya penulis yang mengetahui penelaah
+> Penyamaran ganda mengurangi pengaruh nama, jabatan, atau lembaga terhadap penilaian.
+
+## skb.dosen | Integritas dan publikasi
+Kesalahan besar ditemukan pada artikel yang sudah terbit sehingga kesimpulannya tidak dapat dipercaya. Tindakan jurnal yang tepat adalah ….
+- menggantinya diam-diam
+- menghapusnya tanpa keterangan
+- menerbitkan artikel lain dari penulis yang sama
+* menarik artikel itu dengan pemberitahuan resmi
+- menunggu sampai pembaca lupa
+> Penarikan (retraksi) yang terbuka mencegah hasil yang keliru terus dikutip.
+
+## skb.dosen | Integritas dan publikasi
+Mahasiswa memakai kecerdasan buatan untuk memperbaiki tata bahasa naskahnya. Sikap yang sesuai dengan integritas akademik adalah ….
+- menyerahkan seluruh penulisan kepada alat itu
+- mencantumkan kecerdasan buatan sebagai penulis utama
+- merahasiakannya agar tidak dicurigai
+* menyatakan pemakaiannya sesuai aturan kampus atau jurnal dan tetap bertanggung jawab atas isinya
+- memakai kutipan yang dibuat alat itu tanpa memeriksanya
+> Alat tidak dapat bertanggung jawab atas isi. Keterbukaan dan pemeriksaan oleh penulis tetap diperlukan.
+
+## skb.dosen | Integritas dan publikasi
+Lisensi Creative Commons BY pada sebuah artikel mengizinkan pembaca ….
+- membacanya hanya sekali
+- memakainya tanpa menyebut sumber
+- mengaku sebagai penulisnya
+- memakainya hanya setelah membayar
+* memakai dan membagikannya asalkan menyebut penciptanya
+> BY berarti atribusi. Tambahan NC melarang pemakaian komersial dan ND melarang perubahan.
+
+## skb.dosen | Pengabdian dan mutu
+Pelindungan paten di Indonesia diberikan selama … sejak tanggal penerimaan permohonan.
+- 10 tahun
+- 70 tahun
+- 5 tahun
+- 50 tahun
+* 20 tahun
+> Paten sederhana dilindungi 10 tahun. Hak cipta karya tulis berlaku seumur hidup pencipta ditambah 70 tahun.
+
+## skb.dosen | Pengabdian dan mutu
+Dosen menemukan alat pengering padi yang murah. Agar bermanfaat luas, langkah yang paling tepat setelah pengujian adalah ….
+- menerbitkannya tanpa mempertimbangkan pelindungan
+- menyimpan alat itu di laboratorium
+- menunggu perusahaan datang sendiri
+- menjual satu alat kepada petani terdekat
+* melindungi kekayaan intelektualnya dan menggandeng mitra untuk memproduksinya
+> Hilirisasi menghubungkan hasil penelitian dengan pemakainya. Pelindungan sebaiknya diurus sebelum dipublikasikan.
+
+## skb.dosen | Pengabdian dan mutu
+Dalam siklus PPEPP, hasil evaluasi dipakai untuk mengendalikan pelaksanaan standar, lalu ….
+* meningkatkan standar tersebut
+- mengulang evaluasi tanpa tindakan
+- mengganti nama standar
+- menghapus standar tersebut
+- merahasiakan hasilnya
+> PPEPP adalah penetapan, pelaksanaan, evaluasi, pengendalian, dan peningkatan standar.
+
+## skb.dosen | Pengabdian dan mutu
+Seorang mahasiswi melaporkan pelecehan oleh staf kampus kepada dosennya. Langkah dosen yang tepat adalah ….
+- menyebarkan ceritanya agar pelaku jera
+* mendengarkannya, menjaga kerahasiaannya, dan membantunya melapor ke satuan tugas kampus
+- memintanya berdamai demi nama baik kampus
+- menanyakan cara berpakaiannya
+- menyarankannya cuti kuliah
+> Korban perlu merasa aman dan dipercaya. Satuan tugas kampus menangani laporan dan pemulihannya.
+
+## skb.dosen | Pengabdian dan mutu
+Mahasiswa bimbingan tidak pernah datang selama dua bulan. Tindakan dosen pembimbing yang paling membantu adalah ….
+* menghubunginya, menanyakan kendala, dan menyepakati target kecil dengan jadwal tetap
+- mengumumkan namanya di papan pengumuman
+- menulis sebagian skripsinya
+- mengganti pembimbing tanpa memberi tahu
+- menunggu sampai masa studinya habis
+> Hambatan skripsi sering berupa rasa takut atau masalah pribadi. Target kecil membuatnya kembali bergerak.

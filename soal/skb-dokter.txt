@@ -1,0 +1,379 @@
+# SiapCPNS — latihan SKB dokter (42 soal).
+
+## skb.dokter | Etika dan hukum kedokteran
+Menurut UU Nomor 17 Tahun 2023 tentang Kesehatan, surat tanda registrasi (STR) tenaga medis berlaku ….
+- 5 tahun
+- 10 tahun
+- 3 tahun
+* seumur hidup
+- 1 tahun
+> STR berlaku seumur hidup, sedangkan surat izin praktik (SIP) berlaku 5 tahun dan dapat diperpanjang.
+
+## skb.dokter | Etika dan hukum kedokteran
+Pasien dewasa yang sadar menolak operasi setelah memahami manfaat dan risikonya. Dokter menghormati keputusan itu berdasarkan prinsip ….
+- keadilan
+- kerahasiaan
+* otonomi
+- tidak merugikan
+- solidaritas
+> Empat prinsip dasar bioetika adalah otonomi, berbuat baik, tidak merugikan, dan keadilan.
+
+## skb.dokter | Etika dan hukum kedokteran
+Korban kecelakaan tidak sadar, tidak ada keluarga, dan membutuhkan tindakan segera untuk menyelamatkan nyawanya. Dokter sebaiknya ….
+- menunggu keluarga datang untuk menandatangani persetujuan
+- merujuknya tanpa pertolongan
+- menunda sampai pasien sadar
+- meminta persetujuan polisi lebih dulu
+* melakukan tindakan penyelamatan dan mencatatnya di rekam medis
+> Dalam keadaan gawat darurat, tindakan penyelamatan boleh dilakukan tanpa persetujuan tertulis. Penjelasan diberikan setelah pasien sadar atau keluarganya datang.
+
+## skb.dokter | Etika dan hukum kedokteran
+Atasan seorang pasien menelepon dokter untuk menanyakan penyakit pegawainya. Sikap dokter yang tepat adalah ….
+- menjelaskan diagnosisnya karena atasan berkepentingan
+- mengirim salinan rekam medis
+* menolak memberi keterangan tanpa persetujuan pasien
+- meminta atasan menanyakan kepada perawat
+- memberi tahu nama obatnya saja
+> Rahasia kedokteran hanya dapat dibuka atas persetujuan pasien atau alasan yang diatur hukum.
+
+## skb.dokter | Etika dan hukum kedokteran
+Pernyataan yang benar tentang rekam medis adalah ….
+- boleh dihapus bila ada kesalahan tulis
+- seluruhnya milik dokter yang memeriksa
+- hanya dibuat untuk pasien rawat inap
+* isinya milik pasien, sedangkan dokumennya milik fasilitas pelayanan kesehatan
+- boleh dibaca semua pegawai rumah sakit
+> Kesalahan dikoreksi tanpa menghilangkan catatan sebelumnya. Aksesnya dibatasi pada petugas yang berkepentingan.
+
+## skb.dokter | Kegawatdaruratan
+Urutan penilaian awal pasien trauma adalah ….
+- sirkulasi, pajanan, jalan napas, kesadaran, pernapasan
+- pajanan, kesadaran, sirkulasi, pernapasan, jalan napas
+- kesadaran, sirkulasi, pajanan, pernapasan, jalan napas
+- pernapasan, jalan napas, pajanan, sirkulasi, kesadaran
+* jalan napas, pernapasan, sirkulasi, kesadaran, pajanan
+> Urutan ABCDE mendahulukan masalah yang paling cepat mengancam nyawa.
+
+## skb.dokter | Kegawatdaruratan
+Pada resusitasi jantung paru orang dewasa oleh satu penolong, perbandingan kompresi dada dan napas bantuan adalah ….
+- 50 : 2
+- 5 : 1
+- 15 : 1
+* 30 : 2
+- 15 : 2
+> Kompresi dilakukan 100–120 kali per menit dengan kedalaman 5–6 cm dan membiarkan dada mengembang penuh.
+
+## skb.dokter | Kegawatdaruratan
+Beberapa menit setelah suntikan antibiotik, pasien sesak, bengkak di bibir, dan tekanan darahnya turun. Obat pertama yang harus diberikan adalah ….
+- antihistamin tablet
+- insulin
+- parasetamol
+* epinefrin intramuskular
+- antasida
+> Epinefrin adalah terapi lini pertama anafilaksis. Antihistamin dan kortikosteroid hanya tambahan.
+
+## skb.dokter | Kegawatdaruratan
+Pasien membuka mata ketika dipanggil, menjawab dengan bingung, dan menunjuk letak nyeri ketika dirangsang. Nilai Glasgow Coma Scale-nya adalah ….
+- 9
+- 11
+- 10
+- 13
+* 12
+> Membuka mata terhadap suara 3, bicara bingung 4, dan melokalisasi nyeri 5. Jumlahnya 12.
+
+## skb.dokter | Kegawatdaruratan
+Pada triase bencana, pasien dengan ancaman nyawa yang masih mungkin diselamatkan diberi label berwarna ….
+- hitam
+- kuning
+- hijau
+- putih
+* merah
+> Merah ditangani pertama, kuning dapat menunggu sebentar, hijau luka ringan, dan hitam meninggal atau tidak tertolong.
+
+## skb.dokter | Kegawatdaruratan
+Mulut seorang pria mendadak mencong, lengan kanannya lemah, dan bicaranya pelo sejak satu jam lalu. Tindakan yang paling tepat adalah ….
+- menunggu apakah gejalanya hilang
+* segera merujuk ke rumah sakit yang dapat melakukan pencitraan otak dan mencatat waktu mulainya gejala
+- memijat lengannya
+- memintanya beristirahat dan kontrol besok
+- memberinya makan dan minum
+> Stroke adalah kegawatan yang bergantung waktu. Waktu mulai gejala menentukan pilihan pengobatan.
+
+## skb.dokter | Kegawatdaruratan
+Penderita diabetes ditemukan tidak sadar dengan gula darah 38 mg/dL. Penanganan yang tepat di fasilitas kesehatan adalah ….
+- memberikan insulin
+* memberikan dekstrosa intravena
+- memberikan obat penurun tekanan darah
+- menyuapinya air gula
+- menunggu hasil HbA1c
+> Pasien tidak sadar tidak boleh diberi apa pun lewat mulut karena berisiko tersedak.
+
+## skb.dokter | Penyakit menular
+Pemeriksaan awal yang dianjurkan untuk menegakkan diagnosis tuberkulosis paru di Indonesia adalah ….
+* tes cepat molekuler dahak
+- foto kepala
+- tes alergi kulit
+- pemeriksaan urine
+- ultrasonografi perut
+> Tes cepat molekuler mendeteksi kuman sekaligus kekebalan terhadap rifampisin. Bila tidak tersedia, dipakai pemeriksaan mikroskopis.
+
+## skb.dokter | Penyakit menular
+Pengobatan tahap awal tuberkulosis sensitif obat berlangsung dua bulan dengan ….
+- isoniazid dan vitamin C
+- rifampisin saja
+- klorokuin dan primakuin
+* rifampisin, isoniazid, pirazinamid, dan etambutol
+- amoksisilin dan parasetamol
+> Tahap lanjutannya memakai rifampisin dan isoniazid selama empat bulan. Pengobatan yang terputus memicu kekebalan obat.
+
+## skb.dokter | Penyakit menular
+Tanda bahaya pada pasien demam berdarah dengue yang mengharuskan perawatan segera adalah ….
+- bersin dan mata gatal
+- pegal di satu lengan
+- demam hari pertama tanpa keluhan lain
+- nafsu makan membaik
+* nyeri perut hebat, muntah terus-menerus, dan perdarahan gusi
+> Masa kritis sering terjadi ketika demam turun, sekitar hari ketiga sampai ketujuh.
+
+## skb.dokter | Penyakit menular
+Pemeriksaan baku untuk memastikan malaria adalah ….
+* sediaan darah tepi secara mikroskopis
+- kultur dahak
+- pemeriksaan tinja
+- tes pendengaran
+- foto dada
+> Tetes tebal menemukan parasit, sedangkan sediaan tipis membantu menentukan jenisnya.
+
+## skb.dokter | Penyakit menular
+Setelah banjir, seorang petani mengalami demam, nyeri betis hebat, dan mata merah. Penyakit yang perlu dicurigai adalah ….
+- hipertensi
+- gondok
+- asma
+- gastritis
+* leptospirosis
+> Kumannya berasal dari air yang tercemar air seni tikus dan masuk melalui luka atau selaput lendir.
+
+## skb.dokter | Penyakit menular
+Seorang anak digigit anjing yang tidak dikenal. Tindakan pertama yang paling penting adalah ….
+- memberi obat penenang
+- menutup luka dengan tanah
+- menjahit luka rapat-rapat
+- menunggu apakah anjingnya mati
+* mencuci luka dengan sabun dan air mengalir selama 15 menit
+> Pencucian luka menurunkan risiko rabies. Setelah itu dinilai kebutuhan vaksin dan serum antirabies.
+
+## skb.dokter | Penyakit tidak menular
+Pada pengukuran berulang di klinik, hipertensi ditegakkan bila tekanan darah mencapai sekurang-kurangnya ….
+* 140/90 mmHg
+- 180/120 mmHg
+- 120/80 mmHg
+- 110/70 mmHg
+- 130/70 mmHg
+> Diagnosis tidak ditegakkan dari satu kali pengukuran, kecuali bila tekanan sangat tinggi dan disertai kerusakan organ.
+
+## skb.dokter | Penyakit tidak menular
+Hasil pemeriksaan yang memenuhi kriteria diabetes melitus adalah ….
+- gula darah sewaktu 120 mg/dL
+- gula darah puasa 105 mg/dL
+- gula darah puasa 95 mg/dL
+- HbA1c 5,2 persen
+* gula darah puasa 130 mg/dL
+> Kriteria: gula darah puasa ≥126 mg/dL, HbA1c ≥6,5 persen, atau gula darah sewaktu ≥200 mg/dL dengan gejala khas.
+
+## skb.dokter | Penyakit tidak menular
+Perokok berat batuk berdahak bertahun-tahun dan sesak ketika beraktivitas. Pemeriksaan yang memastikan penyakit paru obstruktif kronik adalah ….
+- tes golongan darah
+- elektrokardiografi
+* spirometri
+- pemeriksaan mata
+- foto perut
+> Pada PPOK, rasio FEV1/FVC setelah bronkodilator kurang dari 0,7.
+
+## skb.dokter | Kesehatan anak
+Imunisasi yang diberikan segera setelah bayi lahir, sebaiknya dalam 24 jam pertama, adalah ….
+- campak-rubela
+- influenza
+- tetanus dosis penguat
+- HPV
+* hepatitis B
+> Dosis awal hepatitis B mencegah penularan dari ibu ke bayi.
+
+## skb.dokter | Kesehatan anak
+Air susu ibu eksklusif dianjurkan sampai bayi berusia ….
+- 9 bulan
+- 12 bulan
+* 6 bulan
+- 4 bulan
+- 2 bulan
+> Setelah 6 bulan bayi mendapat makanan pendamping, dan ASI diteruskan sampai 2 tahun atau lebih.
+
+## skb.dokter | Kesehatan anak
+Seorang balita disebut pendek (stunting) bila panjang atau tinggi badan menurut umurnya berada ….
+- sama dengan median
+- di bawah tinggi saudaranya
+* di bawah −2 simpangan baku standar WHO
+- di atas +2 simpangan baku
+- di bawah rata-rata kelasnya
+> Stunting mencerminkan kekurangan gizi dan infeksi berulang yang berlangsung lama, terutama pada 1.000 hari pertama kehidupan.
+
+## skb.dokter | Kesehatan anak
+Anak diare tampak sangat lemas, matanya cekung, dan tidak dapat minum. Penanganan yang tepat adalah ….
+- menghentikan ASI
+- memberikan antibiotik lalu memulangkannya
+- menunggu sampai ia mau minum
+* memberikan cairan intravena segera
+- memberikan obat antimuntah saja
+> Tanda itu menunjukkan dehidrasi berat. Pada diare tanpa dehidrasi berat diberikan oralit dan zink.
+
+## skb.dokter | Kesehatan anak
+Anak berusia 2 tahun batuk dan demam dengan frekuensi napas 48 kali per menit tanpa tarikan dinding dada. Klasifikasi yang sesuai adalah ….
+- batuk bukan pneumonia
+- pneumonia berat
+- asma berat
+* pneumonia
+- tuberkulosis
+> Batas napas cepat untuk usia 12 bulan sampai kurang dari 5 tahun adalah 40 kali per menit.
+
+## skb.dokter | Kesehatan anak
+Seorang anak kejang ketika demam tinggi di ruang tunggu. Pertolongan pertama yang benar adalah ….
+- memberinya minum
+- memegang erat tangan dan kakinya
+- memasukkan sendok ke mulutnya
+- menyiramnya dengan air es
+* memiringkan tubuhnya, menjauhkan benda berbahaya, dan mencatat lama kejang
+> Benda di mulut dapat menyebabkan cedera dan sumbatan. Kejang lebih dari lima menit membutuhkan obat antikejang.
+
+## skb.dokter | Kesehatan ibu
+Ibu hamil dianjurkan memeriksakan kehamilannya paling sedikit ….
+- 3 kali
+- 1 kali
+- 12 kali
+* 6 kali
+- 2 kali
+> Anjuran di Indonesia: satu kali pada trimester pertama, dua kali pada trimester kedua, dan tiga kali pada trimester ketiga, dengan sedikitnya dua kali diperiksa dokter.
+
+## skb.dokter | Kesehatan ibu
+Hari pertama haid terakhir seorang ibu adalah 10 Mei 2026 dengan siklus teratur 28 hari. Taksiran persalinannya adalah ….
+- 17 Maret 2027
+- 17 Januari 2027
+- 3 Februari 2027
+- 10 Februari 2027
+* 17 Februari 2027
+> Rumus Naegele: tanggal ditambah 7, bulan dikurangi 3, dan tahun ditambah 1.
+
+## skb.dokter | Kesehatan ibu
+Pada kehamilan 32 minggu, tekanan darah ibu 150/100 mmHg dan protein urinenya positif dua. Diagnosis yang paling mungkin adalah ….
+- anemia
+- diabetes gestasional
+* preeklamsia
+- plasenta previa
+- hiperemesis
+> Preeklamsia muncul setelah usia kehamilan 20 minggu. Nyeri kepala hebat dan gangguan penglihatan menandakan keadaan berat.
+
+## skb.dokter | Kesehatan ibu
+Penyebab tersering perdarahan setelah persalinan adalah ….
+- radang payudara
+- tekanan darah rendah
+* rahim tidak berkontraksi dengan baik (atonia uteri)
+- infeksi saluran kemih
+- kurang tidur
+> Pencegahannya adalah manajemen aktif kala III, termasuk pemberian oksitosin segera setelah bayi lahir.
+
+## skb.dokter | Kesehatan masyarakat
+Jumlah kasus baru suatu penyakit selama satu tahun dibandingkan penduduk yang berisiko disebut ….
+- letalitas
+- prevalens
+* insidens
+- sensitivitas
+- rasio
+> Prevalens menghitung semua kasus, lama dan baru, pada satu waktu.
+
+## skb.dokter | Kesehatan masyarakat
+Dari 100 orang yang benar-benar sakit, sebuah tes menunjukkan hasil positif pada 90 orang. Sensitivitas tes itu adalah ….
+- 100 persen
+- 80 persen
+- 10 persen
+- 50 persen
+* 90 persen
+> Sensitivitas adalah kemampuan tes menemukan orang yang sakit. Spesifisitas adalah kemampuannya mengenali orang yang tidak sakit.
+
+## skb.dokter | Kesehatan masyarakat
+Dalam sebuah pesta, 120 orang makan ayam dan 30 di antaranya sakit. Angka serangan (attack rate) kelompok itu adalah ….
+- 30 persen
+* 25 persen
+- 20 persen
+- 36 persen
+- 40 persen
+> 30 ÷ 120 × 100 persen. Angka ini dibandingkan dengan kelompok yang tidak makan ayam.
+
+## skb.dokter | Kesehatan masyarakat
+Risiko sakit pada perokok 30 per 100 dan pada bukan perokok 10 per 100. Risiko relatifnya adalah ….
+- 40
+- 20
+- 0,33
+- 2
+* 3
+> Risiko relatif = 30/100 ÷ 10/100 = 3. Perokok berisiko tiga kali lebih besar.
+
+## skb.dokter | Kesehatan masyarakat
+Pemeriksaan tekanan darah bagi orang yang merasa sehat termasuk pencegahan ….
+- primordial
+- tersier
+- kuratif
+- primer
+* sekunder
+> Penapisan menemukan penyakit lebih dini. Imunisasi termasuk pencegahan primer, dan rehabilitasi termasuk pencegahan tersier.
+
+## skb.dokter | Kesehatan masyarakat
+Suhu penyimpanan yang dianjurkan untuk sebagian besar vaksin program di puskesmas adalah ….
+- 10–15 °C
+- −20 °C
+- 0–1 °C
+* 2–8 °C
+- 25–30 °C
+> Vaksin yang mengandung adjuvan rusak bila membeku. Suhu dicatat dua kali sehari.
+
+## skb.dokter | Kesehatan masyarakat
+Puskesmas menyelenggarakan dua jenis upaya kesehatan tingkat pertama, yaitu ….
+- upaya swasta dan upaya negeri
+* upaya kesehatan masyarakat dan upaya kesehatan perseorangan
+- upaya penelitian dan upaya pendidikan
+- upaya asuransi dan upaya farmasi
+- upaya bedah dan upaya jiwa
+> Puskesmas mengutamakan promosi dan pencegahan di wilayah kerjanya, di samping melayani pasien.
+
+## skb.dokter | Kesehatan masyarakat
+Dalam satu minggu, jumlah kasus campak di sebuah kecamatan melonjak dari 1 menjadi 14. Tindakan pertama puskesmas adalah ….
+- menunggu laporan bulanan
+* melaporkannya dalam 24 jam dan melakukan penyelidikan epidemiologi
+- membagikan antibiotik kepada semua warga
+- menutup semua sekolah tanpa penyelidikan
+- merahasiakan data itu
+> Kewaspadaan dini dan laporan cepat memungkinkan penularan dihentikan, antara lain dengan imunisasi tambahan.
+
+## skb.dokter | Keselamatan pasien
+Sebelum memberikan obat, petugas mencocokkan nama dan tanggal lahir pasien. Tindakan ini bertujuan ….
+- mengetahui alamat pasien
+- menghitung usia pasien
+* memastikan identitas pasien benar
+- mempercepat antrean
+- melengkapi laporan keuangan
+> Identifikasi dengan sedikitnya dua penanda adalah sasaran keselamatan pasien yang pertama. Nomor kamar tidak dipakai sebagai penanda.
+
+## skb.dokter | Keselamatan pasien
+Cara paling efektif dan murah untuk mencegah penularan infeksi di fasilitas kesehatan adalah ….
+- pemakaian sarung tangan yang sama sepanjang hari
+- penyemprotan pewangi
+- pembatasan jumlah pasien
+* kebersihan tangan
+- pemakaian antibiotik untuk semua pasien
+> Tangan dibersihkan pada lima saat, antara lain sebelum menyentuh pasien dan setelah terkena cairan tubuh.
+
+## skb.dokter | Keselamatan pasien
+Dokter hampir memberikan obat kepada pasien yang salah, tetapi kesalahan itu diketahui sebelum obat diminum. Kejadian ini disebut ….
+- efek samping obat
+- malapraktik berat
+- kejadian tidak diharapkan
+* kejadian nyaris cedera
+- kejadian sentinel
+> Kejadian nyaris cedera tetap dilaporkan supaya penyebabnya diperbaiki sebelum menimbulkan korban.

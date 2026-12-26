@@ -1,4 +1,4 @@
-# SiapCPNS — latihan SKB prakom (38 soal).
+# SiapCPNS — latihan SKB prakom (73 soal).
 
 ## skb.prakom | Dasar teknologi informasi
 Satuan informasi terkecil dalam komputer yang bernilai 0 atau 1 disebut ….
@@ -342,3 +342,318 @@ Layanan komputasi awan yang menyediakan aplikasi siap pakai lewat peramban terma
 * SaaS
 - LAN
 > IaaS menyediakan server dan jaringan, sedangkan PaaS menyediakan lingkungan untuk membangun aplikasi.
+
+## skb.prakom | Dasar teknologi informasi
+Bilangan oktal 17 sama dengan bilangan desimal ….
+- 23
+- 17
+- 13
+* 15
+- 14
+> 1 × 8 + 7 = 15.
+
+## skb.prakom | Dasar teknologi informasi
+Hasil operasi biner 1010 AND 1100 adalah ….
+- 1110
+* 1000
+- 1100
+- 1010
+- 0110
+> AND menghasilkan 1 hanya bila kedua bitnya 1. Yang sama-sama 1 hanya bit paling kiri.
+
+## skb.prakom | Dasar teknologi informasi
+Dibandingkan harddisk, SSD umumnya lebih cepat karena ….
+- memakai cakram magnetik ganda
+- hanya dapat dibaca
+- selalu berkapasitas lebih besar
+- datanya hilang saat dimatikan
+* tidak memiliki bagian mekanis yang berputar
+> SSD menyimpan data di memori kilat sehingga tidak menunggu piringan berputar dan jarum bergerak.
+
+## skb.prakom | Dasar teknologi informasi
+Memori kecil yang sangat cepat di dekat prosesor dan menyimpan data yang sering dipakai disebut ….
+- BIOS
+* cache
+- swap
+- harddisk
+- register geser
+> Cache mengurangi waktu prosesor menunggu data dari RAM.
+
+## skb.prakom | Dasar teknologi informasi
+Perangkat lunak yang kode sumbernya boleh dilihat, diubah, dan disebarkan sesuai lisensinya disebut ….
+* sumber terbuka
+- malware
+- bajakan
+- shareware
+- perangkat tegar
+> Contohnya Linux dan PostgreSQL. Sumber terbuka tetap memiliki lisensi yang harus dipatuhi.
+
+## skb.prakom | Jaringan komputer
+Panjang alamat IPv6 adalah … bit.
+- 48
+* 128
+- 32
+- 64
+- 256
+> IPv4 berukuran 32 bit. Alamat MAC berukuran 48 bit.
+
+## skb.prakom | Jaringan komputer
+Layanan yang membagikan alamat IP secara otomatis kepada perangkat di jaringan adalah ….
+- SMTP
+- DNS
+- SNMP
+- FTP
+* DHCP
+> DHCP juga dapat membagikan gateway dan server DNS.
+
+## skb.prakom | Jaringan komputer
+Port bawaan untuk akses jarak jauh yang aman dengan SSH adalah ….
+- 80
+* 22
+- 21
+- 443
+- 25
+> Port 21 dipakai FTP, 25 SMTP, 80 HTTP, dan 443 HTTPS.
+
+## skb.prakom | Jaringan komputer
+Jumlah alamat host yang dapat dipakai pada jaringan dengan prefiks /27 adalah ….
+- 14
+* 30
+- 126
+- 62
+- 32
+> Tersisa 5 bit untuk host: 2⁵ − 2 = 30. Dua alamat dipakai untuk jaringan dan siaran.
+
+## skb.prakom | Jaringan komputer
+Pegawai keuangan dan tamu memakai switch yang sama, tetapi jaringannya harus terpisah. Teknologi yang tepat adalah ….
+- repeater
+- DNS
+* VLAN
+- NAT
+- kabel yang lebih panjang
+> VLAN membagi satu switch menjadi beberapa jaringan logis yang terpisah.
+
+## skb.prakom | Jaringan komputer
+Banyak komputer di kantor memakai satu alamat IP publik untuk mengakses internet. Teknik yang dipakai adalah ….
+* NAT
+- VLAN
+- DHCP
+- ARP
+- RAID
+> Network Address Translation mengganti alamat privat dengan alamat publik ketika paket keluar.
+
+## skb.prakom | Jaringan komputer
+Pegawai perlu membuka aplikasi internal dari rumah lewat jalur terenkripsi. Solusi yang paling sesuai adalah ….
+- hub
+* VPN
+- proksi gratis
+- Bluetooth
+- FTP
+> VPN membuat terowongan terenkripsi antara perangkat pegawai dan jaringan kantor.
+
+## skb.prakom | Basis data
+Kolom pada sebuah tabel yang merujuk ke kunci utama tabel lain disebut ….
+- pemicu
+- kunci kandidat
+* kunci tamu (foreign key)
+- indeks
+- tampilan (view)
+> Kunci tamu menjaga integritas referensial, misalnya id_unit pada tabel pegawai.
+
+## skb.prakom | Basis data
+Perintah SQL yang menampilkan jumlah pegawai untuk setiap unit kerja adalah ….
+- GROUP pegawai BY unit
+- SELECT unit, COUNT(*) FROM pegawai ORDER BY unit
+- SELECT unit FROM pegawai WHERE COUNT(*)
+* SELECT unit, COUNT(*) FROM pegawai GROUP BY unit
+- SELECT COUNT(unit) FROM pegawai
+> GROUP BY mengelompokkan baris berdasarkan unit, lalu COUNT menghitung baris pada setiap kelompok.
+
+## skb.prakom | Basis data
+Semua pegawai harus tampil, termasuk yang belum memiliki data pelatihan. Penggabungan tabel yang tepat adalah ….
+- UNION kedua tabel
+- CROSS JOIN kedua tabel
+- DELETE pada tabel pelatihan
+* LEFT JOIN dari tabel pegawai ke tabel pelatihan
+- INNER JOIN kedua tabel
+> INNER JOIN membuang pegawai yang tidak punya pasangan. LEFT JOIN tetap menampilkannya dengan nilai kosong.
+
+## skb.prakom | Basis data
+Indeks pada kolom yang sering dicari terutama berguna untuk ….
+- menghapus data ganda
+- membuat cadangan otomatis
+- mengurangi jumlah tabel
+* mempercepat pencarian data
+- mengenkripsi isi kolom
+> Indeks mempercepat pembacaan, tetapi sedikit memperlambat penambahan dan perubahan data.
+
+## skb.prakom | Basis data
+Sebuah aplikasi menyimpan dokumen dengan susunan kolom yang berbeda-beda. Jenis basis data yang paling luwes untuk itu adalah ….
+- lembar kerja
+- berkas teks tanpa format
+- basis data relasional tanpa tabel
+* basis data dokumen (NoSQL)
+- memori cache
+> Basis data dokumen, misalnya MongoDB, tidak mengharuskan semua data memiliki kolom yang sama.
+
+## skb.prakom | Pemrograman dan sistem informasi
+Struktur data dengan aturan masuk terakhir keluar pertama adalah ….
+- graf
+* tumpukan (stack)
+- larik
+- pohon biner
+- antrean
+> Contohnya fitur batalkan (undo): perubahan terakhir dibatalkan lebih dulu.
+
+## skb.prakom | Pemrograman dan sistem informasi
+Pencarian biner pada 1.000 data yang sudah terurut membutuhkan paling banyak sekitar … perbandingan.
+- 1.000
+* 10
+- 500
+- 2
+- 32
+> Setiap langkah membuang separuh data. Karena 2¹⁰ = 1.024, cukup sekitar 10 langkah.
+
+## skb.prakom | Pemrograman dan sistem informasi
+Kelas Guru dan Dosen mewarisi atribut nama dan NIP dari kelas Pegawai. Konsep pemrograman berorientasi objek ini disebut ….
+- abstraksi data
+- enkapsulasi
+- polimorfisme
+* pewarisan (inheritance)
+- rekursi
+> Enkapsulasi menyembunyikan rincian, sedangkan polimorfisme membuat satu perintah berperilaku berbeda pada kelas yang berbeda.
+
+## skb.prakom | Pemrograman dan sistem informasi
+Alat yang mencatat riwayat perubahan kode dan memudahkan kerja banyak pemrogram adalah ….
+- Nmap
+- Wireshark
+* Git
+- Photoshop
+- Excel
+> Git menyimpan riwayat, cabang, dan penggabungan perubahan.
+
+## skb.prakom | Pemrograman dan sistem informasi
+Server membalas permintaan dengan kode status 404. Artinya, ….
+- server sedang diperbaiki
+- pengguna harus masuk lebih dulu
+- terjadi kesalahan di dalam server
+- permintaan berhasil
+* halaman atau sumber daya yang diminta tidak ditemukan
+> Kode 200 berarti berhasil, 401 perlu masuk, 500 kesalahan server, dan 503 layanan tidak tersedia.
+
+## skb.prakom | Pemrograman dan sistem informasi
+Setelah memperbaiki satu fitur, tim menguji ulang fitur lain untuk memastikan tidak ada yang rusak. Pengujian ini disebut pengujian ….
+- unit
+- beban
+- penetrasi
+* regresi
+- penerimaan
+> Pengujian regresi memastikan perubahan baru tidak merusak fungsi lama.
+
+## skb.prakom | Pemrograman dan sistem informasi
+Pada metode REST, perintah HTTP yang lazim dipakai untuk mengambil data tanpa mengubahnya adalah ….
+- POST
+- PUT
+- PATCH
+* GET
+- DELETE
+> POST membuat data baru, PUT dan PATCH mengubah, dan DELETE menghapus.
+
+## skb.prakom | Keamanan informasi
+Pegawai menerima surel yang meniru tampilan kantor dan meminta kata sandinya. Serangan ini disebut ….
+- DDoS
+- SQL injection
+- brute force
+* phishing
+- sniffing
+> Phishing menipu orang, bukan menembus sistem. Pencegahannya adalah memeriksa alamat pengirim dan tidak memasukkan kata sandi dari tautan.
+
+## skb.prakom | Keamanan informasi
+Malware mengenkripsi berkas korban dan meminta tebusan. Persiapan yang paling menentukan pemulihan adalah ….
+- kata sandi yang ditulis di kertas
+- mematikan pembaruan sistem
+* cadangan data yang terpisah dari jaringan dan pernah diuji
+- layar monitor yang lebih besar
+- uang tunai untuk tebusan
+> Cadangan yang terhubung ke jaringan dapat ikut terenkripsi. Cadangan yang tidak pernah diuji belum tentu dapat dipulihkan.
+
+## skb.prakom | Keamanan informasi
+Pengguna masuk dengan kata sandi dan kode dari ponselnya. Cara ini disebut ….
+- masuk tunggal
+- otorisasi terbuka
+* autentikasi multifaktor
+- enkripsi ganda
+- pencadangan ganda
+> Dua faktor yang berbeda, yaitu yang diketahui dan yang dimiliki, membuat kata sandi yang bocor tidak cukup.
+
+## skb.prakom | Keamanan informasi
+Dengan mengganti angka pada alamat “/berkas?id=105” menjadi 106, pengguna dapat membuka berkas orang lain. Kelemahan ini termasuk ….
+* kontrol akses yang rusak
+- serangan DDoS
+- kesalahan DNS
+- kegagalan cadangan
+- enkripsi yang terlalu kuat
+> Aplikasi harus memeriksa hak akses pada setiap permintaan, tidak cukup dengan menyembunyikan tautan.
+
+## skb.prakom | Keamanan informasi
+Perbedaan hash dan enkripsi adalah ….
+- enkripsi hanya untuk gambar, hash untuk teks
+- hash dapat dibaca siapa pun, enkripsi tidak dapat dibuka lagi
+- keduanya sama persis
+- hash membutuhkan kunci publik, enkripsi tidak
+* hash bersifat satu arah, sedangkan hasil enkripsi dapat dikembalikan dengan kunci
+> Hash dipakai untuk memeriksa keutuhan dan menyimpan kata sandi. Enkripsi dipakai untuk merahasiakan data.
+
+## skb.prakom | Keamanan informasi
+Laporan insiden diberi tanda TLP:RED. Artinya, laporan itu ….
+- boleh disebarkan di media sosial
+- tidak penting
+- sudah kedaluwarsa
+- boleh dibagikan ke seluruh organisasi
+* hanya untuk penerima yang disebut dan tidak boleh diteruskan
+> Traffic Light Protocol mengatur batas berbagi informasi. TLP:CLEAR boleh dibagikan tanpa batas.
+
+## skb.prakom | Keamanan informasi
+Skor kerentanan berdasarkan CVSS sebesar 9,8 termasuk tingkat ….
+- rendah
+- sedang
+* kritis
+- tinggi
+- informasional
+> Pada CVSS versi 3, rentang 9,0–10,0 adalah kritis, 7,0–8,9 tinggi, 4,0–6,9 sedang, dan 0,1–3,9 rendah.
+
+## skb.prakom | Tata kelola TI
+Kantor menyewa server virtual di awan dan mengatur sendiri sistem operasinya. Model layanan ini adalah ….
+- DaaS
+- PaaS
+- on-premise
+- SaaS
+* IaaS
+> Pada IaaS, penyedia mengurus perangkat keras. Pada PaaS, sistem operasi juga diurus penyedia.
+
+## skb.prakom | Tata kelola TI
+Menurut UU Pelindungan Data Pribadi, bila terjadi kegagalan pelindungan data, pengendali data wajib memberitahukannya secara tertulis paling lambat ….
+- 14 hari
+* 3 × 24 jam
+- 7 hari
+- 24 jam
+- 30 hari
+> Pemberitahuan disampaikan kepada subjek data dan lembaga. Isinya antara lain data yang terungkap serta upaya penanganannya.
+
+## skb.prakom | Tata kelola TI
+Kegiatan membuat ruang cadangan dan prosedur agar layanan tetap berjalan ketika pusat data utama terganggu disebut perencanaan ….
+* keberlangsungan layanan dan pemulihan bencana
+- desain antarmuka
+- kenaikan pangkat
+- pengadaan alat tulis
+- pemasaran digital
+> Dua ukuran pentingnya adalah RTO (lama pemulihan) dan RPO (banyaknya data yang boleh hilang).
+
+## skb.prakom | Tata kelola TI
+RPO sebuah aplikasi ditetapkan 4 jam. Artinya, ….
+- aplikasi berhenti setiap 4 jam
+* data yang hilang paling banyak dari 4 jam terakhir sebelum gangguan
+- pencadangan cukup sekali seminggu
+- hanya 4 orang yang boleh mengaksesnya
+- aplikasi harus pulih dalam 4 hari
+> RPO menentukan seberapa sering data dicadangkan. RTO menentukan seberapa cepat layanan harus pulih.

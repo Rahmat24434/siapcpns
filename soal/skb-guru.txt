@@ -1,4 +1,4 @@
-# SiapCPNS — latihan SKB guru (28 soal).
+# SiapCPNS — latihan SKB guru (59 soal).
 
 ## skb.guru | Kompetensi dan regulasi
 Empat kompetensi guru menurut UU Nomor 14 Tahun 2005 adalah pedagogik, kepribadian, sosial, dan ….
@@ -251,3 +251,282 @@ Sekelompok guru merancang pelajaran bersama, mengamati pelaksanaannya, dan memba
 - microteaching ujian
 - rapat dinas
 > Fokus lesson study adalah cara siswa belajar, bukan menilai guru yang mengajar.
+
+## skb.guru | Kompetensi dan regulasi
+Permendikdasmen Nomor 10 Tahun 2025 menetapkan delapan dimensi profil lulusan. Kelompok yang seluruhnya termasuk di dalamnya adalah ….
+- kecepatan, ketepatan, dan ketelitian
+* kewargaan, penalaran kritis, dan kesehatan
+- kepemimpinan, kewirausahaan, dan keuangan
+- keterampilan, kejuruan, dan kemahiran
+- kebugaran, kerapian, dan ketertiban
+> Dimensi lainnya adalah keimanan dan ketakwaan, kreativitas, kolaborasi, kemandirian, dan komunikasi.
+
+## skb.guru | Kompetensi dan regulasi
+Menurut UU Nomor 14 Tahun 2005, kualifikasi akademik minimum guru adalah ….
+* sarjana atau diploma empat
+- SMA dengan pengalaman 10 tahun
+- magister
+- diploma tiga
+- diploma dua
+> Selain kualifikasi akademik, guru wajib memiliki sertifikat pendidik, sehat jasmani dan rohani, serta mampu mewujudkan tujuan pendidikan nasional.
+
+## skb.guru | Kompetensi dan regulasi
+Di antara standar nasional pendidikan, standar yang menjadi acuan utama bagi pengembangan standar lainnya adalah ….
+- standar tenaga kependidikan
+* standar kompetensi lulusan
+- standar sarana dan prasarana
+- standar pengelolaan
+- standar pembiayaan
+> Standar isi, proses, penilaian, dan lainnya disusun agar lulusan mencapai kompetensi yang ditetapkan.
+
+## skb.guru | Kompetensi dan regulasi
+Guru membangun hubungan baik dengan orang tua dan warga sekitar sekolah. Kemampuan ini termasuk kompetensi ….
+- teknis
+- pedagogik
+- kepribadian
+- profesional
+* sosial
+> Kompetensi sosial menyangkut komunikasi dengan siswa, rekan, orang tua, dan masyarakat.
+
+## skb.guru | Perkembangan peserta didik
+Menurut Erikson, tugas perkembangan utama anak usia sekolah dasar adalah membangun ….
+* rasa mampu berkarya, bukan rasa rendah diri
+- keintiman dengan pasangan
+- kepuasan atas kehidupan yang dijalani
+- kepercayaan dasar kepada pengasuh
+- identitas diri yang utuh
+> Pada tahap ketekunan dan rendah diri, anak membutuhkan pengalaman berhasil. Pencarian identitas terjadi pada masa remaja.
+
+## skb.guru | Perkembangan peserta didik
+Siswa memahami pecahan dengan memotong kertas, lalu menggambar potongannya, dan akhirnya menulis lambangnya. Urutan ini sesuai dengan teori Bruner, yaitu ….
+- mengingat, memahami, menerapkan
+- asimilasi, akomodasi, ekuilibrasi
+- simbolik, ikonik, enaktif
+* enaktif, ikonik, simbolik
+- sensorimotor, praoperasional, formal
+> Belajar bergerak dari benda nyata, ke gambar, lalu ke lambang.
+
+## skb.guru | Perkembangan peserta didik
+Seorang siswa cerdas berbicara, tetapi terus tertukar membaca huruf b dan d meskipun sudah kelas tiga. Langkah guru yang tepat adalah ….
+- menyebutnya malas di depan kelas
+- memberinya tugas membaca dua kali lipat
+- membiarkannya karena akan hilang sendiri
+- memindahkannya ke kelas dua
+* mencatat kesulitannya dan mengajak orang tua berkonsultasi dengan ahli untuk memastikan kebutuhannya
+> Tanda itu dapat mengarah pada disleksia, tetapi hanya ahli yang dapat memastikannya. Dukungan dini sangat membantu.
+
+## skb.guru | Perkembangan peserta didik
+Siswa rajin membaca karena ingin tahu, bukan karena hadiah. Dorongan seperti ini disebut motivasi ….
+- negatif
+- ekstrinsik
+* intrinsik
+- sosial
+- sementara
+> Hadiah dapat memulai kebiasaan, tetapi rasa ingin tahu membuatnya bertahan.
+
+## skb.guru | Perencanaan pembelajaran
+Urutan tingkat berpikir dalam taksonomi Bloom hasil revisi dari yang paling rendah adalah ….
+- mengingat, memahami, menganalisis, menerapkan, mencipta, mengevaluasi
+- memahami, mengingat, menerapkan, mencipta, menganalisis, mengevaluasi
+* mengingat, memahami, menerapkan, menganalisis, mengevaluasi, mencipta
+- mencipta, mengevaluasi, menganalisis, menerapkan, memahami, mengingat
+- mengingat, menerapkan, memahami, mengevaluasi, menganalisis, mencipta
+> Tiga tingkat terakhir disebut keterampilan berpikir tingkat tinggi.
+
+## skb.guru | Perencanaan pembelajaran
+Guru menentukan tujuan akhir, lalu bukti ketercapaiannya, dan terakhir kegiatan belajarnya. Cara merancang seperti ini disebut ….
+- metode tanya jawab
+- hafalan bertahap
+- kurikulum tersembunyi
+- pembelajaran terprogram
+* perancangan mundur (backward design)
+> Merancang dari tujuan membuat setiap kegiatan benar-benar mendukung hasil yang diharapkan.
+
+## skb.guru | Perencanaan pembelajaran
+Tiga pengalaman belajar dalam pembelajaran mendalam adalah memahami, mengaplikasi, dan ….
+- menghafal
+- mengulang
+- meniru
+* merefleksi
+- menyalin
+> Pada tahap merefleksi, siswa menilai apa yang sudah dipelajari dan cara memperbaikinya.
+
+## skb.guru | Perencanaan pembelajaran
+Soal berikut yang mengukur keterampilan berpikir tingkat tinggi adalah ….
+- “Sebutkan tiga jenis sampah.”
+- “Apa kepanjangan dari 3R?”
+- “Tuliskan pengertian sampah organik.”
+* “Bandingkan dua cara mengurangi sampah di sekolahmu dan pilih yang terbaik beserta alasannya.”
+- “Siapa yang membersihkan kelas hari ini?”
+> Membandingkan dan memutuskan dengan alasan termasuk mengevaluasi. Pilihan lain hanya meminta ingatan.
+
+## skb.guru | Pelaksanaan pembelajaran
+Setiap anggota kelompok mempelajari bagian yang berbeda, berkumpul dengan ahli bagian yang sama, lalu kembali mengajari kelompoknya. Teknik ini disebut ….
+- kuis
+- demonstrasi
+- drill
+* jigsaw
+- ceramah
+> Pada jigsaw, setiap siswa bertanggung jawab karena kelompoknya bergantung pada bagiannya.
+
+## skb.guru | Pelaksanaan pembelajaran
+Setelah bertanya, guru sebaiknya memberi jeda beberapa detik sebelum menunjuk siswa. Manfaat utamanya adalah ….
+* lebih banyak siswa sempat berpikir dan jawabannya lebih lengkap
+- guru dapat memeriksa ponsel
+- jumlah pertanyaan berkurang
+- siswa yang cepat dapat menjawab berkali-kali
+- kelas menjadi sunyi sampai akhir
+> Waktu tunggu memberi kesempatan kepada siswa yang membutuhkan waktu lebih lama untuk menyusun jawaban.
+
+## skb.guru | Pelaksanaan pembelajaran
+Pada akhir pelajaran, siswa menulis satu hal yang dipahami dan satu hal yang masih membingungkan di selembar kertas kecil. Kegunaan utamanya bagi guru adalah ….
+- menilai kerapian tulisan
+* menentukan bagian yang perlu diulang pada pertemuan berikutnya
+- mengisi waktu sebelum bel
+- menggantikan ujian akhir
+- menentukan peringkat kelas
+> Tiket keluar (exit ticket) memberi gambaran cepat tentang pemahaman seluruh kelas.
+
+## skb.guru | Pelaksanaan pembelajaran
+Seorang guru mengajar kelas 3 dan kelas 4 sekaligus dalam satu ruangan karena jumlah gurunya terbatas. Pengelolaan ini disebut ….
+- pembelajaran jarak jauh
+- kelas unggulan
+- kelas percepatan
+- pertukaran pelajar
+* pembelajaran kelas rangkap
+> Kuncinya adalah tema yang dapat dipakai bersama, tugas mandiri yang jelas, dan bantuan antarsiswa.
+
+## skb.guru | Penilaian
+Nilai akhir dihitung dari tugas dengan bobot 40 persen dan ujian dengan bobot 60 persen. Siswa memperoleh nilai tugas 80 dan ujian 90. Nilai akhirnya adalah ….
+- 84
+- 85
+- 87
+- 88
+* 86
+> 0,4 × 80 + 0,6 × 90 = 32 + 54 = 86.
+
+## skb.guru | Penilaian
+Guru menyusun kisi-kisi agar soal mewakili seluruh materi yang diajarkan. Langkah ini terutama menjaga ….
+- tingkat kesukaran
+- jumlah halaman soal
+* validitas isi
+- kerahasiaan nilai
+- kecepatan memeriksa
+> Soal valid bila mengukur apa yang hendak diukur. Kisi-kisi menghubungkan soal dengan tujuan pembelajaran.
+
+## skb.guru | Penilaian
+Pilihan jawaban salah pada soal pilihan ganda disebut pengecoh. Pengecoh dikatakan berfungsi bila ….
+- jawabannya sebenarnya juga benar
+- lebih banyak dipilih siswa pandai
+- tidak dipilih seorang pun
+- panjangnya selalu berbeda dari kunci
+* dipilih oleh sebagian siswa, terutama yang belum menguasai materi
+> Pengecoh yang tidak pernah dipilih tidak membantu membedakan siswa dan sebaiknya diganti.
+
+## skb.guru | Penilaian
+Seorang siswa dinyatakan tuntas karena memenuhi kriteria yang ditetapkan, tanpa dibandingkan dengan teman-temannya. Penilaian ini memakai ….
+- acuan peringkat
+* acuan kriteria
+- acuan keberuntungan
+- acuan rata-rata kelas
+- acuan norma
+> Acuan norma menilai kedudukan siswa di dalam kelompoknya. Acuan kriteria menilai penguasaan tujuan.
+
+## skb.guru | Penilaian
+Siswa diminta membuat video cara mencuci tangan yang benar untuk adik kelasnya. Penilaian seperti ini disebut penilaian ….
+- baku nasional
+* autentik
+- sumatif tertulis
+- objektif tertutup
+- lisan spontan
+> Penilaian autentik memakai tugas yang menyerupai penggunaan pengetahuan dalam kehidupan nyata.
+
+## skb.guru | Karakter dan perlindungan anak
+Gerakan “Tujuh Kebiasaan Anak Indonesia Hebat” antara lain memuat kebiasaan ….
+- belanja hemat, menabung, dan berinvestasi
+- mendaki, bersepeda, dan memancing
+- mengaji, menari, dan berenang
+- bermain gim, menonton, dan tidur siang
+* bangun pagi, berolahraga, dan tidur cepat
+> Kebiasaan lainnya adalah beribadah, makan sehat dan bergizi, gemar belajar, dan bermasyarakat.
+
+## skb.guru | Karakter dan perlindungan anak
+Siswa mencoret meja. Tindakan yang mencerminkan disiplin positif adalah ….
+- memotong nilainya untuk semua mata pelajaran
+- mempermalukannya di grup orang tua
+- menyuruhnya berdiri di depan kelas seharian
+- mencoret mejanya di rumah sebagai balasan
+* memintanya membersihkan meja dan membicarakan alasan perbuatannya
+> Akibat yang berkaitan langsung dengan perbuatan mengajarkan tanggung jawab tanpa merendahkan.
+
+## skb.guru | Karakter dan perlindungan anak
+Guru ingin membagikan daftar nilai kelas di grup orang tua. Cara yang tepat adalah ….
+- meminta siswa membacakan nilainya di grup
+- memotret buku nilai dan membagikannya
+- mengunggah nilai terendah saja sebagai peringatan
+- mengunggah semua nilai agar terbuka
+* mengirim nilai setiap siswa hanya kepada orang tuanya
+> Nilai adalah data pribadi anak. Penyampaian langsung melindungi perasaannya dan mendorong percakapan yang membantu.
+
+## skb.guru | Karakter dan perlindungan anak
+“Tut wuri handayani” dalam ajaran Ki Hadjar Dewantara berarti ….
+- di atas memberi perintah
+- di tengah membangun semangat
+- di depan memberi teladan
+* di belakang memberi dorongan
+- di samping mengawasi
+> Ajaran lengkapnya: di depan memberi teladan, di tengah membangun semangat, di belakang memberi dorongan.
+
+## skb.guru | Pengembangan diri
+Urutan satu siklus penelitian tindakan kelas adalah ….
+- tindakan, perencanaan, refleksi, pengamatan
+- refleksi, tindakan, laporan, perencanaan
+* perencanaan, tindakan, pengamatan, refleksi
+- pengamatan, laporan, tindakan, ujian
+- perencanaan, laporan, ujian, tindakan
+> Hasil refleksi dipakai untuk merencanakan siklus berikutnya sampai masalahnya teratasi.
+
+## skb.guru | Pengembangan diri
+Manfaat utama mengikuti komunitas belajar guru adalah ….
+- menghindari penilaian kinerja
+* berbagi pengalaman nyata dan mencoba perbaikan pembelajaran bersama
+- menggantikan kewajiban menyusun rencana
+- memperoleh nilai siswa yang tinggi secara otomatis
+- mengurangi jam mengajar
+> Guru belajar paling banyak dari masalah kelas yang dibahas dan dicoba bersama rekan.
+
+## skb.guru | Pengembangan diri
+Setelah sebuah pelajaran kurang berhasil, tindakan pertama guru yang reflektif adalah ….
+- menambah pekerjaan rumah
+* menelaah bagian mana yang tidak dipahami siswa dan apa penyebabnya
+- melewati materi itu
+- mengulang pelajaran dengan cara yang sama
+- menyalahkan kemampuan siswa
+> Refleksi mengarahkan perbaikan pada penyebabnya, misalnya contoh yang kurang dekat dengan kehidupan siswa.
+
+## skb.guru | Kompetensi dan regulasi
+Siswa pindah ke sekolah Anda dari keluarga yang tidak mampu membeli seragam. Tindakan yang sesuai dengan tugas guru dan sekolah adalah ….
+- membiarkannya ditertawakan agar termotivasi
+- memintanya duduk di barisan belakang
+- memotretnya untuk mencari sumbangan tanpa izin
+* memastikan ia tetap belajar dan membantu mencarikan seragam lewat program sekolah
+- memintanya belajar di rumah sampai seragamnya ada
+> Hak belajar tidak bergantung pada seragam. Bantuan diberikan tanpa mempermalukan anak.
+
+## skb.guru | Pelaksanaan pembelajaran
+Guru memulai pelajaran tentang persentase dengan membahas potongan harga di pasar. Tujuan utamanya adalah ….
+- mengurangi jumlah latihan
+- mempromosikan barang di pasar
+- mengisi waktu sebelum materi dimulai
+* menghubungkan materi baru dengan pengalaman siswa
+- menguji hafalan rumus
+> Apersepsi membantu siswa membangun pengetahuan baru di atas hal yang sudah dikenalnya.
+
+## skb.guru | Pelaksanaan pembelajaran
+Jaringan internet sekolah sering terputus, sedangkan guru ingin memakai video. Persiapan yang paling tepat adalah ….
+- menunggu jaringan pulih selama pelajaran
+- membatalkan semua pemakaian media
+* mengunduh video sebelumnya dan menyiapkan kegiatan pengganti
+- mengganti pelajaran dengan mencatat
+- meminta siswa memakai kuota masing-masing
+> Rencana cadangan membuat waktu belajar tidak hilang karena kendala teknis.

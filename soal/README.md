@@ -4,7 +4,7 @@ Berkas `p*-twk.txt`, `p*-tiu.txt`, dan `p*-tkp.txt` adalah sumber soal SKD. Saat
 
 | Berkas | Isi |
 | --- | --- |
-| `p1-…` sampai `p12-…` | soal tertulis SKD, 85 soal per paket |
+| `p1-…` sampai `p16-…` | soal tertulis SKD, 85 soal per paket |
 | `bank.txt` | gabungan otomatis, jangan diubah langsung |
 | `fakta.txt` | tabel hafalan: sumber soal hafalan otomatis, kartu hafalan, dan halaman `hafalan/` |
 | `skb-<jabatan>.txt` | soal SKB, topiknya ditulis di baris `##` setelah tanda `\|` |

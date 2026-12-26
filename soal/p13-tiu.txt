@@ -1,0 +1,122 @@
+# SiapCPNS — Paket 13, TIU verbal (10 soal). Format: lihat soal/README.md
+@paket 13
+
+## tiu.silogisme
+Semua kue di etalase dibuat hari ini.
+Sebagian kue yang dijual setengah harga tidak dibuat hari ini.
+Kesimpulan yang tepat adalah ….
+- Kue di luar etalase dijual setengah harga.
+- Sebagian kue di etalase dijual setengah harga.
+- Semua kue yang dibuat hari ini berada di etalase.
+- Semua kue yang dijual setengah harga tidak berada di etalase.
+* Sebagian kue yang dijual setengah harga tidak berada di etalase.
+> Kue yang tidak dibuat hari ini tidak mungkin berada di etalase, dan sebagian kue setengah harga termasuk di dalamnya.
+
+## tiu.silogisme
+Jika Bagas ikut lomba, Citra menjadi cadangan.
+Jika Citra menjadi cadangan, Dewa tidak perlu berlatih.
+Dewa perlu berlatih.
+Kesimpulan yang tepat adalah ….
+- Citra ikut lomba.
+* Bagas tidak ikut lomba.
+- Citra menjadi cadangan.
+- Dewa menggantikan Citra.
+- Bagas ikut lomba.
+> Dewa perlu berlatih berarti Citra tidak menjadi cadangan. Karena itu Bagas tidak ikut lomba.
+
+## tiu.silogisme
+Tidak ada barang pecah belah yang boleh ditumpuk.
+Semua barang di rak biru boleh ditumpuk.
+Kesimpulan yang tepat adalah ….
+- Barang di rak biru tidak boleh dipindahkan.
+- Semua barang yang boleh ditumpuk ada di rak biru.
+* Tidak ada barang pecah belah di rak biru.
+- Barang di luar rak biru adalah barang pecah belah.
+- Sebagian barang pecah belah ada di rak biru.
+> Barang di rak biru boleh ditumpuk, sedangkan barang pecah belah tidak. Jadi keduanya tidak mungkin barang yang sama.
+
+## tiu.silogisme
+Semua anggota tim penilai mengikuti pelatihan.
+Sebagian anggota tim penilai berasal dari Dinas Kesehatan.
+Semua yang mengikuti pelatihan menandatangani pakta integritas.
+Kesimpulan yang tepat adalah ….
+- Semua pegawai Dinas Kesehatan mengikuti pelatihan.
+- Sebagian anggota tim penilai tidak menandatangani pakta integritas.
+- Pegawai dinas lain tidak mengikuti pelatihan.
+- Semua yang menandatangani pakta integritas adalah penilai.
+* Sebagian pegawai Dinas Kesehatan menandatangani pakta integritas.
+> Anggota tim penilai dari Dinas Kesehatan pasti mengikuti pelatihan, dan setiap peserta pelatihan menandatangani pakta integritas.
+
+## tiu.induktif
+Sebuah perpustakaan memperpanjang jam buka sampai pukul 21.00. Selama tiga bulan, jumlah pengunjung harian naik dari 120 menjadi 185 orang, dan hampir semua tambahan itu datang setelah pukul 17.00.
+Kesimpulan yang paling didukung adalah ….
+* Banyak calon pengunjung sebelumnya terhalang jam tutup yang terlalu awal.
+- Semua pengunjung malam adalah mahasiswa.
+- Jam buka 24 jam akan melipatgandakan pengunjung.
+- Pengunjung pagi pindah ke malam hari.
+- Koleksi buku perpustakaan bertambah banyak.
+> Tambahan pengunjung muncul pada jam yang baru dibuka, jadi jam layanan sebelumnya memang membatasi mereka.
+
+## tiu.induktif
+Sebuah sekolah menyediakan sarapan gratis. Setahun kemudian nilai matematika siswanya naik rata-rata 9 poin. Kepala sekolah menyimpulkan sarapan membantu siswa belajar.
+Pernyataan yang paling memperkuat kesimpulan itu adalah ….
+- Siswa menyukai menu sarapannya.
+* Siswa yang jarang ikut sarapan di sekolah itu nilainya hampir tidak berubah.
+- Guru matematika di sekolah itu diganti pada tahun yang sama.
+- Sarapan gratis menambah pengeluaran sekolah.
+- Nilai matematika di semua sekolah lain juga naik 9 poin.
+> Perbandingan dengan siswa yang jarang sarapan menunjukkan kenaikan itu berkaitan dengan sarapan. Pergantian guru atau kenaikan di semua sekolah justru melemahkannya.
+
+## tiu.induktif
+Tiga tahun berturut-turut, petani yang menanam varietas baru memanen 6,1; 6,3; dan 6,2 ton per hektare. Petani dengan varietas lama memanen 5,0; 5,1; dan 5,0 ton per hektare pada lahan, pupuk, dan air yang serupa.
+Kesimpulan yang paling didukung adalah ….
+- Harga jual varietas baru lebih tinggi.
+- Varietas lama tidak layak ditanam di mana pun.
+- Petani varietas lama kurang berpengalaman.
+- Varietas baru akan menghasilkan 7 ton tahun depan.
+* Varietas baru memberi hasil lebih tinggi pada kondisi tanam yang serupa.
+> Selisihnya tetap sekitar satu ton selama tiga tahun, sedangkan lahan, pupuk, dan airnya serupa.
+
+## tiu.analitis
+Enam peserta (P, Q, R, S, T, dan U) duduk berderet di kursi nomor 1 sampai 6 dari kiri ke kanan.
+• P duduk di kursi nomor 2.
+• R duduk tepat di sebelah kanan P.
+• S duduk di salah satu ujung.
+• T duduk tepat di sebelah kiri U.
+• Q tidak duduk di ujung.
+Peserta yang duduk di kursi nomor 1 adalah ….
+* S
+- R
+- T
+- Q
+- U
+> P di 2 dan R di 3. T dan U berurutan, jadi menempati 4 dan 5 atau 5 dan 6. Q tidak di ujung, sehingga Q di 4 dan T, U di 5, 6. S di kursi 1.
+
+## tiu.analitis
+Lima kantor (Arsip, Bina Marga, Cipta Karya, Dukcapil, dan Ekonomi) menempati lantai 1 sampai 5, satu kantor tiap lantai.
+• Dukcapil berada di lantai 1.
+• Arsip berada tepat di atas Ekonomi.
+• Bina Marga berada di lantai yang lebih tinggi daripada Arsip.
+• Cipta Karya tidak berada di lantai 5.
+• Cipta Karya berada di lantai yang lebih tinggi daripada Arsip.
+Kantor yang berada di lantai 4 adalah ….
+* Cipta Karya
+- Arsip atau Bina Marga
+- Ekonomi
+- Arsip
+- Bina Marga
+> Dukcapil di 1. Bina Marga dan Cipta Karya sama-sama di atas Arsip, sehingga Ekonomi 2 dan Arsip 3. Cipta Karya bukan lantai 5, jadi di lantai 4.
+
+## tiu.analitis
+Sebuah tim harus memilih tepat tiga orang dari lima calon: Fitri, Gani, Hana, Ivan, dan Joko.
+• Jika Fitri dipilih, Gani juga dipilih.
+• Hana dan Ivan tidak boleh dipilih bersama.
+• Joko dipilih hanya jika Hana dipilih.
+• Fitri dipilih.
+Susunan tim yang mungkin adalah ….
+- Fitri, Hana, dan Joko
+- Fitri, Hana, dan Ivan
+- Fitri, Gani, dan Joko
+- Gani, Hana, dan Joko
+* Fitri, Gani, dan Ivan
+> Fitri dipilih, jadi Gani ikut. Tempat ketiga diisi Hana atau Ivan. Joko tidak bisa karena mensyaratkan Hana, sedangkan tempatnya tinggal satu.

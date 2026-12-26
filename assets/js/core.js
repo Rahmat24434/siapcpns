@@ -34,12 +34,12 @@
   SC.MATERI = {
     twk: { pancasila: 'Pancasila', uud: 'UUD 1945', nkri: 'NKRI', bhinneka: 'Bhinneka Tunggal Ika', nasionalisme: 'Nasionalisme', integritas: 'Integritas', belanegara: 'Bela negara', bahasa: 'Bahasa Indonesia' },
     tiu: { silogisme: 'Silogisme', induktif: 'Penalaran induktif', analitis: 'Analitis', berhitung: 'Berhitung', deret: 'Deret angka', perbandingan: 'Perbandingan kuantitatif', cerita: 'Soal cerita', serial: 'Serial gambar', analogi: 'Analogi gambar', matriks: 'Penalaran matriks' },
-    skb: { asn: 'Pengetahuan umum ASN', polhut: 'Polisi Kehutanan', manggala: 'Manggala Agni', statistisi: 'Statistisi', prakom: 'Pranata Komputer', auditor: 'Auditor', pemasyarakatan: 'Pengaman Pemasyarakatan', dosen: 'Dosen', penyuluh: 'Penyuluh Kehutanan', guru: 'Guru' },
+    skb: { asn: 'Pengetahuan umum ASN', polhut: 'Polisi Kehutanan', manggala: 'Manggala Agni', statistisi: 'Statistisi', prakom: 'Pranata Komputer', auditor: 'Auditor', pemasyarakatan: 'Pengaman Pemasyarakatan', dosen: 'Dosen', dokter: 'Dokter', penyuluh: 'Penyuluh Kehutanan', guru: 'Guru' },
     tkp: { pelayanan: 'Pelayanan publik', jejaring: 'Jejaring kerja', sosbud: 'Sosial budaya', tik: 'Adaptasi TIK', profesionalisme: 'Profesionalisme', antiradikalisme: 'Anti radikalisme' }
   };
   /* Latihan SKB: kunci bank soal, alamat halaman, dan bagian soal pengetahuan umum ASN yang dicampurkan. */
   SC.SKB = {
-    polhut: { slug: 'polisi-kehutanan', umum: 8 }, statistisi: { slug: 'statistisi', umum: 6 }, manggala: { slug: 'manggala-agni', umum: 6 }, dosen: { slug: 'dosen', umum: 5 },
+    polhut: { slug: 'polisi-kehutanan', umum: 8 }, statistisi: { slug: 'statistisi', umum: 6 }, manggala: { slug: 'manggala-agni', umum: 6 }, dosen: { slug: 'dosen', umum: 5 }, dokter: { slug: 'dokter', umum: 5 },
     pemasyarakatan: { slug: 'pengaman-pemasyarakatan', umum: 6 }, auditor: { slug: 'auditor', umum: 6 }, guru: { slug: 'guru', umum: 5 }, penyuluh: { slug: 'penyuluh-kehutanan', umum: 6 }, prakom: { slug: 'pranata-komputer', umum: 6 }, asn: { slug: 'pengetahuan-umum-asn', umum: 0 }
   };
   /* Nama materi untuk tabel hasil: soal SKB memakai topik, soal SKD memakai materi. */

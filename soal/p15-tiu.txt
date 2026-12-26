@@ -1,0 +1,117 @@
+# SiapCPNS — Paket 15, TIU verbal (10 soal). Format: lihat soal/README.md
+@paket 15
+
+## tiu.silogisme
+Semua pengemudi bus malam sudah tidur siang.
+Tidak ada yang sudah tidur siang mengantuk saat rapat sore.
+Semua anggota tim jadwal mengantuk saat rapat sore.
+Kesimpulan yang tepat adalah ….
+* Tidak ada anggota tim jadwal yang menjadi pengemudi bus malam.
+- Semua yang tidak mengantuk adalah pengemudi bus malam.
+- Pengemudi bus malam tidak ikut rapat sore.
+- Sebagian anggota tim jadwal adalah pengemudi bus malam.
+- Anggota tim jadwal sudah tidur siang.
+> Pengemudi bus malam tidak mengantuk saat rapat sore, sedangkan semua anggota tim jadwal mengantuk. Jadi keduanya terpisah.
+
+## tiu.silogisme
+Jika listrik padam, sekolah menyalakan genset atau memulangkan murid.
+Listrik padam dan genset tidak dinyalakan.
+Kesimpulan yang tepat adalah ….
+- Listrik segera menyala kembali.
+- Murid tetap belajar.
+- Sekolah tidak memiliki genset.
+* Sekolah memulangkan murid.
+- Genset sekolah rusak.
+> Salah satu dari dua tindakan pasti dilakukan. Karena genset tidak dinyalakan, murid dipulangkan.
+
+## tiu.silogisme
+Ingkaran dari pernyataan “Jika hujan turun, pertandingan ditunda” adalah ….
+- Hujan tidak turun dan pertandingan ditunda.
+- Hujan tidak turun atau pertandingan ditunda.
+- Jika hujan tidak turun, pertandingan tidak ditunda.
+- Jika pertandingan ditunda, hujan turun.
+* Hujan turun dan pertandingan tidak ditunda.
+> Pernyataan “jika p maka q” hanya salah ketika p terjadi tetapi q tidak terjadi.
+
+## tiu.silogisme
+Semua buku langka disimpan di ruang khusus.
+Buku di ruang khusus tidak boleh dipinjam.
+Sebagian buku sejarah adalah buku langka.
+Kesimpulan yang tepat adalah ….
+- Buku sejarah yang bukan buku langka boleh dipinjam.
+* Sebagian buku sejarah tidak boleh dipinjam.
+- Semua buku sejarah tidak boleh dipinjam.
+- Semua buku di ruang khusus adalah buku sejarah.
+- Buku yang tidak boleh dipinjam adalah buku sejarah.
+> Buku sejarah yang langka berada di ruang khusus sehingga tidak boleh dipinjam. Tentang buku sejarah lainnya tidak ada keterangan.
+
+## tiu.induktif
+Sebuah kota melarang kantong plastik. Setahun kemudian sampah plastik yang tersangkut di sungai berkurang 20 persen. Wali kota menyimpulkan larangan itu berhasil.
+Pernyataan yang paling melemahkan kesimpulan itu adalah ….
+- Petugas mencatat sampah sungai setiap bulan.
+- Kota lain ingin meniru larangan itu.
+- Beberapa toko mengganti kantong plastik dengan kantong kertas.
+- Warga mendukung larangan itu.
+* Curah hujan tahun itu jauh lebih rendah sehingga lebih sedikit sampah terbawa ke sungai.
+> Bila hujan berkurang, sampah di sungai bisa berkurang tanpa larangan. Penyebab lain itu melemahkan kesimpulan.
+
+## tiu.induktif
+Kepala Desa B melihat pasar malam di Desa A menaikkan pendapatan warga. Ia lalu memutuskan mengadakan pasar malam dengan cara yang sama di Desa B.
+Anggapan yang mendasari keputusan itu adalah ….
+- Pasar malam lebih murah daripada pasar pagi.
+* Keadaan Desa B cukup mirip dengan Desa A.
+- Warga Desa A akan pindah ke Desa B.
+- Pendapatan warga Desa B sudah tinggi.
+- Desa lain tidak mengadakan pasar malam.
+> Meniru program hanya masuk akal bila keadaan kedua desa, misalnya jumlah pengunjung dan letaknya, tidak jauh berbeda.
+
+## tiu.induktif
+Catatan lalu lintas menunjukkan bahwa setiap kali jumlah kendaraan di Jalan Melur lebih dari 1.200 per jam, kecepatan rata-ratanya turun di bawah 15 km/jam. Pada jumlah di bawah 900 kendaraan, kecepatannya selalu di atas 30 km/jam.
+Kesimpulan yang paling didukung adalah ….
+- Pada 1.000 kendaraan per jam, kecepatannya pasti 20 km/jam.
+- Semua jalan di kota itu macet.
+- Jalan Melur perlu ditutup pada jam sibuk.
+- Pengemudi di Jalan Melur tidak tertib.
+* Kepadatan kendaraan berkaitan erat dengan kecepatan di Jalan Melur.
+> Data menunjukkan hubungan antara jumlah kendaraan dan kecepatan. Keadaan antara 900 dan 1.200 kendaraan tidak disebutkan.
+
+## tiu.analitis
+Empat rapat (Anggaran, Bencana, Cuti, dan Digital) diadakan di Ruang Mawar dan Ruang Melati. Setiap ruang dipakai satu rapat pada pagi hari dan satu rapat pada siang hari.
+• Rapat Anggaran diadakan pagi hari.
+• Rapat Bencana diadakan di ruang yang sama dengan rapat Anggaran.
+• Rapat Cuti diadakan di Ruang Melati.
+• Rapat Digital diadakan siang hari.
+Rapat yang diadakan siang hari di Ruang Mawar adalah ….
+* Bencana
+- Cuti
+- Cuti atau Digital
+- Anggaran
+- Digital
+> Cuti di Melati, sehingga Anggaran dan Bencana yang seruangan ada di Mawar. Anggaran pagi, jadi Bencana siang.
+
+## tiu.analitis
+Salah satu dari Andra, Bonar, dan Cipto memecahkan vas. Mereka berkata sebagai berikut.
+• Andra: “Bukan saya pelakunya.”
+• Bonar: “Cipto pelakunya.”
+• Cipto: “Bukan saya pelakunya.”
+Jika hanya satu dari ketiga perkataan itu yang benar, pelakunya adalah ….
+* Andra
+- Andra atau Bonar
+- tidak dapat ditentukan
+- Cipto
+- Bonar
+> Bila Bonar atau Cipto pelakunya, ada dua perkataan yang benar. Bila Andra pelakunya, hanya perkataan Cipto yang benar.
+
+## tiu.analitis
+Paduan suara memilih empat dari enam lagu, yaitu K, L, M, N, O, dan P.
+• L dipilih.
+• Jika K dipilih, L tidak dipilih.
+• M dan N dipilih bersama atau tidak dipilih sama sekali.
+• O dipilih hanya jika P dipilih.
+Empat lagu yang dipilih adalah ….
+- L, N, O, dan P
+- L, M, O, dan P
+- L, M, N, dan O
+- K, M, N, dan P
+* L, M, N, dan P
+> K tidak dipilih karena L dipilih. Tiga tempat lain diisi M, N, serta satu dari O dan P. O membutuhkan P, jadi yang masuk adalah P.

@@ -1,4 +1,4 @@
-# SiapCPNS — latihan SKB manggala (34 soal).
+# SiapCPNS — latihan SKB manggala (61 soal).
 
 ## skb.manggala | Dasar pengendalian kebakaran
 Manggala Agni adalah satuan yang bertugas dalam bidang ….
@@ -305,3 +305,246 @@ Peraturan daerah mengizinkan pembakaran terbatas oleh peladang tradisional denga
 - melarangnya tanpa membaca aturan
 - memungut bayaran untuk izin
 > Kearifan lokal dihormati selama syaratnya terpenuhi, misalnya luas terbatas, sekat bakar, dan penjagaan.
+
+## skb.manggala | Dasar pengendalian kebakaran
+Pada lereng, api umumnya merambat lebih cepat ke arah ….
+- bawah, karena udara panas mengalir turun
+- samping, karena angin tidak berpengaruh
+- bawah, karena tertarik gravitasi
+* atas, karena bahan bakar di atasnya lebih dulu terpanaskan
+- mana saja dengan kecepatan yang sama
+> Udara panas naik dan mengeringkan bahan bakar di lereng atas, sehingga rambatannya makin cepat.
+
+## skb.manggala | Dasar pengendalian kebakaran
+Bagian kebakaran yang bergerak paling cepat mengikuti arah angin disebut ….
+- sayap api
+- jari api
+- ekor api
+- pulau api
+* kepala api
+> Kepala api adalah bagian yang paling berbahaya. Ekor api bergerak lambat melawan angin, sayap api berada di kedua sisinya.
+
+## skb.manggala | Dasar pengendalian kebakaran
+Bara terbawa angin dan menyalakan api baru di luar garis kebakaran. Peristiwa ini disebut ….
+- api tajuk
+* api loncat
+- api bawah
+- api balik
+- api unggun
+> Api loncat membuat regu dapat terkepung. Pengamat bertugas mengawasi munculnya api baru di belakang regu.
+
+## skb.manggala | Dasar pengendalian kebakaran
+Dalam satu hari, risiko kebakaran biasanya paling tinggi pada ….
+- pagi, ketika tanah masih basah
+- malam, ketika angin tenang
+* siang sampai sore, ketika suhu tinggi dan udara kering
+- waktu mana pun dengan risiko yang sama
+- dini hari, ketika embun turun
+> Kelembapan udara paling rendah pada siang sampai sore, sehingga bahan bakar halus cepat mengering.
+
+## skb.manggala | Pencegahan
+Agar lahan gambut tidak mudah terbakar, tinggi muka airnya dijaga supaya tidak lebih dalam dari … di bawah permukaan gambut.
+- 1 meter
+* 0,4 meter
+- 2 meter
+- 1,5 meter
+- 3 meter
+> Batas 0,4 meter diatur dalam ketentuan perlindungan ekosistem gambut. Gambut yang kering sangat mudah terbakar.
+
+## skb.manggala | Pencegahan
+Jalur tanaman yang daunnya tetap hijau dan sulit terbakar dibuat di tepi kebun untuk menahan api. Jalur ini disebut ….
+- jalur evakuasi
+- ilaran api
+- menara pantau
+- sekat kanal
+* sekat bakar hijau
+> Sekat bakar hijau tetap tertutup tanaman, berbeda dengan ilaran yang dibersihkan sampai tanahnya terlihat.
+
+## skb.manggala | Pencegahan
+Operasi modifikasi cuaca pada musim kemarau dilakukan dengan menyemai garam ke awan. Tujuannya adalah ….
+- menambah suhu udara
+- menyuburkan tanah gambut
+- mengurangi kecepatan angin
+* mempercepat turunnya hujan di daerah rawan kebakaran
+- menghilangkan awan supaya cuaca cerah
+> Butiran garam membantu butir air di awan membesar lalu turun sebagai hujan. Cara ini membutuhkan awan yang cukup.
+
+## skb.manggala | Pencegahan
+Dalam sistem peringkat bahaya kebakaran, kode kekeringan (drought code) menggambarkan ….
+- kecepatan angin pada saat itu
+- luas lahan yang sudah terbakar
+- jumlah petugas yang tersedia
+* kekeringan lapisan bahan organik yang dalam, misalnya gambut
+- jumlah titik panas dalam sehari
+> Nilai yang tinggi menandakan potensi asap dan kebakaran bawah. Bahan bakar halus digambarkan oleh kode lain.
+
+## skb.manggala | Deteksi dini
+Sistem pemantauan kebakaran hutan dan lahan milik pemerintah yang menampilkan titik panas kepada masyarakat adalah ….
+- SIKAP
+- OSS
+* SiPongi
+- SAKTI
+- Srikandi
+> SiPongi menampilkan titik panas dari satelit beserta tingkat kepercayaannya, sehingga bisa dipakai sebagai peringatan awal.
+
+## skb.manggala | Deteksi dini
+Sebuah titik panas memiliki tingkat kepercayaan tinggi. Artinya ….
+- satelitnya mengalami kerusakan
+- api pasti sudah padam
+- lokasinya selalu berada di hutan lindung
+* kemungkinan besar terjadi kebakaran, dan pengecekan lapangan didahulukan
+- luas kebakarannya pasti lebih dari 100 hektare
+> Tingkat kepercayaan membantu menentukan urutan pengecekan. Kepastiannya tetap diperoleh di lapangan.
+
+## skb.manggala | Deteksi dini
+Koordinat 2°30' LS sama dengan … derajat desimal.
+- −2,05
+* −2,5
+- 2,3
+- −2,3
+- 2,05
+> 30 menit = 30/60 derajat = 0,5. Lintang selatan ditulis dengan tanda negatif.
+
+## skb.manggala | Deteksi dini
+Laporan warga tentang asap paling berguna bila memuat ….
+- foto yang diambil minggu lalu
+- nama semua pemilik lahan
+- pendapat tentang penyebabnya saja
+- perkiraan biaya pemadaman
+* lokasi, waktu, arah asap, dan nomor yang dapat dihubungi
+> Keterangan itu cukup untuk mengirim regu ke tempat yang tepat dan menghubungi pelapor kembali.
+
+## skb.manggala | Pemadaman
+Dua pompa disusun seri pada jalur air yang sangat menanjak. Keuntungan susunan itu adalah ….
+* tekanan air bertambah sehingga dapat mencapai tempat yang lebih tinggi
+- air tidak perlu disaring
+- pompa tidak perlu dijaga
+- diameter selang dapat diperkecil tanpa batas
+- jumlah bahan bakar pompa berkurang separuh
+> Susunan seri menambah tekanan. Susunan paralel menambah debit air.
+
+## skb.manggala | Pemadaman
+Alat semprot punggung (jufa) paling cocok dipakai untuk ….
+- memadamkan kebakaran dari udara
+- menggali sekat bakar
+* api kecil dan pembersihan bara di tempat yang jauh dari sumber air
+- kebakaran tajuk yang luas
+- mengalirkan air sejauh beberapa kilometer
+> Isinya sekitar 20 liter dan dibawa seorang petugas, sehingga hemat air dan mudah dipindahkan.
+
+## skb.manggala | Pemadaman
+Busa pemadam dicampurkan ke air terutama karena ….
+- menaikkan suhu air
+* membuat air lebih meresap dan lebih lama menempel pada bahan bakar
+- membuat air berwarna sehingga mudah difoto
+- menggantikan semua kebutuhan air
+- membuat selang tidak dapat bocor
+> Air biasa cepat mengalir. Dengan busa, sedikit air dapat mendinginkan bahan bakar lebih lama.
+
+## skb.manggala | Pemadaman
+Ilaran api yang baik dibuat dengan cara ….
+- menumpuk daun kering di tengah jalur
+* membersihkan bahan bakar sampai tanah mineralnya terlihat
+- membuatnya berbelok tajam di puncak lereng
+- menanami jalur dengan rumput
+- menyiram jalur satu kali lalu ditinggalkan
+> Api permukaan berhenti bila tidak ada bahan bakar. Sisa tebasan dibuang ke sisi yang tidak terbakar.
+
+## skb.manggala | Pemadaman
+Api di lahan gambut telah padam di permukaan, tetapi asap putih masih keluar dari tanah. Tindakan yang tepat adalah ….
+- menutup tempat itu dengan daun
+* menyuntikkan air ke dalam gambut sampai lapisan bawahnya dingin
+- menunggu sampai malam hari
+- menyalakan api balik di atasnya
+- meninggalkannya karena apinya sudah tidak terlihat
+> Asap menandakan bara di bawah permukaan. Penyuntikan air dan pengecekan suhu mencegah api menyala kembali.
+
+## skb.manggala | Keselamatan
+Dalam pedoman LACES, huruf E berarti ….
+* jalur penyelamatan diri (escape routes)
+- laporan akhir (ending report)
+- peralatan listrik (electric tools)
+- waktu istirahat (easy time)
+- pembakaran balik (extra fire)
+> LACES memuat pengamat, kewaspadaan, komunikasi, jalur penyelamatan, dan zona aman.
+
+## skb.manggala | Keselamatan
+Saat berjalan membawa alat tajam, jarak aman antarpetugas sebaiknya sekitar ….
+- 100 meter
+- 20 meter
+* 3 meter
+- 0,5 meter
+- 1 meter
+> Jarak itu mencegah rekan terkena alat bila seseorang tersandung, tetapi masih cukup dekat untuk berkomunikasi.
+
+## skb.manggala | Keselamatan
+Lengan petugas terkena luka bakar ringan. Pertolongan pertama yang benar adalah ….
+- mengoleskan pasta gigi
+* mengalirinya dengan air mengalir bersuhu ruang sekitar 20 menit
+- menempelkan es batu langsung pada luka
+- memecahkan lepuhnya
+- membalutnya dengan kapas kering yang ketat
+> Air mengalir mendinginkan jaringan tanpa merusaknya. Es dan pasta gigi dapat memperparah luka.
+
+## skb.manggala | Keselamatan
+Petugas yang bekerja berjam-jam di dekat api sebaiknya minum ….
+- sesedikit mungkin supaya tidak mudah berkeringat
+- satu liter sekaligus saat haus
+* sedikit demi sedikit secara teratur walaupun belum haus
+- hanya setelah pemadaman selesai
+- minuman berenergi sebagai pengganti air
+> Rasa haus muncul setelah tubuh kekurangan cairan. Minum teratur mencegah kelelahan panas.
+
+## skb.manggala | Keselamatan
+Indeks standar pencemar udara di lokasi asap menunjukkan angka 250. Kategori udara itu adalah ….
+- baik
+- sedang
+- tidak sehat
+- berbahaya
+* sangat tidak sehat
+> Rentangnya: 0–50 baik, 51–100 sedang, 101–200 tidak sehat, 201–300 sangat tidak sehat, dan di atas 300 berbahaya.
+
+## skb.manggala | Pascakebakaran
+Penyelidik menemukan arang yang paling dalam dan pola bakar berbentuk V pada satu titik. Petunjuk itu dipakai untuk ….
+* memperkirakan titik awal api
+- memilih jenis bibit
+- menghitung jumlah petugas
+- mengukur tinggi muka air
+- menentukan harga lahan
+> Tempat yang terbakar paling lama biasanya dekat dengan titik awal. Lokasi itu dijaga supaya tidak berubah.
+
+## skb.manggala | Pascakebakaran
+Tanaman yang tumbuh lebih dulu di lahan terbuka bekas kebakaran dan menyiapkan keadaan bagi jenis lain disebut tanaman ….
+* pionir
+- klimaks
+- epifit
+- parasit
+- hias
+> Jenis pionir tahan panas dan tanah miskin. Kehadirannya memperbaiki tanah sehingga jenis lain dapat menyusul.
+
+## skb.manggala | Pascakebakaran
+Areal terbakar pada peta berskala 1 : 10.000 berbentuk persegi panjang 4 cm × 5 cm. Luas sebenarnya adalah ….
+- 200 hektare
+- 2 hektare
+- 50 hektare
+- 5 hektare
+* 20 hektare
+> 1 cm = 100 m. Luasnya 400 m × 500 m = 200.000 m² = 20 hektare.
+
+## skb.manggala | Hukum
+Larangan membuka lahan dengan cara membakar dalam UU Nomor 32 Tahun 2009 terdapat pada ….
+- Pasal 33
+- Pasal 100
+- Pasal 1
+* Pasal 69
+- Pasal 27
+> Pasal 69 ayat (1) huruf h memuat larangan itu. Ayat (2) memerintahkan memperhatikan kearifan lokal di daerah masing-masing.
+
+## skb.manggala | Hukum
+Selain pidana, perusahaan yang areal kerjanya terbakar karena kelalaian dapat dikenai ….
+- pembebasan pajak
+- perpanjangan izin otomatis
+- penghargaan lingkungan
+- kenaikan pangkat pengurusnya
+* sanksi administratif, seperti pembekuan atau pencabutan izin
+> Sanksi administratif, gugatan perdata, dan pidana dapat dijalankan sesuai pelanggarannya.

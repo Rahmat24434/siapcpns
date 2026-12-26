@@ -1,4 +1,4 @@
-# SiapCPNS — latihan SKB asn (34 soal).
+# SiapCPNS — latihan SKB asn (60 soal).
 
 ## skb.asn | Aparatur sipil negara
 Menurut Undang-Undang Nomor 20 Tahun 2023, pegawai ASN terdiri atas ….
@@ -305,3 +305,237 @@ Unit yang menjalankan pengawasan intern di kementerian dan lembaga adalah ….
 - badan pemeriksa keuangan
 - biro hubungan masyarakat
 > BPK adalah pemeriksa ekstern. Pengawasan intern dilakukan aparat pengawasan intern pemerintah, seperti inspektorat dan BPKP.
+
+## skb.asn | Aparatur sipil negara
+Pegawai terus berinovasi, bertindak proaktif, dan cepat menyesuaikan diri menghadapi perubahan. Perilaku ini mencerminkan nilai dasar ASN, yaitu ….
+- Harmonis
+- Loyal
+- Akuntabel
+* Adaptif
+- Kompeten
+> Loyal menekankan kesetiaan pada negara, Harmonis saling peduli, Akuntabel bertanggung jawab, dan Kompeten terus belajar.
+
+## skb.asn | Aparatur sipil negara
+Employer branding ASN yang dipakai bersama nilai dasar BerAKHLAK adalah ….
+- Indonesia Pusaka
+- Kerja, Kerja, Kerja
+- Satu Data Indonesia
+- Merdeka Belajar
+* Bangga Melayani Bangsa
+> Semboyan itu menegaskan bahwa pekerjaan utama ASN adalah melayani.
+
+## skb.asn | Aparatur sipil negara
+Lembaga yang menyelenggarakan manajemen ASN secara nasional, seperti pengelolaan data pegawai dan seleksi CASN, adalah ….
+- Arsip Nasional
+- Lembaga Administrasi Negara
+- Badan Pusat Statistik
+* Badan Kepegawaian Negara
+- Badan Pemeriksa Keuangan
+> Kementerian PANRB merumuskan kebijakan, sedangkan Lembaga Administrasi Negara menangani pengembangan kapasitas dan kajian.
+
+## skb.asn | Aparatur sipil negara
+Pengisian jabatan pimpinan tinggi dilakukan secara terbuka dan kompetitif terutama untuk ….
+- memberi giliran kepada setiap daerah
+- mengurangi jumlah jabatan
+- memenuhi permintaan partai politik
+* memperoleh pejabat berdasarkan kompetensi dan kinerja
+- mempercepat pensiun pejabat lama
+> Seleksi terbuka adalah penerapan sistem merit, termasuk lewat manajemen talenta.
+
+## skb.asn | Disiplin dan kinerja
+Menurut PP Nomor 94 Tahun 2021, pemotongan tunjangan kinerja sebesar 25 persen selama enam bulan termasuk hukuman disiplin ….
+- berat
+* sedang
+- pidana
+- lisan
+- ringan
+> Hukuman sedang berupa pemotongan tunjangan kinerja 25 persen selama 6, 9, atau 12 bulan.
+
+## skb.asn | Disiplin dan kinerja
+Pemberhentian dengan hormat tidak atas permintaan sendiri sebagai PNS termasuk hukuman disiplin tingkat ….
+- administratif biasa
+- peringatan
+* berat
+- ringan
+- sedang
+> Hukuman berat lainnya adalah penurunan jabatan setingkat lebih rendah dan pembebasan dari jabatan menjadi pelaksana, masing-masing 12 bulan.
+
+## skb.asn | Disiplin dan kinerja
+PNS yang sudah bekerja paling sedikit satu tahun terus-menerus berhak atas cuti tahunan selama ….
+- 6 hari kerja
+- 14 hari kerja
+- 30 hari kerja
+* 12 hari kerja
+- 10 hari kerja
+> Ketentuan itu terdapat dalam peraturan manajemen PNS. Cuti lainnya antara lain cuti sakit, melahirkan, dan alasan penting.
+
+## skb.asn | Disiplin dan kinerja
+Atasan dan bawahan berdialog secara berkala tentang kemajuan pekerjaan dan cara memperbaikinya. Kegiatan ini termasuk tahap ….
+- pengadaan pegawai
+- pemberian sanksi
+* pemantauan dan pembinaan kinerja
+- mutasi
+- pensiun
+> Umpan balik berkelanjutan membuat perbaikan dilakukan sebelum penilaian akhir tahun.
+
+## skb.asn | Pelayanan publik
+Undang-undang yang menjadi dasar pelayanan publik di Indonesia adalah ….
+- UU Nomor 14 Tahun 2008
+- UU Nomor 30 Tahun 2014
+* UU Nomor 25 Tahun 2009
+- UU Nomor 43 Tahun 2009
+- UU Nomor 5 Tahun 1986
+> UU Nomor 14 Tahun 2008 mengatur keterbukaan informasi, UU Nomor 30 Tahun 2014 administrasi pemerintahan, dan UU Nomor 43 Tahun 2009 kearsipan.
+
+## skb.asn | Pelayanan publik
+Komponen standar pelayanan yang harus diketahui pemohon antara lain ….
+- jumlah surat masuk setiap hari
+- daftar rekanan kantor
+- nama semua pegawai dan gajinya
+* persyaratan, prosedur, jangka waktu, dan biaya
+- riwayat jabatan kepala kantor
+> Standar yang terbuka memberi kepastian dan menutup peluang pungutan liar.
+
+## skb.asn | Pelayanan publik
+Kantor menyediakan loket prioritas, jalur landai, dan formulir berhuruf besar. Fasilitas itu mendukung pelayanan yang ….
+- khusus bagi pejabat
+- terbatas untuk pegawai
+- lebih mahal bagi masyarakat
+- bersifat sementara
+* inklusif bagi kelompok rentan
+> Pelayanan publik harus dapat dijangkau semua orang, termasuk penyandang disabilitas, lansia, dan ibu hamil.
+
+## skb.asn | Administrasi pemerintahan
+Wewenang yang diberikan langsung oleh undang-undang kepada sebuah lembaga disebut ….
+- dekonsentrasi
+- diskresi
+- delegasi
+- mandat
+* atribusi
+> Pada delegasi, wewenang dilimpahkan beserta tanggung jawabnya. Pada mandat, tanggung jawab tetap pada pemberi mandat.
+
+## skb.asn | Administrasi pemerintahan
+Dalam susunan peraturan perundang-undangan, peraturan yang berada tepat di bawah Peraturan Pemerintah adalah ….
+* Peraturan Presiden
+- Undang-Undang
+- Peraturan Desa
+- Peraturan Daerah Provinsi
+- Ketetapan MPR
+> Urutannya: UUD 1945, Ketetapan MPR, UU atau Perppu, Peraturan Pemerintah, Peraturan Presiden, Perda Provinsi, dan Perda Kabupaten/Kota.
+
+## skb.asn | Administrasi pemerintahan
+Aturan umum dan aturan khusus mengatur hal yang sama secara berbeda. Aturan yang dipakai adalah aturan khusus. Asas ini disebut ….
+* lex specialis derogat legi generali
+- pacta sunt servanda
+- nullum crimen sine lege
+- lex posterior derogat legi priori
+- lex superior derogat legi inferiori
+> Lex superior berarti aturan yang lebih tinggi didahulukan. Lex posterior berarti aturan yang lebih baru didahulukan.
+
+## skb.asn | Administrasi pemerintahan
+Pejabat menetapkan izin bagi perusahaan milik istrinya sendiri. Menurut UU Administrasi Pemerintahan, tindakan itu bermasalah karena ada ….
+- keadaan darurat
+* konflik kepentingan
+- kekosongan hukum
+- diskresi
+- delegasi
+> Pejabat yang berpotensi memiliki konflik kepentingan dilarang menetapkan keputusan. Keputusannya dialihkan kepada atasan atau pejabat lain.
+
+## skb.asn | Informasi dan data
+Menurut UU Keterbukaan Informasi Publik, badan publik wajib menanggapi permintaan informasi paling lambat … sejak permintaan diterima.
+- 60 hari kerja
+- 30 hari kerja
+* 10 hari kerja
+- 3 hari kerja
+- 5 hari kerja
+> Jangka waktu itu dapat diperpanjang paling lama 7 hari kerja dengan alasan tertulis.
+
+## skb.asn | Informasi dan data
+Informasi berikut yang termasuk informasi publik yang dikecualikan adalah ….
+- ringkasan laporan keuangan tahunan
+* rencana operasi penyidikan yang sedang berjalan
+- daftar program yang sudah dilaksanakan
+- prosedur pelayanan
+- profil lembaga dan alamat kantor
+> Informasi dikecualikan bila pembukaannya dapat menghambat penegakan hukum atau membahayakan kepentingan yang dilindungi.
+
+## skb.asn | Informasi dan data
+Seorang warga meminta instansi memperbaiki kesalahan pada data pribadinya. Menurut UU Pelindungan Data Pribadi, permintaan itu adalah ….
+* hak subjek data pribadi
+- rahasia negara
+- kewajiban warga
+- pelanggaran terhadap instansi
+- layanan berbayar
+> Subjek data berhak mengetahui, melengkapi, memperbaiki, dan dalam keadaan tertentu menghapus datanya.
+
+## skb.asn | Keuangan negara
+Tahun anggaran di Indonesia berlangsung dari ….
+* 1 Januari sampai 31 Desember
+- 17 Agustus sampai 16 Agustus
+- 1 Juli sampai 30 Juni
+- 1 April sampai 31 Maret
+- 1 Oktober sampai 30 September
+> Ketentuan itu terdapat dalam UU Nomor 17 Tahun 2003 tentang Keuangan Negara.
+
+## skb.asn | Keuangan negara
+Dana dari APBN yang dialokasikan kepada daerah untuk membiayai kegiatan khusus sesuai prioritas nasional disebut dana ….
+- desa
+- bagi hasil
+* alokasi khusus
+- alokasi umum
+- cadangan
+> Dana alokasi umum bertujuan memeratakan kemampuan keuangan antardaerah dan penggunaannya lebih leluasa.
+
+## skb.asn | Keuangan negara
+Dokumen yang menjadi dasar pencairan dana dari kas negara kepada penerima setelah surat perintah membayar diperiksa adalah ….
+* SP2D
+- SPT
+- LHKPN
+- RKA
+- DIPA
+> Surat Perintah Pencairan Dana diterbitkan KPPN. DIPA adalah dokumen pelaksanaan anggaran.
+
+## skb.asn | Arsip dan surat dinas
+Arsip yang tidak dapat digantikan bila hilang dan menentukan kelangsungan organisasi, misalnya sertifikat tanah kantor, disebut arsip ….
+- umum
+- sementara
+* vital
+- inaktif
+- duplikat
+> Arsip vital harus dilindungi dari bencana, antara lain dengan salinan di tempat lain.
+
+## skb.asn | Arsip dan surat dinas
+Dalam surat dinas, bagian “Tembusan” dipakai untuk ….
+- menyebutkan sifat surat
+* memberi tahu pihak lain yang perlu mengetahui isi surat
+- mencantumkan lampiran
+- menuliskan nomor agenda
+- menuliskan alamat pengirim
+> Tembusan hanya dicantumkan bila memang ada pihak lain yang berkepentingan.
+
+## skb.asn | Perencanaan dan pengawasan
+Rencana Pembangunan Jangka Menengah Nasional berlaku selama ….
+- 25 tahun
+* 5 tahun
+- 1 tahun
+- 20 tahun
+- 10 tahun
+> RPJPN berlaku 20 tahun, RPJMN 5 tahun, dan Rencana Kerja Pemerintah 1 tahun.
+
+## skb.asn | Perencanaan dan pengawasan
+“Waktu tunggu pasien turun dari 90 menjadi 40 menit.” Dalam kerangka kinerja, pernyataan itu paling tepat disebut ….
+- masukan (input)
+- keluaran (output)
+- proses
+- anggaran
+* hasil (outcome)
+> Keluaran adalah barang atau layanan yang dihasilkan, misalnya aplikasi antrean. Hasil adalah manfaat yang dirasakan setelahnya.
+
+## skb.asn | Perencanaan dan pengawasan
+Diagram tulang ikan (fishbone) dipakai dalam rapat evaluasi untuk ….
+- menyusun jadwal kerja
+- menggambar struktur organisasi
+- menghitung gaji pegawai
+- menampilkan peta wilayah
+* mencari berbagai penyebab sebuah masalah
+> Penyebab dikelompokkan, misalnya manusia, cara kerja, alat, dan lingkungan, sehingga akar masalahnya lebih mudah ditemukan.

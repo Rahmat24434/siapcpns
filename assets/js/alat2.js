@@ -39,7 +39,7 @@
       if (sisa === 1) h.tugas.push({ t: 'Siapkan kartu ujian, KTP, dan pakaian', u: 'alat/ceklis-skd/', m: 15 }, { t: 'Kartu hafalan ringan, lalu tidur lebih awal', u: 'alat/kartu-hafalan/', m: 15 });
       else if ((akhirPekan && isiPekan >= 3) || (sisa <= 10 && sisa % 2 === 0)) {
         paket++; h.uji = true;
-        h.tugas.push(paket <= 12 ? { t: 'Tryout SKD Paket ' + paket, u: 'simulasi/', m: 100 } : { t: 'Tryout SKD acak', u: 'simulasi/', m: 100 }, { t: 'Baca pembahasan soal yang salah', u: 'riwayat/', m: 30 });
+        h.tugas.push(paket <= 16 ? { t: 'Tryout SKD Paket ' + paket, u: 'simulasi/', m: 100 } : { t: 'Tryout SKD acak', u: 'simulasi/', m: 100 }, { t: 'Baca pembahasan soal yang salah', u: 'riwayat/', m: 30 });
       } else if (sisa <= 10) h.tugas.push({ t: 'Ulangi soal yang masih salah', u: 'latihan/', m: 30 }, { t: 'Hitung cepat 2 menit, tiga putaran', u: 'alat/hitung-cepat/', m: 10 }, { t: 'Kartu hafalan yang jatuh tempo', u: 'alat/kartu-hafalan/', m: 15 });
       else {
         var seb = '';

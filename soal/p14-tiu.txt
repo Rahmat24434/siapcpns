@@ -1,0 +1,119 @@
+# SiapCPNS — Paket 14, TIU verbal (10 soal). Format: lihat soal/README.md
+@paket 14
+
+## tiu.silogisme
+Semua pemain inti sudah menjalani tes kebugaran.
+Tidak seorang pun yang menjalani tes kebugaran sedang cedera.
+Sebagian anggota klub sedang cedera.
+Kesimpulan yang tepat adalah ….
+- Semua anggota klub adalah pemain inti.
+- Anggota klub yang cedera pernah menjalani tes kebugaran.
+- Sebagian pemain inti sedang cedera.
+- Semua yang tidak cedera adalah pemain inti.
+* Sebagian anggota klub bukan pemain inti.
+> Pemain inti tidak ada yang cedera. Anggota klub yang cedera berarti bukan pemain inti.
+
+## tiu.silogisme
+Barang dikirim lewat darat, laut, atau udara.
+Barang yang dikirim lewat laut tiba setelah lebih dari lima hari.
+Barang Pak Seno tidak dikirim lewat udara dan tiba dalam tiga hari.
+Kesimpulan yang tepat adalah ….
+* Barang Pak Seno dikirim lewat darat.
+- Pengiriman lewat udara lebih mahal.
+- Cara pengirimannya tidak dapat diketahui.
+- Barang Pak Seno dikirim lewat laut.
+- Pengiriman lewat darat selalu tiba dalam tiga hari.
+> Bukan udara karena disebutkan, dan bukan laut karena tiba kurang dari lima hari. Yang tersisa adalah darat.
+
+## tiu.silogisme
+Perpustakaan selalu tutup pada hari Minggu, kecuali pada masa ujian.
+Hari ini hari Minggu dan perpustakaan buka.
+Kesimpulan yang tepat adalah ….
+- Besok perpustakaan tutup.
+- Petugas perpustakaan lupa menutup pintu.
+* Hari ini termasuk masa ujian.
+- Masa ujian baru saja berakhir.
+- Perpustakaan buka setiap hari Minggu.
+> Satu-satunya keadaan yang membuat perpustakaan buka pada hari Minggu adalah masa ujian.
+
+## tiu.silogisme
+Jika seseorang warga Desa Sari, ia mengenal Pak Karim.
+Dani mengenal Pak Karim.
+Kesimpulan yang tepat adalah ….
+* Dani belum tentu warga Desa Sari.
+- Semua yang mengenal Pak Karim warga Desa Sari.
+- Dani pasti warga Desa Sari.
+- Dani pasti bukan warga Desa Sari.
+- Pak Karim bukan warga Desa Sari.
+> Orang dari luar desa bisa saja mengenal Pak Karim. Pernyataan “jika … maka …” tidak boleh dibalik.
+
+## tiu.induktif
+Setiap bulan ketika penjualan es krim tinggi, jumlah orang yang tenggelam di pantai juga tinggi. Ketika penjualan es krim rendah, jumlah itu juga rendah.
+Penjelasan yang paling masuk akal adalah ….
+* Cuaca panas membuat orang membeli es krim dan juga lebih banyak berenang.
+- Pantai sebaiknya melarang penjualan es krim.
+- Kedua angka itu sama setiap bulan.
+- Orang yang tenggelam biasanya penjual es krim.
+- Makan es krim menyebabkan orang tenggelam.
+> Dua hal yang naik bersamaan belum tentu saling menyebabkan. Di sini ada penyebab ketiga, yaitu cuaca panas.
+
+## tiu.induktif
+Seorang pengusaha memasang iklan radio pada bulan Desember. Penjualannya naik 30 persen dibanding November. Ia menyimpulkan iklannya berhasil.
+Pernyataan yang paling melemahkan kesimpulan itu adalah ….
+- Biaya iklan radio lebih murah daripada iklan televisi.
+* Penjualannya selalu naik sekitar 30 persen setiap Desember, juga tanpa iklan.
+- Pesaingnya juga memasang iklan radio.
+- Banyak pelanggan menyukai suara penyiarnya.
+- Iklan itu disiarkan tiga kali sehari.
+> Bila kenaikan yang sama terjadi tanpa iklan, iklan tidak bisa dianggap sebagai penyebabnya.
+
+## tiu.induktif
+Petani mencoba empat takaran pupuk pada lahan yang serupa. Hasil panen per hektare: 50 kg pupuk memberi 4,1 ton, 100 kg memberi 5,2 ton, 150 kg memberi 5,3 ton, dan 200 kg memberi 4,6 ton.
+Kesimpulan yang paling didukung adalah ….
+- Takaran 50 kg paling menguntungkan.
+- Hasil panen akan turun menjadi nol pada takaran 250 kg.
+* Menambah pupuk di atas 150 kg tidak menambah hasil panen.
+- Makin banyak pupuk, makin tinggi hasil panen.
+- Pupuk tidak memengaruhi hasil panen.
+> Hasilnya naik sampai sekitar 150 kg, lalu turun. Selebihnya tidak bisa dipastikan dari data itu.
+
+## tiu.analitis
+Enam orang, yaitu Adi, Beni, Cici, Dodi, Eli, dan Fani, duduk mengelilingi meja bundar dengan jarak yang sama.
+• Adi duduk berhadapan dengan Dodi.
+• Eli duduk di antara Adi dan Cici.
+• Beni duduk di sebelah Adi.
+Orang yang duduk berhadapan dengan Beni adalah ….
+* Cici
+- Dodi
+- Eli
+- Adi
+- Fani
+> Dua kursi di sebelah Adi ditempati Eli dan Beni. Cici di sebelah Eli, Fani di sebelah Beni, dan Dodi di seberang Adi. Seberang Beni adalah Cici.
+
+## tiu.analitis
+Hadi, Intan, Joni, dan Kirana kuliah di jurusan yang berbeda: Hukum, Fisika, Sejarah, dan Gizi. Mereka berasal dari Medan, Padang, Solo, dan Ambon, masing-masing satu orang.
+• Mahasiswa dari Medan mengambil Hukum.
+• Hadi berasal dari Solo.
+• Intan mengambil Gizi.
+• Joni tidak berasal dari Medan dan tidak mengambil Fisika.
+Jurusan yang diambil Hadi adalah ….
+- Gizi
+- Hukum
+* Fisika
+- Sejarah
+- Hukum atau Sejarah
+> Joni bukan Hukum (Hukum dari Medan), bukan Gizi, dan bukan Fisika, jadi Sejarah. Hadi dari Solo, jadi bukan Hukum. Yang tersisa bagi Hadi adalah Fisika.
+
+## tiu.analitis
+Lima dokter (Rahma, Surya, Tania, Umar, dan Vina) praktik bergantian dari Senin sampai Jumat, satu dokter setiap hari.
+• Tania praktik hari Rabu.
+• Umar praktik tepat sehari setelah Rahma.
+• Surya praktik sebelum Tania.
+• Vina tidak praktik hari Senin.
+Dokter yang praktik hari Kamis adalah ….
+- Surya
+- Vina
+* Rahma
+- Tania
+- Umar
+> Surya di Senin atau Selasa, sehingga Rahma dan Umar tidak bisa berurutan sebelum Rabu. Keduanya praktik Kamis dan Jumat.

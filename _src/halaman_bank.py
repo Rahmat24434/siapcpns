@@ -117,6 +117,11 @@ SKB = [
          fakta=[('Formasi 2026', 'sekitar 18.000'), ('Batas usia khusus', 'Sampai 40 tahun untuk yang berkualifikasi doktor')],
          materi=['UU Guru dan Dosen serta tridharma', 'Kurikulum berbasis capaian dan rencana pembelajaran semester', 'Metodologi penelitian', 'Integritas akademik dan publikasi', 'Pengabdian dan penjaminan mutu'],
          tip='SKB dosen juga menguji bidang ilmumu. Sisihkan separuh waktu belajar untuk materi inti program studi yang dilamar.', sumber=[KATA_ALL, KEP674]),
+    dict(k='dokter', slug='dokter', nama='Dokter', formasi='8.486',
+         lead='Latih kegawatdaruratan, penyakit menular dan tidak menular, kesehatan ibu dan anak, etika, serta kesehatan masyarakat.',
+         fakta=[('Formasi 2026', '8.486'), ('Banyak dibutuhkan', 'Rumah sakit pemerintah dan puskesmas'), ('Batas usia khusus', 'Sampai 40 tahun untuk dokter spesialis dan dokter pendidik klinis')],
+         materi=['Etika, hukum kesehatan, dan rekam medis', 'Kegawatdaruratan dan bantuan hidup dasar', 'Penyakit menular prioritas dan penyakit tidak menular', 'Kesehatan ibu, bayi, dan balita', 'Epidemiologi, program puskesmas, dan keselamatan pasien'],
+         tip='Pada soal kasus, tentukan dulu apakah keadaannya gawat. Bila ya, pilih tindakan penyelamatan sebelum pemeriksaan tambahan. Soal di sini untuk latihan ujian, bukan pedoman pengobatan.', sumber=[KATA_ALL, '<li>UU Nomor 17 Tahun 2023 tentang Kesehatan</li>', '<li>Pedoman Kementerian Kesehatan dan WHO tentang tuberkulosis, dengue, imunisasi, dan tata laksana balita sakit</li>']),
     dict(k='guru', slug='guru', nama='Guru', formasi='',
          lead='Latih kompetensi pedagogik: perkembangan siswa, perencanaan, pelaksanaan, penilaian, dan perlindungan anak.',
          fakta=[('Prioritas 2026', 'Guru Sekolah Terintegrasi dan Sekolah Unggul Garuda'), ('Empat kompetensi', 'Pedagogik, kepribadian, sosial, profesional')],
@@ -198,7 +203,7 @@ def halaman_skb():
 <div class="sumber"><h2>Sumber</h2><ul>{KEP674}{PERMEN18}</ul></div>
 </div></section>'''
     out.insert(0, {'path': 'skb/', 'nav': 'skb', 'updated': TGL, 'title': 'Latihan Soal SKB CPNS 2026 per Jabatan, Gratis dengan Pembahasan',
-                   'desc': f'{total} soal latihan SKB CPNS 2026 untuk Polisi Kehutanan, Statistisi, Manggala Agni, Dosen, Guru, Auditor, Pranata Komputer, Pemasyarakatan, dan lainnya.',
+                   'desc': f'{total} soal latihan SKB CPNS 2026 untuk Polisi Kehutanan, Statistisi, Manggala Agni, Dosen, Dokter, Guru, Auditor, Pranata Komputer, Pemasyarakatan, dan lainnya.',
                    'crumbs': [['Latihan SKB', 'skb/']], 'faq': faq, 'body': hub})
     return out, total
 

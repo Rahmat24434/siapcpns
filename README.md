@@ -1,6 +1,6 @@
 # SiapCPNS
 
-Portal persiapan CPNS gratis: 12 paket simulasi CAT SKD (TWK, TIU, TKP) dengan penilaian dan ambang batas sesuai KepmenPANRB Nomor 674 Tahun 2026, latihan per materi dengan pembahasan, latihan SKB per jabatan, alat bantu (nilai SKD, nilai akhir, peringkat, jadwal belajar, kartu hafalan, hitung cepat, cetak soal, wawancara, cek usia, ceklis), info seleksi ASN beserta sumber resmi, dan riwayat nilai yang tersimpan di perangkat pengguna. Situs statis tanpa server dan tanpa login.
+Portal persiapan CPNS gratis: 16 paket simulasi CAT SKD (TWK, TIU, TKP) dengan penilaian dan ambang batas sesuai KepmenPANRB Nomor 674 Tahun 2026, latihan per materi dengan pembahasan, latihan SKB per jabatan, alat bantu (nilai SKD, nilai akhir, peringkat, jadwal belajar, kartu hafalan, hitung cepat, cetak soal, wawancara, cek usia, ceklis), info seleksi ASN beserta sumber resmi, dan riwayat nilai yang tersimpan di perangkat pengguna. Situs statis tanpa server dan tanpa login.
 
 Situs: https://urusanku.id/siapcpns/
 

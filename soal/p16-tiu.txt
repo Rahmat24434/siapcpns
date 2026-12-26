@@ -1,0 +1,114 @@
+# SiapCPNS — Paket 16, TIU verbal (10 soal). Format: lihat soal/README.md
+@paket 16
+
+## tiu.silogisme
+Rapat dinyatakan sah jika dan hanya jika dihadiri lebih dari separuh anggota.
+Rapat kemarin dihadiri 15 dari 30 anggota.
+Kesimpulan yang tepat adalah ….
+- Keabsahan rapat kemarin tidak dapat ditentukan.
+- Rapat kemarin sah bila ketua hadir.
+* Rapat kemarin tidak sah.
+- Rapat kemarin sah.
+- Rapat kemarin diulang hari ini.
+> Lima belas dari 30 orang tepat separuh, belum lebih dari separuh. Syaratnya tidak terpenuhi sehingga rapat tidak sah.
+
+## tiu.silogisme
+Tidak semua pohon di taman itu pohon buah.
+Semua pohon buah di taman itu disiram setiap pagi.
+Kesimpulan yang tepat adalah ….
+* Sebagian pohon di taman itu bukan pohon buah.
+- Semua pohon di taman itu disiram setiap pagi.
+- Sebagian pohon di taman itu tidak disiram.
+- Semua pohon di taman itu bukan pohon buah.
+- Pohon yang disiram setiap pagi adalah pohon buah.
+> “Tidak semua” berarti ada sebagian yang bukan pohon buah. Apakah pohon itu disiram atau tidak, tidak diketahui.
+
+## tiu.silogisme
+Rina memesan teh atau kopi.
+Jika Rina memesan kopi, ia menambah susu.
+Rina tidak menambah susu.
+Kesimpulan yang tepat adalah ….
+* Rina memesan teh.
+- Rina tidak memesan apa pun.
+- Rina memesan teh dan kopi.
+- Rina tidak menyukai susu.
+- Rina memesan kopi tanpa susu.
+> Tidak menambah susu berarti tidak memesan kopi. Karena ia memesan salah satunya, pesanannya teh.
+
+## tiu.silogisme
+Semua ikan di kolam itu berwarna merah.
+Di kolam itu juga hidup beberapa hewan yang bukan ikan.
+Kesimpulan yang tepat adalah ….
+- Hewan yang bukan ikan di kolam itu tidak berwarna merah.
+* Hewan di kolam itu yang tidak berwarna merah pasti bukan ikan.
+- Semua hewan di kolam itu berwarna merah.
+- Hewan di kolam itu yang berwarna merah pasti ikan.
+- Sebagian ikan di kolam itu tidak berwarna merah.
+> Bila seekor hewan di kolam itu ikan, warnanya merah. Jadi yang tidak merah pasti bukan ikan. Warna hewan lain tidak disebutkan.
+
+## tiu.induktif
+Setelah jalan raya diperlebar, jumlah kecelakaan turun dari 40 menjadi 28 kejadian setahun, tetapi jumlah korban luka berat naik dari 6 menjadi 11 orang.
+Penjelasan yang paling masuk akal adalah ….
+* Kendaraan melaju lebih cepat sehingga kecelakaan yang terjadi lebih parah.
+- Jumlah penduduk di sekitar jalan berkurang.
+- Pengemudi lebih sering memakai helm.
+- Jalan yang lebar selalu mengurangi korban luka berat.
+- Petugas mencatat kecelakaan lebih sedikit daripada sebenarnya.
+> Penjelasan yang baik harus cocok dengan kedua angka. Laju yang lebih tinggi menjelaskan mengapa kejadian berkurang tetapi akibatnya lebih berat.
+
+## tiu.induktif
+Dari 1.200 sumur yang diperiksa secara acak di sebuah kabupaten, 1.164 sumur memenuhi syarat air bersih.
+Kesimpulan yang paling didukung adalah ….
+- Semua sumur di kabupaten itu memenuhi syarat.
+- Sumur yang tidak memenuhi syarat berada di satu desa.
+* Sebagian besar sumur di kabupaten itu kemungkinan memenuhi syarat.
+- Pemeriksaan sumur tidak diperlukan lagi.
+- Kabupaten lain memiliki air yang lebih buruk.
+> Contoh yang banyak dan acak mewakili keseluruhan dengan baik. Sekitar 3 persen sumur tetap perlu ditangani.
+
+## tiu.induktif
+Seorang pelatih mencatat bahwa atlet yang tidur kurang dari enam jam lebih sering cedera daripada atlet yang tidur delapan jam. Ia ingin membuktikan bahwa kurang tidur meningkatkan risiko cedera.
+Keterangan yang paling perlu ia periksa adalah ….
+- di mana pertandingan berikutnya diadakan
+- apakah cedera terjadi pada pagi hari
+- apakah atlet menyukai tempat tidurnya
+* apakah kedua kelompok berlatih dengan porsi yang sama
+- berapa jumlah pelatih di klub itu
+> Bila atlet yang kurang tidur juga berlatih lebih berat, cederanya bisa disebabkan latihan. Porsi latihan harus sama agar perbandingannya adil.
+
+## tiu.analitis
+Perhatikan keterangan tentang sebuah keluarga.
+• Sinta adalah adik kandung Bayu.
+• Ayah Bayu adalah anak Pak Harun.
+• Pak Harun hanya memiliki dua anak, yaitu Wira dan Laras.
+• Laras adalah seorang perempuan.
+Hubungan Wira dan Sinta adalah ….
+* ayah dan anak
+- kakek dan cucu
+- paman dan keponakan
+- sepupu
+- kakak dan adik
+> Ayah Bayu anak Pak Harun dan bukan Laras, jadi ayahnya Wira. Sinta adik kandung Bayu, sehingga Wira juga ayah Sinta.
+
+## tiu.analitis
+Jalan menghubungkan enam kota sebagai berikut: A–B, A–C, B–D, C–D, C–E, D–F, dan E–F. Jalan B–D dan C–E sedang ditutup.
+Rute dari Kota A ke Kota F yang dapat dilalui adalah ….
+* A – C – D – F
+- A – D – F
+- A – B – D – F
+- A – B – C – D – F
+- A – C – E – F
+> Dari B tidak ada jalan lain selain ke D yang ditutup. Dari C hanya jalan ke D yang terbuka, lalu diteruskan ke F. Tidak ada jalan B–C atau A–D.
+
+## tiu.analitis
+Lima kotak (P, Q, R, S, dan T) ditumpuk dari bawah ke atas.
+• Kotak Q berada tepat di atas kotak T.
+• Kotak S berada paling bawah.
+• Kotak P berada di atas kotak Q, tetapi bukan yang paling atas.
+Kotak yang berada paling atas adalah ….
+- P atau R
+- P
+- Q
+- T
+* R
+> S paling bawah. T, Q, lalu P berada di atasnya dengan urutan itu, dan P bukan yang paling atas. Yang paling atas adalah R.

@@ -1,4 +1,4 @@
-# SiapCPNS — latihan SKB statistisi (40 soal).
+# SiapCPNS — latihan SKB statistisi (76 soal).
 
 ## skb.statistisi | Dasar statistik
 Seluruh objek yang menjadi sasaran penelitian disebut ….
@@ -359,3 +359,327 @@ Grafik batang yang sumbu tegaknya dimulai dari angka 90, bukan 0, berisiko ….
 - mengubah nilai rata-rata
 - membuat grafik tidak berwarna
 > Panjang batang dibandingkan secara visual, jadi sumbu yang terpotong bisa menyesatkan pembaca.
+
+## skb.statistisi | Dasar statistik
+Modus dari data 4, 6, 6, 7, 8, 6, 9, 7 adalah ….
+- 4
+- 9
+- 7
+- 8
+* 6
+> Angka 6 muncul tiga kali, paling sering di antara angka lainnya.
+
+## skb.statistisi | Dasar statistik
+Rata-rata sebuah data 50 dan simpangan bakunya 5. Koefisien variasinya adalah ….
+* 10 persen
+- 5 persen
+- 20 persen
+- 25 persen
+- 45 persen
+> Koefisien variasi = simpangan baku ÷ rata-rata × 100 persen = 5 ÷ 50 × 100 persen.
+
+## skb.statistisi | Dasar statistik
+Kelas A berisi 20 siswa dengan rata-rata nilai 70. Kelas B berisi 30 siswa dengan rata-rata 80. Rata-rata gabungan keduanya adalah ….
+- 77
+* 76
+- 74
+- 75
+- 78
+> (20 × 70 + 30 × 80) ÷ 50 = 3.800 ÷ 50 = 76.
+
+## skb.statistisi | Dasar statistik
+Nilai seorang peserta 80. Rata-rata peserta 70 dan simpangan bakunya 5. Skor z peserta itu adalah ….
+- 0,5
+* 2
+- 10
+- 1,5
+- 1
+> z = (80 − 70) ÷ 5 = 2. Nilainya berada dua simpangan baku di atas rata-rata.
+
+## skb.statistisi | Dasar statistik
+Dari lima calon akan dipilih ketua, sekretaris, dan bendahara. Banyak susunan yang mungkin adalah ….
+- 10
+- 125
+* 60
+- 15
+- 20
+> Urutan jabatan diperhitungkan, jadi permutasi: 5 × 4 × 3 = 60.
+
+## skb.statistisi | Dasar statistik
+Tiga desa akan dipilih dari enam desa untuk uji coba. Banyak pilihan yang mungkin adalah ….
+- 120
+- 18
+* 20
+- 60
+- 30
+> Urutan tidak diperhitungkan, jadi kombinasi: 6! ÷ (3! × 3!) = 20.
+
+## skb.statistisi | Dasar statistik
+Dua keping uang logam dilempar bersamaan. Peluang keduanya menunjukkan sisi gambar adalah ….
+* 1/4
+- 3/4
+- 1/2
+- 1/8
+- 1/3
+> Ada empat hasil yang sama mungkin, dan hanya satu yang keduanya gambar.
+
+## skb.statistisi | Dasar statistik
+Peluang sebuah produk cacat adalah 0,1. Dari 200 produk, jumlah produk cacat yang diharapkan adalah ….
+- 2
+- 40
+- 18
+- 10
+* 20
+> Nilai harapan distribusi binomial = n × p = 200 × 0,1.
+
+## skb.statistisi | Dasar statistik
+Kuartil pertama sebuah data 12 dan kuartil ketiganya 20. Jangkauan antarkuartilnya adalah ….
+- 4
+- 16
+- 240
+- 32
+* 8
+> Jangkauan antarkuartil = Q3 − Q1. Ukuran ini tidak terpengaruh nilai ekstrem.
+
+## skb.statistisi | Penarikan sampel
+Peneliti mewawancarai seorang pekerja migran, lalu memintanya menunjukkan pekerja migran lain. Cara ini disebut sampling ….
+- acak sederhana
+- kuota
+- sistematis
+- berstrata
+* bola salju
+> Sampling bola salju dipakai untuk populasi yang sulit ditemukan. Hasilnya tidak dapat digeneralisasi seperti sampel acak.
+
+## skb.statistisi | Penarikan sampel
+Daftar lengkap seluruh unit yang dapat terpilih sebagai sampel disebut ….
+* kerangka sampel
+- sampel cadangan
+- bobot sampel
+- ukuran sampel
+- fraksi sampel
+> Kerangka yang tidak mutakhir membuat sebagian unit tidak punya kesempatan terpilih.
+
+## skb.statistisi | Penarikan sampel
+Pada sampel acak sederhana, batas kesalahan (margin of error) ingin dikecilkan menjadi setengahnya. Ukuran sampel harus menjadi sekitar … kali semula.
+- 8
+- 1,5
+- 2
+- 3
+* 4
+> Batas kesalahan berbanding terbalik dengan akar ukuran sampel, jadi setengahnya membutuhkan 2² = 4 kali sampel.
+
+## skb.statistisi | Penarikan sampel
+Petugas mewawancarai orang yang kebetulan lewat di sebuah mal untuk mengetahui pendapat seluruh warga kota. Kelemahan utamanya adalah ….
+- jawabannya tidak dapat dicatat
+- respondennya pasti berbohong
+- biayanya terlalu besar
+* sampelnya tidak mewakili warga yang jarang ke mal
+- jumlah pertanyaannya terlalu sedikit
+> Sampel kemudahan tidak memberi peluang yang sama kepada semua warga, sehingga hasilnya bias.
+
+## skb.statistisi | Penarikan sampel
+Sebagian responden menolak menjawab dan sebagian lagi salah memahami pertanyaan. Kesalahan yang timbul termasuk ….
+- kesalahan sampling
+- pembobotan
+* kesalahan nonsampling
+- pembulatan
+- kesalahan baku
+> Kesalahan nonsampling bisa terjadi juga pada sensus. Cara menguranginya antara lain pelatihan petugas dan perbaikan kuesioner.
+
+## skb.statistisi | Penyelenggaraan statistik
+Kementerian mengumpulkan data untuk memenuhi kebutuhan tugasnya sendiri. Menurut UU Nomor 16 Tahun 1997, statistik itu disebut statistik ….
+- umum
+- lapangan
+* sektoral
+- khusus
+- dasar
+> Statistik dasar diselenggarakan BPS, statistik sektoral oleh instansi pemerintah, dan statistik khusus oleh masyarakat.
+
+## skb.statistisi | Penyelenggaraan statistik
+Sensus yang mendata kegiatan usaha di luar pertanian dan dilaksanakan pada tahun berakhiran angka 6 adalah sensus ….
+- pertanian
+- industri
+- pendidikan
+- penduduk
+* ekonomi
+> Sensus penduduk dilaksanakan pada tahun berakhiran 0, sensus pertanian berakhiran 3, dan sensus ekonomi berakhiran 6.
+
+## skb.statistisi | Penyelenggaraan statistik
+Dalam kebijakan Satu Data Indonesia, unit yang mengumpulkan, memeriksa, dan menyebarluaskan data dari produsen data disebut ….
+- pengguna data
+- pembina data
+- responden
+* walidata
+- auditor data
+> Produsen data menghasilkan data, walidata mengelola dan menyebarluaskannya, dan pembina data memberi arahan.
+
+## skb.statistisi | Penyelenggaraan statistik
+Kode wilayah yang sama dipakai semua instansi untuk menyebut kabupaten. Manfaat utamanya adalah ….
+* data dari berbagai instansi dapat digabungkan dengan tepat
+- kerahasiaan data dapat dihapus
+- survei tidak perlu dilakukan lagi
+- semua data menjadi milik satu instansi
+- jumlah kabupaten dapat dikurangi
+> Kode referensi menjadi tanda pengenal yang seragam, sehingga data mudah dipertukarkan.
+
+## skb.statistisi | Pengumpulan data
+Pencacah memasukkan jawaban responden langsung ke tablet saat wawancara tatap muka. Cara pengumpulan itu disebut ….
+- PAPI
+- CAWI
+* CAPI
+- EDI
+- CATI
+> CAPI adalah wawancara tatap muka berbantuan komputer. CATI lewat telepon, CAWI diisi sendiri lewat web, dan PAPI memakai kertas.
+
+## skb.statistisi | Pengumpulan data
+Pertanyaan “Berapa kali Anda batuk selama lima tahun terakhir?” sulit menghasilkan data yang baik karena ….
+- batuk bukan penyakit
+* responden tidak mungkin mengingatnya dengan tepat
+- jawabannya berupa angka
+- pertanyaannya terlalu pendek
+- lima tahun adalah bilangan ganjil
+> Rentang ingatan yang terlalu panjang menimbulkan kesalahan ingatan. Rentang yang pendek, misalnya sebulan, lebih tepat.
+
+## skb.statistisi | Pengumpulan data
+Petugas pengawas mewawancarai ulang sebagian kecil responden dengan pertanyaan yang sama. Tujuannya adalah ….
+* memeriksa mutu hasil pencacahan
+- memperpanjang masa survei
+- mengganti jawaban yang tidak disukai
+- menghitung upah petugas
+- menambah ukuran sampel
+> Wawancara ulang menemukan kesalahan pencacah atau pertanyaan yang membingungkan sebelum pendataan selesai.
+
+## skb.statistisi | Pengolahan dan analisis
+Peneliti ingin membandingkan rata-rata hasil panen dari empat jenis pupuk sekaligus. Uji yang paling sesuai adalah ….
+- diagram pencar
+- uji t satu sampel
+- uji kuadrat terkecil
+* analisis varians (ANOVA)
+- korelasi Pearson
+> ANOVA membandingkan rata-rata tiga kelompok atau lebih. Uji t dipakai untuk satu atau dua kelompok.
+
+## skb.statistisi | Pengolahan dan analisis
+Peneliti ingin mengetahui hubungan antara jenis kelamin dan pilihan moda transportasi. Uji yang sesuai adalah ….
+* khi-kuadrat
+- ANOVA
+- uji t berpasangan
+- regresi linear sederhana
+- koefisien variasi
+> Kedua variabel berupa kategori, jadi hubungannya diuji dengan khi-kuadrat dari tabel silang.
+
+## skb.statistisi | Pengolahan dan analisis
+Model regresi memiliki koefisien determinasi (R²) 0,64. Artinya, ….
+- 64 persen data salah
+- korelasinya pasti negatif
+* 64 persen keragaman variabel terikat dijelaskan oleh model
+- model itu pasti benar untuk semua data
+- setiap kenaikan X menaikkan Y sebesar 0,64
+> R² menunjukkan bagian keragaman yang dijelaskan. Sisanya, 36 persen, berasal dari faktor lain.
+
+## skb.statistisi | Pengolahan dan analisis
+Uji statistik gagal menolak hipotesis nol, padahal sebenarnya hipotesis nol itu salah. Kesalahan ini disebut kesalahan ….
+* tipe II
+- sampling
+- tipe I
+- baku
+- pembulatan
+> Kesalahan tipe I sebaliknya, yaitu menolak hipotesis nol yang benar.
+
+## skb.statistisi | Pengolahan dan analisis
+Jawaban pendapatan sebagian responden kosong, lalu diisi dengan perkiraan dari responden yang ciri-cirinya serupa. Proses ini disebut ….
+- pengodean
+* imputasi
+- normalisasi
+- tabulasi
+- stratifikasi
+> Imputasi menjaga data tetap dapat dianalisis. Cara dan jumlahnya perlu dijelaskan dalam metadata.
+
+## skb.statistisi | Pengolahan dan analisis
+Pada survei berstrata, setiap responden diberi penimbang (bobot). Tujuannya adalah ….
+- data yang salah menjadi benar
+- jawaban responden terlihat lebih banyak
+- waktu pengolahan menjadi lebih lama
+- semua strata memiliki jumlah yang sama
+* hasil sampel mencerminkan jumlah populasi yang diwakilinya
+> Responden dari strata yang peluang terpilihnya kecil mewakili lebih banyak orang, sehingga bobotnya lebih besar.
+
+## skb.statistisi | Statistik ekonomi dan sosial
+Penduduk usia kerja sebuah provinsi 8 juta orang dan angkatan kerjanya 6 juta orang. Tingkat partisipasi angkatan kerjanya adalah ….
+* 75 persen
+- 60 persen
+- 133 persen
+- 80 persen
+- 25 persen
+> TPAK = angkatan kerja ÷ penduduk usia kerja × 100 persen = 6 ÷ 8 × 100 persen.
+
+## skb.statistisi | Statistik ekonomi dan sosial
+Nilai tukar petani sebesar 108 berarti dibandingkan tahun dasar ….
+* kenaikan harga yang diterima petani lebih besar daripada harga yang dibayarnya
+- harga beras naik 108 persen
+- petani merugi 8 persen
+- petani membayar lebih mahal daripada yang diterimanya
+- jumlah petani bertambah 8 persen
+> NTP di atas 100 menunjukkan daya tukar petani lebih baik daripada pada tahun dasar.
+
+## skb.statistisi | Statistik ekonomi dan sosial
+Untuk menghitung pertumbuhan ekonomi yang bebas dari pengaruh kenaikan harga, dipakai PDB atas dasar harga ….
+- impor
+- pasar gelap
+- berlaku
+- eceran
+* konstan
+> PDB harga konstan memakai harga tahun dasar yang sama, sehingga perubahannya menunjukkan perubahan produksi.
+
+## skb.statistisi | Statistik ekonomi dan sosial
+PDRB harga konstan sebuah provinsi naik dari Rp500 triliun menjadi Rp525 triliun. Pertumbuhan ekonominya adalah ….
+- 4,8 persen
+- 25 persen
+* 5 persen
+- 2,5 persen
+- 10 persen
+> (525 − 500) ÷ 500 × 100 persen = 5 persen.
+
+## skb.statistisi | Statistik ekonomi dan sosial
+Angka kelahiran total (TFR) sebesar 2,1 sering disebut tingkat penggantian. Artinya, ….
+* setiap generasi kira-kira digantikan oleh generasi berikutnya dengan jumlah yang sama
+- setiap keluarga memiliki tepat dua anak
+- jumlah penduduk langsung berkurang
+- angka kematian bayi 2,1 persen
+- penduduk lansia lebih banyak daripada anak-anak
+> Angka 2,1 menggantikan ayah dan ibu, dengan sedikit tambahan untuk anak yang meninggal sebelum dewasa.
+
+## skb.statistisi | Statistik ekonomi dan sosial
+BPS mengukur kemiskinan dengan pendekatan kemampuan memenuhi ….
+- kepemilikan kendaraan
+- tingkat pendidikan kepala desa
+- luas tanah warisan
+- jumlah anggota keluarga
+* kebutuhan dasar makanan dan bukan makanan
+> Penduduk miskin adalah penduduk yang pengeluaran per kapitanya sebulan di bawah garis kemiskinan.
+
+## skb.statistisi | Penyajian data
+Sebaran tinggi badan 500 siswa yang dikelompokkan ke dalam kelas interval paling tepat disajikan dengan ….
+* histogram
+- diagram lingkaran
+- peta tematik
+- piktogram
+- diagram garis
+> Histogram menampilkan sebaran data kontinu. Batangnya berimpit karena kelasnya bersambung.
+
+## skb.statistisi | Penyajian data
+Bagian kotak dan garis pada diagram kotak (box plot) menunjukkan median, kuartil, dan ….
+- rumus regresi
+- jumlah responden
+- tanggal survei
+- nama petugas
+* pencilan data
+> Titik di luar garis menandakan nilai yang jauh dari kebanyakan data dan perlu diperiksa.
+
+## skb.statistisi | Penyajian data
+Hubungan antara luas lahan dan hasil panen dari 60 petani paling jelas terlihat pada ….
+* diagram pencar
+- diagram lingkaran
+- diagram batang bertumpuk
+- histogram
+- tabel nama petani
+> Setiap petani menjadi satu titik. Pola titik menunjukkan arah dan kekuatan hubungannya.
